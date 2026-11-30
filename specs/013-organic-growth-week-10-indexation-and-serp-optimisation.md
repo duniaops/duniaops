@@ -1,6 +1,6 @@
 # Organic Growth Week 10 — Indexation and Search-Result Optimisation
 
-**Status:** Week 10 delivery closed. 27 Nov technical/link 10–23 Nov DONE, 14/14; cache seven-date also closed. Original W08/origin GSC partials and Google exceptions retry 30 Nov; no rewrite/article/deploy.
+**Status:** Week10 delivery closed; technical/link14 and cache7 coverage DONE. W08 original28/origin14 GSC coverage closed30 Nov. Stored Google exceptions remain NOT VERIFIED, Codex4 Dec; mature Kubernetes investigation/HOLD in016, no new article/deployment.
 **Type:** Technical SEO / Content Optimisation
 **Priority:** P1
 **Scheduled:** 9–15 November 2026
@@ -207,3 +207,8 @@ Origin-tag **13–19 Nov DONE, 7/7**, both W08 0/0, closes its earlier partial. 
 Fixed **10–23 Nov**, Exact www URL/Web/daily/all countries/devices/no query filter, standard 25 Nov/freshness 3.5h, 14 daily rows: **DONE, 14/14**. Proof/checklist/cost guide 0 impressions/clicks/no meaningful rate/rank; Custom Software **20/0/0%/25.5**. GA4 same fixed range **34 sessions/23 engaged/142 events/0 generate_lead**, Google organic 3/3/0, unfiltered property context. This closes the 23 Nov partial, not causal link/rank/lead success. Retain 9/12/16/19 Nov annotations. Next technical **10 Nov–7 Dec → 7 Dec/retry 11 Dec**, no repeated 14-date retry.
 
 Original W08 GSC 27/28 and origin-tag GSC 13/14 retry 30 Nov; cache seven-date coverage also DONE. Fresh W05 URL unknown and W08 indexed/stored 2 Nov invalid Breadcrumbs/both sitemap processing flags remain. Submitted sitemap Success/read 23 Nov/51 pages matches live public map. Cause/recrawl NOT VERIFIED, **Codex 30 Nov**, no requests. Full evidence 018, Week 12 disposition 015; no new title, article, source or deployment/full-suite certificate.
+
+
+### 30 November — stored Index and mature-query follow-through
+
+Fresh stored Google: W05 cost guide URL unknown; W08 proof/checklist indexed with one invalid breadcrumb each from 2 Nov 20:01:06/19:54:13 smartphone crawls, both sitemap Temporary processing error. New Lumo case first-week inspection URL unknown/no detected referrer/sitemap/crawl. Submitted sitemap Success/read 28 Nov/51 pages; public map 51/200. Domain128 indexed/29 not indexed/12 valid0 invalid is not a fresh 14-core inventory or per-URL recrawl. Cause/reprocessing NOT VERIFIED, Codex 4 Dec; no requests. Current page evidence selects Kubernetes query/UK investigation, change HOLD; exact 1–28 Nov and 20–26 Nov comparisons in [018](018-organic-growth-measurement-ledger.md). Original W08/origin14 coverage DONE; later technical28 10 Nov–7 Dec still 7/retry11 Dec. No article/title/deployment quota; no source edit.

@@ -1,6 +1,6 @@
 # Organic Growth Week 11 — Conversion and Qualified-Lead Optimisation
 
-**Status:** Week 11 scoped Friday outcomes retained. 27 Nov cache 17–23 Nov DONE, 7/7 and technical/link 10–23 Nov DONE, 14/14. Morning reconciliation remains dated; approved three-route end-to-end check DONE, notification receipt Ibrahim-confirmed 27 Nov; human qualification NOT DONE. W08/origin GSC partials retry 30 Nov.
+**Status:** Scoped Week11 outcomes retained; three-route delivery DONE. 30 Nov cache14 GSC12/14 and GA4 13/14 PARTIAL, Codex4 Dec. Current known tests excluded from qualified pipeline; human fit NOT DONE, no causal improvement claim.
 **Type:** Conversion / Measurement
 **Priority:** P1
 **Scheduled:** 16–22 November 2026
@@ -178,3 +178,8 @@ AI/proof/checklist were each submitted once with the supported measurement_test=
 ### 27 November 13:58 GMT — owner-confirmed notification closure
 
 Ibrahim explicitly confirmed that all three controlled-test notifications arrived in the configured info mailbox and requested closure. Notification receipt is **DONE — owner-confirmed**; the AI/proof/checklist end-to-end delivery check is **DONE**, combining this confirmation with Codex's earlier actual acknowledgement, Netlify retention and GA4 receipt. Recording time 13:58 GMT is not an email-arrival timestamp. No independent agent mailbox read is claimed. The earlier NOT VERIFIED/PARTIAL record is superseded within this test scope; see [018](018-organic-growth-measurement-ledger.md) for the final component/evidence matrix. Cancel the 30 Nov notification/access follow-up and do not repeat tests or the receipt question. Keep 30 Nov read-only private reconciliation, synthetic-test exclusion, other programme exceptions and all original/revision/cohort dates. No new account read, private write, source change or deployment in this closure.
+
+
+### 30 November — cache14 partial; tests excluded from pipeline
+
+Cache intended **17–30 Nov** remains **PARTIAL**: GSC actual 17–28 Nov **12/14** (proof 0/0, checklist 4/0/40.8, Custom Software 45/0/37.7, cost 0/0/no rank); independent GA4 actual 17–29 Nov **13/14**, property 41 sessions/24 engaged/168 events/3 raw generate_lead, Google organic2/2/0. Repeat intended range **Codex 4 Dec**, no silent shortening or cache-lift claim. Raw current events carry known27 Nov QA annotation; no safe row-level exclusion/identity join, not business conversions. Fresh private Sheet 5 tests/1 unresolved/0 qualified organic, Netlify 9 records / 8 known tests, Sheet lag3 tests/no write. Qualification/reply remains Ibrahim-owned; routine read-only follow-up4 Dec, no repeated unchanged question. Three-route actual delivery/notification remains DONE; no repeat form. Original W08/origin14 now DONE; all clocks retained in [018](018-organic-growth-measurement-ledger.md). Fresh analytics/cache/breadcrumb checks pass; no source/deploy/full npm claim.

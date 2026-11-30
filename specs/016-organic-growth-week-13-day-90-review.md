@@ -1,10 +1,10 @@
 # Organic Growth Week 13 — Day-90 Review and Evidence-Led Revision
 
-**Status:** Planned
+**Status:** IN PROGRESS — 30 Nov Monday / Day 85 execution complete within source limits. W08/origin pending coverage closed; Lumo/cache source gaps retry 4 Dec. Kubernetes query/UK investigation selected; implementation HOLD. Google/profile/private disposition and full Day-90 comparison/next-programme draft remain due 4 Dec.
 **Type:** Measurement / Content Optimisation / Decision
 **Priority:** P1
 **Scheduled:** 30 November–6 December 2026; execution Day 90 is Saturday 5 December.
-**Primary publication:** One evidence-led revision to the mature priority page with the clearest ranking or conversion opportunity; no generic net-new article.
+**Primary outcome:** Day-90 evidence and a bounded mature-page decision. Implement a revision only with a diagnosed cause and applicable approval; record HOLD when evidence does not justify a change. No generic net-new article.
 **Depends on:** Weeks 01–12 and recorded publication cohorts
 
 ## Outcome
@@ -16,11 +16,24 @@ Reach the Day-90 calendar point with comparable evidence, improve one mature opp
 - [ ] Capture the latest complete GSC, GA4, Netlify lead, indexing, review and authority evidence.
 - [ ] Compare baseline, Day 30, Day 60 and the latest complete pre-Day-90 view by cluster/page.
 - [ ] Separate 28-day-mature assets from younger proof/authority work.
-- [ ] Select and materially improve one mature page based on position 8–30, meaningful impressions, intent mismatch or click/no-lead evidence.
+- [ ] Select one mature opportunity and implement a justified bounded improvement, or explicitly record HOLD with evidence/owner/date when the cause is not established.
 - [ ] Audit all weekly statuses, publications, change annotations and Completion Records.
 - [ ] Draft the next 90-day programme with capacity, winning/uncertain/stopped clusters and first implementation spec.
 
 ## Working Schedule
+
+**Current operational plan, 30 November:** generic workflow below is conditional, not a publication quota. Existing Monday/Friday runs execute the checks; Tuesday–Thursday rows are preparation targets carried into the 4 Dec review, not newly configured runs.
+
+| Day | Concrete outcome / remaining work | Executor / dependency |
+|---|---|---|
+| Mon 30 Nov | DONE within limits: fixed GSC retries, independent GA4 comparison/subsets, read-only lead reconciliation, stored Google states, public audit and bounded authority recheck. W08 28/origin14 coverage closed; Lumo/cache PARTIAL. Select Kubernetes query/UK investigation; changes HOLD. | Codex; canonical 018 captures/limits |
+| Tue 1 Dec | Prepare mature/young portfolio and align baseline/Day-30/Day-60/latest windows without treating domain growth as corporate acquisition. | Codex, review at existing 4 Dec execution |
+| Wed 2 Dec | Prepare UK/query-intent split for Kubernetes and terminal/explicit carry-over audit of weekly specs. Bounded source change only if cause is diagnosed. | Codex; no site change implied |
+| Thu 3 Dec | Prepare next-90-day priorities, capacity, first work item and measurement plan; retain unknown profile/client facts. | Codex draft; Ibrahim factual/programme approval, no sends/publication |
+| Fri 4 Dec | Retry exact Lumo 23–29 Nov GSC/cache 17–30 Nov GSC+GA4; refresh Google/private/authority; finish checkpoint comparison, cluster decisions, next-programme draft and every acceptance disposition; prepare 5 Dec calendar close. | Codex; human fit/reply remains Ibrahim-owned, source lag carried to 7–11 Dec |
+
+**First concrete task executed:** source-boundary GSC retry of original W08 30 Oct–26 Nov, now 28/28. No remaining notification/VoiceOver question or duplicate reminder. Any source candidate stays isolated outside deployable main and needs its applicable publication authority; docs only on main.
+
 
 ### Monday — latest complete measurement
 
@@ -52,7 +65,7 @@ Reach the Day-90 calendar point with comparable evidence, improve one mature opp
 
 - [ ] Latest ledger uses exact comparable windows and page-age cohorts.
 - [ ] Qualified leads exclude tests, spam, jobs and sales solicitations.
-- [ ] The revised page and changed elements are tied to recorded evidence.
+- [ ] Any revision and changed elements are tied to evidence; if HOLD, its rationale, owner and next decision date are explicit.
 - [ ] All weekly specs have terminal status or explicit disposition.
 - [ ] Winning, uncertain and stopped clusters are named provisionally.
 - [ ] `npm test`, applicable content/site checks and `git diff --check` pass.
@@ -77,3 +90,19 @@ Read the later [27 Nov authorised-test record in 018](018-organic-growth-measure
 ### 27 November 13:58 GMT — owner-confirmed notification closure
 
 Ibrahim explicitly confirmed that all three controlled-test notifications arrived in the configured info mailbox and requested closure. Notification receipt is **DONE — owner-confirmed**; the AI/proof/checklist end-to-end delivery check is **DONE**, combining this confirmation with Codex's earlier actual acknowledgement, Netlify retention and GA4 receipt. Recording time 13:58 GMT is not an email-arrival timestamp. No independent agent mailbox read is claimed. The earlier NOT VERIFIED/PARTIAL record is superseded within this test scope; see [018](018-organic-growth-measurement-ledger.md) for the final component/evidence matrix. Cancel the 30 Nov notification/access follow-up and do not repeat tests or the receipt question. Keep 30 Nov read-only private reconciliation, synthetic-test exclusion, other programme exceptions and all original/revision/cohort dates. No new account read, private write, source change or deployment in this closure.
+
+
+### Monday execution — 30 November 2026
+
+Week 13 / Day 85, optimisation, Codex executor. [018](018-organic-growth-measurement-ledger.md) records fresh approximately 09:00–09:10 GMT windows/filters/values, public audit and limits; 003/019 and linked source specs reconciled. **W08 original 30 Oct–26 Nov DONE 28/28**, checklist 31 impressions/0 clicks/22.8, proof 0/0/no rank. **Origin tags 13–26 Nov DONE 14/14**, checklist 1/0/21, proof 0/0. Cancel their partial retries. **Lumo 23–29 Nov GSC PARTIAL 6/7**, actual through 28 Nov 0/0; **cache 17–30 Nov GSC PARTIAL 12/14**, GA4 13/14 through 29 Nov, same intended ranges retry **Codex 4 Dec**. GA4 Lumo calendar context 7/7 does not close GSC or prove case-page traffic.
+
+Rolling GSC 1–28 Nov versus 4–31 Oct domain 7/7 clicks and rounded 2.41k/1.23k impressions; corporate sample separated in 018. GA4 2–29 Nov versus 5 Oct–1 Nov 48/33 sessions, Google organic 3/5 sessions and 0/2 raw generate_lead. Current three raw events are annotated with the 27 Nov synthetic tests, not qualified pipeline; no safe row-level exclusion/identity join in the displayed source-medium report. Fresh Sheet remains 0 qualified organic/5 tests/1 unresolved, Netlify nine records/eight known tests, no private write. Three-route delivery/owner-confirmed notification and VoiceOver stay closed.
+
+**Mature target: Kubernetes buyer article, INVESTIGATE / implementation HOLD.** Exact rolling 597 vs 112 impressions, zero clicks, position 48.5 vs 31.6. Fresh seven-date alert 20–26 vs 13–19 Nov: 271 vs 45 impressions, 51.7 vs 47.9 position; visible query/country mix incomplete, UK-bearing samples tiny. No diagnosed title/intent defect or quota-driven change. Codex records UK/query-intent decision 4 Dec; protect the single DevOps service click as early evidence, not a scale/lead conclusion. Draft portfolio/next programme and full aligned checkpoint comparison remain **NOT DONE, Codex 4 Dec**, rather than counted from this Monday partial.
+
+Fresh stored W05 and Lumo case URL unknown; W08 indexed/one invalid breadcrumb each still from 2 Nov crawls, both sitemap processing flags. Sitemap Success/read 28 Nov/51 pages; no public defect or new Google request. Google reprocessing/cause NOT VERIFIED, Codex 4 Dec. Public 15-URL and bounded analytics/cache/five breadcrumb checks PASS; no new full npm/mobile/VoiceOver result or deployment. GBP/Clutch/eligible direct-client facts remain NOT VERIFIED after bounded research, prepared support/review drafts unsent; external authority execution remains unauthorised.
+
+No whole-week/Day-90 PASS. The plan above assigns all remaining deliverables and dependencies to 4 Dec / 5 Dec / 7–11 Dec; future out-of-tail observations remain 11 Dec handover. Single automation/end preserved, no publication or extra article.
+
+
+**30 Nov documentation validation:** Day85 and fixed/adjacent date counts, source-boundary/coverage/metric consistency, exact-path/new local links, privacy-marker/private-record-ID review and `git diff --check` PASS. Fresh analytics/cache and five breadcrumb regressions PASS; no full npm/build/visual certification for documentation-only maintenance. Existing automation prompt read back and matched; ACTIVE, schedule/end and target unchanged. Explicit task-only [skip netlify] staging/normal verified-origin push, no source deployment.

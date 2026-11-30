@@ -1,6 +1,6 @@
 # Organic Growth Week 12 — Authority and Second Proof
 
-**Status:** Friday 27 Nov assessed with explicit carry-over: D1/D2/D4/D6 DONE within scope; D3/D5 NOT VERIFIED. A1/A2/A3/A5/A6 DONE within stated limits; A4 NOT VERIFIED for external execution. Technical/link 14-date and cache 7-date coverage closed; original W08/origin14 GSC partials retry 30 Nov. No new article/deployment or outreach send. Later approved three-route acknowledgement/Netlify/GA4 receipt DONE; notification receipt DONE by Ibrahim's 27 Nov confirmation; three-route end-to-end check DONE.
+**Status:** Week12 Friday dispositions retained: D1/D2/D4/D6 DONE within scope, D3/D5 NOT VERIFIED; A4 external execution NOT VERIFIED. 30 Nov Lumo first-seven GSC6/7 PARTIAL, retry4 Dec; W08 original28/origin14 DONE. Three-route end-to-end delivery DONE; no new publication/outreach.
 **Type:** Proof / Distribution / Authority
 **Priority:** P1
 **Scheduled:** 23–29 November 2026
@@ -210,3 +210,8 @@ Ibrahim explicitly confirmed that all three controlled-test notifications arrive
 Codex re-read private Sheet metadata and the bounded ledger header/rows read-only before reporting remaining work. The Sheet still contains **5 tests / 1 unresolved (insufficient_evidence) / 0 qualified organic**, excluding the template; the unresolved row still carries the 2 Nov 10:49 update and reply action. This is a fresh classification read, not a new customer message or fit decision. Ibrahim retains fit/reply ownership, next programme disposition **30 Nov**; no contact or private write. The three known 27 Nov synthetic submissions remain distinct from this unchanged Sheet snapshot; their earlier retained Netlify evidence is not a new Netlify account read at 14:13. Codex keeps read-only reconciliation on **30 Nov**. No identifiers, customer messages or Sheet URL enter Git.
 
 The three-route form/notification closure remains DONE and is not retried. Remaining Google/cohort/profile/review and Week 13/Day-90 work stays on the existing schedule; no fresh GSC/GA4/profile observation, source change, publication or deployment occurred during this status answer.
+
+
+### 30 November — Lumo first-seven-date read and authority carry-over
+
+Lumo original intended **23–29 Nov** GSC actual 23–28 Nov **6/7 PARTIAL**, exact case URL/Web/daily, 0 impressions/clicks/no rank, standard boundary28 Nov/freshness3h. Codex repeats intended range **4 Dec**. Independent GA4 same intended calendar range **7/7**, property 12 sessions/5 engaged/53 events/3 raw generate_lead; no hostname/case-page filter and known27 Nov tests annotated, not Lumo acquisition. Stored case URL Inspection URL unknown/no detected sitemap/referrer/crawl, cause NOT VERIFIED, Codex 4 Dec; public eligibility passes, no Google request. Original22 Nov first-live/compact/banner annotations and 7 Dec Lumo14 observation unchanged. W08 original28/origin14 now DONE, delivery/owner-confirmed notification/VoiceOver remain closed. Fresh public profile searches/The Org support read still cannot establish GBP/Clutch/eligible-client facts or actual Lumo posting. Prepared drafts unsent, no earned link/review; Codex 4 Dec preparation/disposition. Week12 Friday outcomes remain dated, not a new whole-week PASS. Current Week13 plan016 and [018](018-organic-growth-measurement-ledger.md) hold exact captures/limits.

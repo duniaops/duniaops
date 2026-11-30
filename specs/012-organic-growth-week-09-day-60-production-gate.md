@@ -1,6 +1,6 @@
 # Organic Growth Week 09 — Day-60 Production Gate
 
-**Status:** 27 Nov technical/link 14-date and cache seven-date coverage closed; original W08 27/28 and origin-tag 13/14 GSC PARTIAL, Codex 30 Nov. Google/private exceptions remain; approved three-route end-to-end check DONE, notification receipt Ibrahim-confirmed 27 Nov; no blanket gate PASS. Friday assessment in 015/018.
+**Status:** 30 Nov W08 original28/origin14 coverage DONE; three-route delivery/notification and owner-confirmed VoiceOver DONE. Google/private/authority exceptions remain; no blanket gate PASS. New source gaps and Week13 decision Codex4 Dec.
 **Type:** Programme Gate / Measurement / Recovery
 **Priority:** P1
 **Scheduled:** 2–8 November 2026; execution Day 60 is 5 November.
@@ -205,3 +205,8 @@ Explicit approval enabled one controlled production test for AI, W08 proof and W
 ### 27 November 13:58 GMT — owner-confirmed notification closure
 
 Ibrahim explicitly confirmed that all three controlled-test notifications arrived in the configured info mailbox and requested closure. Notification receipt is **DONE — owner-confirmed**; the AI/proof/checklist end-to-end delivery check is **DONE**, combining this confirmation with Codex's earlier actual acknowledgement, Netlify retention and GA4 receipt. Recording time 13:58 GMT is not an email-arrival timestamp. No independent agent mailbox read is claimed. The earlier NOT VERIFIED/PARTIAL record is superseded within this test scope; see [018](018-organic-growth-measurement-ledger.md) for the final component/evidence matrix. Cancel the 30 Nov notification/access follow-up and do not repeat tests or the receipt question. Keep 30 Nov read-only private reconciliation, synthetic-test exclusion, other programme exceptions and all original/revision/cohort dates. No new account read, private write, source change or deployment in this closure.
+
+
+### 30 November — verification carry-over narrowed
+
+W08 original28/origin14 GSC source coverage is now **DONE**; prior partial retries close. Exact values/filters/rows and source/live annotations in [018](018-organic-growth-measurement-ledger.md). Three-route acknowledgement/Netlify/GA4 plus owner-confirmed notification remains DONE, VoiceOver remains owner-confirmed DONE, no repeat tests/questions. Google W05 URL unknown/W08 stored 2 Nov enhancement reprocessing and human fit remain open; newly inspected Lumo case URL unknown. Codex Google/private/authority follow-up 4 Dec; no indexing/validation request or private write. New cache14/Lumo7 source gaps retry fixed intended windows 4 Dec. Week 13 chosen Kubernetes investigation/implementation HOLD in 016; no blanket gate/programme PASS or quota change. Fresh live audit/bounded analytics/breadcrumb checks pass, no deployment/full-suite/accessibility certificate.

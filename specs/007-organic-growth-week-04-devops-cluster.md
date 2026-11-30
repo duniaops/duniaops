@@ -1,6 +1,6 @@
 # Organic Growth Week 04 — DevOps Cluster
 
-**Status:** Production complete — article first live 5 October; service refresh first live 7 October, link revision 19 October. On 4 November W04-B legacy 5 Oct–1 Nov is captured (116 impressions / 0 clicks / position 30.8); separate full-daily 6 Oct–2 Nov is captured (122 / 0 / 30.6). W04-A requested full-daily 8 Oct–4 Nov is still PARTIAL: report contains 8 Oct–3 Nov, 140 impressions / 0 clicks / position 63.1; recheck 5 Nov. All observed CTRs display 0%. Exact historical 7/14-day gaps remain NOT VERIFIED.
+**Status:** Production complete; dated original 28-day observations retained, historical 7/14-day gaps NOT VERIFIED. 30 Nov mature Kubernetes query/UK investigation selected (rolling597/112 impressions, no clicks), implementation HOLD, Codex4 Dec; no quota revision.
 **Type:** Commercial Optimisation / Blog Article
 **Priority:** P1
 **Scheduled:** 28 September–4 October 2026
@@ -106,3 +106,8 @@ Record selected article intent, service/article paths and URLs, claim evidence, 
 ### Late W04-A 28-day completion — 9 November 2026
 
 Owner Ibrahim Uylas. Fresh GSC Web (text), exact canonical `https://www.duniaops.com/services/devops-and-cloud-consultancy`, daily 8 Oct–4 Nov (28 full dates after the 7 Oct release), last update 3h: **146 impressions / 0 clicks / 0% CTR / position 63.1**. The chart now includes 4 Nov; this supersedes only the earlier 27/28-date incompleteness. The 19 Oct revision is separate; missing historical first 7/14-day reads remain NOT VERIFIED. Current URL Inspection says indexed with valid Breadcrumbs; GET/canonical/sitemap/robots checks pass. W04-B's fresh rolling 11 Oct–7 Nov observation is 146/0/0%/29.8, a potential snippet candidate, not its first-live cohort; title/meta HOLD for 13 Nov decision while confirmed schema/link defects are addressed. No new W04 publication or change today. Specs 003/012/013/018/019 updated; no impact claim or indexing request.
+
+
+### 30 November — mature Kubernetes investigation; implementation HOLD
+
+Fresh exact-page GSC rolling 1–28 Nov vs 4–31 Oct: Kubernetes buyer guide 597/112 impressions, 0/0 clicks, position 48.5/31.6. Separate Google alert range 20–26 vs 13–19 Nov: 271/45 impressions, 0/0 clicks, 51.7/47.9 position. Visible query/country sample is incomplete: kubernetes consultants 13 current impressions/27.2; singular query 9/16.8, some UK-bearing queries 1–2 impressions and a Finnish query. No diagnosed title/intent defect; INVESTIGATE UK/query mix, implementation HOLD, Codex 4 Dec. No forced revision/article. These rolling/alert windows do not replace original publication/revision cohorts or historical missing 7/14-day reads. Complete filters, source paths/URLs and comparisons in [018](018-organic-growth-measurement-ledger.md); current plan in 016. No site edit/deploy.

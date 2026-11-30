@@ -1,6 +1,6 @@
 # Organic Growth Week 08 — First Proof and Handover Checklist
 
-**Status:** 27 Nov original W08 GSC 27/28 and origin-tag 13/14 remain PARTIAL, retry 30 Nov. Technical/link 14-date and cache seven-date coverage DONE. Stored 2 Nov enhancement NOT VERIFIED; W08 acknowledgement/retention/GA4 DONE, notification DONE by Ibrahim's 27 Nov confirmation; three-route end-to-end check DONE; owner-confirmed VoiceOver stays DONE.
+**Status:** 30 Nov original W08 28-date and origin14 GSC coverage DONE. Stored Google enhancement reprocessing NOT VERIFIED, Codex 4 Dec. Cache14 source gap PARTIAL; delivery/notification and owner-confirmed VoiceOver DONE.
 **Type:** Proof Page / Linkable Resource
 **Priority:** P1
 **Scheduled:** 26 October–1 November 2026
@@ -236,3 +236,8 @@ After explicit user approval, Codex followed each real W08 CTA, added measuremen
 ### 27 November 13:58 GMT — owner-confirmed notification closure
 
 Ibrahim explicitly confirmed that all three controlled-test notifications arrived in the configured info mailbox and requested closure. Notification receipt is **DONE — owner-confirmed**; the AI/proof/checklist end-to-end delivery check is **DONE**, combining this confirmation with Codex's earlier actual acknowledgement, Netlify retention and GA4 receipt. Recording time 13:58 GMT is not an email-arrival timestamp. No independent agent mailbox read is claimed. The earlier NOT VERIFIED/PARTIAL record is superseded within this test scope; see [018](018-organic-growth-measurement-ledger.md) for the final component/evidence matrix. Cancel the 30 Nov notification/access follow-up and do not repeat tests or the receipt question. Keep 30 Nov read-only private reconciliation, synthetic-test exclusion, other programme exceptions and all original/revision/cohort dates. No new account read, private write, source change or deployment in this closure.
+
+
+### 30 November — W08 original28 and origin14 GSC coverage closed
+
+Fresh exact www/Web/daily/all-country-device/no-query GSC now covers original 30 Oct–26 Nov **28/28** and origin-tag 13–26 Nov **14/14**. Original proof 0 impressions/0 clicks/no rank, checklist **31/0/0%/22.8**; origin proof 0/0/no rank, checklist **1/0/0%/21**. Standard boundary 28 Nov, freshness 3h; Days table/26 Nov row verified. Both partial retries are **DONE**, no repeat. Original 29 Oct and 9/12/16/19 Nov annotations remain distinct. Cache intended 17–30 Nov actual 17–28 GSC **12/14 PARTIAL**, Codex 4 Dec; source-specific GA4 context and caveats in [018](018-organic-growth-measurement-ledger.md). Both stored URL inspections still indexed/one invalid breadcrumb each from 2 Nov smartphone crawls, both sitemap processing flags; post-fix reprocessing NOT VERIFIED, Codex 4 Dec, no request. Three-route delivery and owner-confirmed VoiceOver remain DONE; no repeat test. Live GET/hash and bounded regressions pass, no source/publication/full-suite claim.
