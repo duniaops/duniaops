@@ -1,0 +1,165 @@
+{
+  "topicId": "49",
+  "translationKey": "classroom-asteroid-discovery",
+  "reviewDate": "2026-11-27",
+  "sources": [
+    {
+      "repository": "rockimals",
+      "commit": "cb7694f82d94da9de1ba654b50baac93de7dc0b2",
+      "path": "lib/l10n/app_en.arb",
+      "sha256": "47d69313cdb7037e9990a12b59e9c5ab033d57defba0e98572c6d8c1fc874891",
+      "tabRadar": "Radar"
+    },
+    {
+      "repository": "rockimals",
+      "commit": "cb7694f82d94da9de1ba654b50baac93de7dc0b2",
+      "path": "lib/l10n/app_tr.arb",
+      "sha256": "8c713529f784325cf29b06ab6f01972c39f56edfa516044ac71847080422ff46",
+      "tabRadar": "Radar"
+    },
+    {
+      "repository": "rockimals",
+      "commit": "cb7694f82d94da9de1ba654b50baac93de7dc0b2",
+      "path": "lib/l10n/app_ja.arb",
+      "sha256": "e369d155329f85c952fadc03fe712250085c8f56caf4d9705a285fcf45bb990a",
+      "tabRadar": "レーダー"
+    },
+    {
+      "repository": "rockimals",
+      "commit": "cb7694f82d94da9de1ba654b50baac93de7dc0b2",
+      "path": "lib/l10n/app_ko.arb",
+      "sha256": "4a59b856674cb01e9bac2a7f182a74e8f2bf9d35f7884c32fc6c12c41ecb9e3d",
+      "tabRadar": "레이더"
+    },
+    {
+      "repository": "rockimals",
+      "commit": "cb7694f82d94da9de1ba654b50baac93de7dc0b2",
+      "path": "lib/l10n/app_zh.arb",
+      "sha256": "6b44498a952e5afb0a06248bba4060858baeeb13e12ee78684fb69d8fdc09796",
+      "tabRadar": "雷达"
+    },
+    {
+      "repository": "rockimals",
+      "commit": "cb7694f82d94da9de1ba654b50baac93de7dc0b2",
+      "path": "lib/l10n/app_fr.arb",
+      "sha256": "3c38c3bb06a99b03de23378cf7857030df970613d8ff46c50af8b8dcccbd7b06",
+      "tabRadar": "Radar"
+    },
+    {
+      "repository": "rockimals",
+      "commit": "cb7694f82d94da9de1ba654b50baac93de7dc0b2",
+      "path": "lib/l10n/app_de.arb",
+      "sha256": "d5376c7bc35e060202e450ab91775b415c345d332e7e8256a9c99c9278262a46",
+      "tabRadar": "Radar"
+    },
+    {
+      "repository": "rockimals",
+      "commit": "cb7694f82d94da9de1ba654b50baac93de7dc0b2",
+      "path": "lib/l10n/app_es.arb",
+      "sha256": "394ac36deb7c1927b36bba9522cde03a6def26a191e85086773f0306c06f4e2c",
+      "tabRadar": "Radar"
+    }
+  ],
+  "contextualScreens": [
+    {
+      "locale": "en",
+      "path": "assets/products/rockimals-preview/en/01-radar-home.jpg",
+      "sha256": "2d3be26d2d826f5603a542a0a6042078b69a1c53817012722e5c14905582e2ea",
+      "sourceVersion": "iOS 1.5.0",
+      "claim": "existing localized illustrative Radar capture; not new 1.5.8 capture",
+      "usage": "direct article-body embed and private-preview context panel",
+      "articleAlt": "Rockimals Radar example showing animal visitors; iOS 1.5.0 capture, not today’s live sky"
+    },
+    {
+      "locale": "tr",
+      "path": "assets/products/rockimals-preview/tr/01-radar-home.jpg",
+      "sha256": "9d7b6399984cf825e056c7662410fad4e7d8c4f2f2bcb1a33f5fccac135fa2bb",
+      "sourceVersion": "iOS 1.5.0",
+      "claim": "existing localized illustrative Radar capture; not new 1.5.8 capture",
+      "usage": "direct article-body embed and private-preview context panel",
+      "articleAlt": "Hayvan ziyaretçileri gösteren Rockimals Radar örneği; iOS 1.5.0 ekranı, bugünün canlı gökyüzü değil"
+    },
+    {
+      "locale": "ja",
+      "path": "assets/products/rockimals-preview/ja/01-radar-home.jpg",
+      "sha256": "9f54ecf5e585c7b830af8b05f4a878e1a4f172a784542a01172ab6677246335e",
+      "sourceVersion": "iOS 1.5.0",
+      "claim": "existing localized illustrative Radar capture; not new 1.5.8 capture",
+      "usage": "direct article-body embed and private-preview context panel",
+      "articleAlt": "動物の訪問者を表示するRockimalsのレーダーの例。iOS 1.5.0の画面で、今日のライブの空ではありません"
+    },
+    {
+      "locale": "ko",
+      "path": "assets/products/rockimals-preview/ko/01-radar-home.jpg",
+      "sha256": "b8a2ea59f22fb9c6de55b8c6f0b86c719fca8d170f45ac4186a503fbe63244db",
+      "sourceVersion": "iOS 1.5.0",
+      "claim": "existing localized illustrative Radar capture; not new 1.5.8 capture",
+      "usage": "direct article-body embed and private-preview context panel",
+      "articleAlt": "동물 방문자를 보여 주는 Rockimals 레이더 예시. iOS 1.5.0 화면이며 오늘의 실시간 하늘이 아닙니다"
+    },
+    {
+      "locale": "zh-Hans",
+      "path": "assets/products/rockimals-preview/zh-Hans/01-radar-home.jpg",
+      "sha256": "4973bfc9cc92761f0de2c10d25d2981aa6c102ec028f147a92ec74d1ea31e6b5",
+      "sourceVersion": "iOS 1.5.0",
+      "claim": "existing localized illustrative Radar capture; not new 1.5.8 capture",
+      "usage": "direct article-body embed and private-preview context panel",
+      "articleAlt": "显示动物访客的Rockimals雷达示例，为iOS 1.5.0画面，并非当天的实时天空"
+    },
+    {
+      "locale": "fr",
+      "path": "assets/products/rockimals-preview/fr/01-radar-home.jpg",
+      "sha256": "22cb3fc9e4cb999031651eacf1e0758c0a8bed81cb9eea0d56aff1de1301d63d",
+      "sourceVersion": "iOS 1.5.0",
+      "claim": "existing localized illustrative Radar capture; not new 1.5.8 capture",
+      "usage": "direct article-body embed and private-preview context panel",
+      "articleAlt": "Exemple du Radar de Rockimals avec des visiteurs animaux, capture iOS 1.5.0 et non ciel du jour en direct"
+    },
+    {
+      "locale": "de",
+      "path": "assets/products/rockimals-preview/de/01-radar-home.jpg",
+      "sha256": "5758d6e9bef13bd098508eaef22ef934547130f2c6fa309a056dcda3cd8c0396",
+      "sourceVersion": "iOS 1.5.0",
+      "claim": "existing localized illustrative Radar capture; not new 1.5.8 capture",
+      "usage": "direct article-body embed and private-preview context panel",
+      "articleAlt": "Rockimals-Radar mit Tierbesuchern als Beispiel aus iOS 1.5.0, kein Live-Himmel von heute"
+    },
+    {
+      "locale": "es",
+      "path": "assets/products/rockimals-preview/es/01-radar-home.jpg",
+      "sha256": "5acd25b95c093066e034623018d39d6565644242ad440a1eae1832bda51f52b6",
+      "sourceVersion": "iOS 1.5.0",
+      "claim": "existing localized illustrative Radar capture; not new 1.5.8 capture",
+      "usage": "direct article-body embed and private-preview context panel",
+      "articleAlt": "Ejemplo del Radar de Rockimals con visitantes animales, captura de iOS 1.5.0 y no el cielo de hoy en directo"
+    }
+  ],
+  "output": {
+    "path": "assets/rockimals-blog/classroom-asteroid-discovery/cover.jpg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 63376,
+    "sha256": "ce580c42ec0efa83fbb38e7cbda08cde97880a9cf26f7405fbbca58cd7bf33d2",
+    "renderSource": "scripts/render-rockimals-classroom-cover.swift",
+    "renderSourceSha256": "e35be607dc9cc7a1be0adaf8de18626511017fa3aeef4c29719ab3d0c8689bfb"
+  },
+  "composition": "Original AppKit vector editorial diagram: paper, 3 circles with proportional 1:2:3 diameters, diameter lines, pencil and clock. Textless; not an asteroid photo, app screenshot or space-distance scale. No generated character artwork.",
+  "localizedAlt": {
+    "en": "A paper worksheet with three coloured circles, diameter markers, a pencil and a clock; an editorial classroom model",
+    "tr": "Üç renkli daire, çap çizgileri, kalem ve saat içeren kâğıt çalışma sayfası; sınıf etkinliği için editoryal model",
+    "ja": "3つの色付きの円、直径を示す線、鉛筆、時計がある紙のワークシート。教室活動を表す図",
+    "ko": "색이 다른 원 세 개, 지름 표시선, 연필과 시계가 놓인 종이 활동지. 교실 활동을 나타낸 편집용 도해",
+    "zh-Hans": "纸质活动页上有三个彩色圆、直径标记、铅笔和时钟，是课堂模型的示意图",
+    "fr": "Une feuille avec trois cercles colorés, des repères de diamètre, un crayon et une horloge ; schéma éditorial d’une activité en classe",
+    "de": "Ein Arbeitsblatt mit drei farbigen Kreisen, Durchmesserlinien, einem Stift und einer Uhr; redaktionelle Darstellung eines Unterrichtsmodells",
+    "es": "Una hoja con tres círculos de colores, marcas de diámetro, un lápiz y un reloj; diagrama editorial de un modelo para el aula"
+  },
+  "reviewStatus": {
+    "editorialLanguageReview": "complete; AI-assisted author review in 8 locales; no independent native-speaker sign-off claimed",
+    "visualReview": "original cover inspected; localized preview titles and cover reviewed",
+    "phoneLayoutReview": "24 verified browser-emulated 320/390/430 CSS px cases; 8 keyboard menus and contents/footer checks passed",
+    "physicalDeviceAcceptance": "not performed",
+    "classroomTrial": "not performed; duration is a proposed timetable, not trial evidence",
+    "reviewRecord": "content/rockimals-blog/_editorial/classroom-asteroid-discovery-review-2026-11-27.md"
+  }
+}
