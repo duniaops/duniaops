@@ -5,9 +5,9 @@ slug: "ketang-20-fenzhong-xiaoxingxing-huodong"
 title: "课堂20分钟小行星探索：教师活动方案"
 description: "共用一台设备，或只用纸笔，比较小行星的大小。五个步骤涵盖课前准备、轮换分工与结束提问，适合教师灵活调整。"
 category: "stories-activities"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-11-30T18:26:31Z"
+updated: "2026-11-30T18:26:31Z"
+draft: false
 image: "/assets/rockimals-blog/classroom-asteroid-discovery/cover.jpg"
 imageAlt: "纸质活动页上有三个彩色圆、直径标记、铅笔和时钟，是课堂模型的示意图"
 author:

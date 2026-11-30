@@ -5,9 +5,9 @@ slug: "kyoshitsu-20pun-shouwakusei-katsudou"
 title: "教室で20分の小惑星探検：先生のための活動プラン"
 description: "共有端末1台でも、紙だけでもできる小惑星の大きさ比べ。準備、役割交代、最後の問いを含む5段階の20分プランです。"
 category: "stories-activities"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-11-30T18:26:31Z"
+updated: "2026-11-30T18:26:31Z"
+draft: false
 image: "/assets/rockimals-blog/classroom-asteroid-discovery/cover.jpg"
 imageAlt: "3つの色付きの円、直径を示す線、鉛筆、時計がある紙のワークシート。教室活動を表す図"
 author:

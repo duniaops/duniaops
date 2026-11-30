@@ -5,9 +5,9 @@ slug: "gyosil-20bun-sohaengseong-hwaldong"
 title: "교실에서 20분 소행성 탐구: 교사용 활동 계획"
 description: "공유 기기 한 대 또는 종이만으로 소행성 크기를 비교해 보세요. 준비, 역할 나누기, 마무리 질문을 담은 5단계 교실 활동입니다."
 category: "stories-activities"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-11-30T18:26:31Z"
+updated: "2026-11-30T18:26:31Z"
+draft: false
 image: "/assets/rockimals-blog/classroom-asteroid-discovery/cover.jpg"
 imageAlt: "색이 다른 원 세 개, 지름 표시선, 연필과 시계가 놓인 종이 활동지. 교실 활동을 나타낸 편집용 도해"
 author:

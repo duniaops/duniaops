@@ -5,9 +5,9 @@ slug: "actividad-asteroides-aula-20-minutos"
 title: "Asteroides en el aula: una actividad de 20 minutos"
 description: "Compara tamaños de asteroides con un solo dispositivo compartido o únicamente con papel. Cinco pasos con preparación, turnos y una pregunta de cierre."
 category: "stories-activities"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-11-30T18:26:31Z"
+updated: "2026-11-30T18:26:31Z"
+draft: false
 image: "/assets/rockimals-blog/classroom-asteroid-discovery/cover.jpg"
 imageAlt: "Una hoja con tres círculos de colores, marcas de diámetro, un lápiz y un reloj; diagrama editorial de un modelo para el aula"
 author:

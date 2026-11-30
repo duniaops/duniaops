@@ -5,9 +5,9 @@ slug: "activite-asteroides-classe-20-minutes"
 title: "20 minutes pour explorer les astéroïdes en classe"
 description: "Une activité de comparaison des tailles avec un seul appareil partagé ou du papier. Cinq étapes, une préparation simple, des rôles et une question finale."
 category: "stories-activities"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-11-30T18:26:31Z"
+updated: "2026-11-30T18:26:31Z"
+draft: false
 image: "/assets/rockimals-blog/classroom-asteroid-discovery/cover.jpg"
 imageAlt: "Une feuille avec trois cercles colorés, des repères de diamètre, un crayon et une horloge ; schéma éditorial d’une activité en classe"
 author:

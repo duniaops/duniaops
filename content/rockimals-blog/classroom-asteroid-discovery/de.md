@@ -5,9 +5,9 @@ slug: "20-minuten-asteroiden-unterricht"
 title: "Asteroiden im Unterricht: Eine Aktivität für 20 Minuten"
 description: "Asteroidengrößen mit einem gemeinsamen Gerät oder nur auf Papier vergleichen: fünf Schritte mit Vorbereitung, Gruppenrollen und einer Abschlussfrage."
 category: "stories-activities"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-11-30T18:26:31Z"
+updated: "2026-11-30T18:26:31Z"
+draft: false
 image: "/assets/rockimals-blog/classroom-asteroid-discovery/cover.jpg"
 imageAlt: "Ein Arbeitsblatt mit drei farbigen Kreisen, Durchmesserlinien, einem Stift und einer Uhr; redaktionelle Darstellung eines Unterrichtsmodells"
 author:

@@ -5,9 +5,9 @@ slug: "sinifta-20-dakikalik-asteroit-kesfi"
 title: "Sınıfta 20 Dakikalık Asteroit Keşfi: Öğretmen Etkinlik Planı"
 description: "Tek ortak cihazla veya yalnızca kâğıtla asteroit boyutlarını karşılaştırın. Hazırlık, grup rolleri ve kapanış sorusu içeren beş aşamalı öğretmen planı."
 category: "stories-activities"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-11-30T18:26:31Z"
+updated: "2026-11-30T18:26:31Z"
+draft: false
 image: "/assets/rockimals-blog/classroom-asteroid-discovery/cover.jpg"
 imageAlt: "Üç renkli daire, çap çizgileri, kalem ve saat içeren kâğıt çalışma sayfası; sınıf etkinliği için editoryal model"
 author:

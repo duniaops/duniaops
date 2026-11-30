@@ -5,9 +5,9 @@ slug: "20-minute-asteroid-classroom-activity"
 title: "A 20-Minute Asteroid Activity for the Classroom"
 description: "Run an asteroid size activity with one shared device or paper only. A five-stage teacher plan with preparation, group roles and an exit question."
 category: "stories-activities"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-11-30T18:26:31Z"
+updated: "2026-11-30T18:26:31Z"
+draft: false
 image: "/assets/rockimals-blog/classroom-asteroid-discovery/cover.jpg"
 imageAlt: "A paper worksheet with three coloured circles, diameter markers, a pencil and a clock; an editorial classroom model"
 author:
