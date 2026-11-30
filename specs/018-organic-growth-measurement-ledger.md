@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** Active — Week 13 / Day 85, 30 Nov. W08 original 28-date and origin-tag 14-date GSC coverage DONE. Lumo GSC 6/7 and cache GSC 12/14 / GA4 13/14 PARTIAL, Codex 4 Dec. Three-route delivery DONE; current private qualified-organic count 0. Kubernetes investigation selected, changes HOLD; Google/authority exceptions retained.
+**Status:** Active — Week 13 / Day 85, 30 Nov. W08 original 28-date and origin-tag 14-date GSC coverage DONE. Lumo GSC 6/7 and cache GSC 12/14 / GA4 13/14 PARTIAL, Codex 4 Dec. Three-route delivery DONE; current private qualified-organic count 0. Kubernetes UK investigation and provisional decision draft prepared, changes HOLD; report-grain/Google/authority exceptions retained.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** `003-organic-client-acquisition-90-day-program.md`
@@ -1219,3 +1219,11 @@ Existing next run **4 Dec**: repeat Lumo **23–29 Nov GSC** and cache **17–30
 
 
 **30 Nov documentation validation:** Day85 and fixed/adjacent date counts, source-boundary/coverage/metric consistency, exact-path/new local links, privacy-marker/private-record-ID review and `git diff --check` PASS. Fresh analytics/cache and five breadcrumb regressions PASS; no full npm/build/visual certification for documentation-only maintenance. Existing automation prompt read back and matched; ACTIVE, schedule/end and target unchanged. Explicit task-only [skip netlify] staging/normal verified-origin push, no source deployment.
+
+## 30 November evening — Kubernetes UK/query investigation and decision draft
+
+**Capture:** approximately 18:22–18:24 GMT, authenticated GSC sc-domain:duniaops.com, Web(text), Daily, Exact URL https://www.duniaops.com/blog/kubernetes-consultant-or-permanent-hire-uk, all devices/no query filter, fixed complete historical comparison **1–28 Nov vs 4–31 Oct**, freshness 4h. Fresh global cards 597/112 impressions,0/0 clicks,0% CTR,48.5/31.6 position agree with morning. Visible Countries→United Kingdom selection confirmed country filter and URL country=gbr: **58/48 impressions,0/0 clicks,0% CTR,position 19/22.5**. UK aggregate position improves; no stable-query or causal claim. This fixed-range read does not establish a newer standard-report boundary.
+
+All 13 visible UK query rows inspected; exact table in the [Day-90 decision / next-programme draft](day-90-decision-and-next-programme-draft-2026-11-30.md). Representative kubernetes consultancy 11/6 at 21.8/43.7, kubernetes consultant 10/3 at 15.6/36.3, kubernetes consulting uk 6/10 at 14.3/10; all zero clicks. No explicit consultant-versus-permanent-hire wording in the displayed rows; anonymisation limits any demand conclusion. **Quality caveat:** six displayed all-country country rows sum 159 current impressions versus 597 global card. UK-filtered cards and visible query rows agree 58/48. Global/country grain discrepancy unresolved **NOT VERIFIED, Codex 4 Dec**; no full country-share calculation or invented residual distribution.
+
+Bounded source/primary-public-page intent review approximately 18:25–18:26 GMT in draft: comparison article/commercial parent have reciprocal distinct links, broad consultant results include service and recruitment intent. No diagnosed title defect/cannibalisation. **HOLD implementation**; Codex 4 Dec parent-service equivalent UK/query and report-consistency review. Dated checkpoint matrix and portfolio preserve frozen 45-date GSC baseline, timezone/event-grain limits, exact corporate paths, young Lumo and missing historical page cells. Next-programme proposal is draft, not approved/scheduled continuation. No new GA4/private/Index read, account mutation, source change or deployment this evening; morning values remain dated. Existing 4 Dec incomplete-window retries and 7–11 Dec tail unchanged.

@@ -1,6 +1,6 @@
 # Organic Growth Week 13 — Day-90 Review and Evidence-Led Revision
 
-**Status:** IN PROGRESS — 30 Nov Monday / Day 85 execution complete within source limits. W08/origin pending coverage closed; Lumo/cache source gaps retry 4 Dec. Kubernetes query/UK investigation selected; implementation HOLD. Google/profile/private disposition and full Day-90 comparison/next-programme draft remain due 4 Dec.
+**Status:** IN PROGRESS — 30 Nov Monday / Day 85 execution complete within source limits. W08/origin pending coverage closed; Lumo/cache source gaps retry 4 Dec. Kubernetes query/UK investigation selected; implementation HOLD. Evening UK investigation and provisional Day-90/next-programme draft prepared; final Google/profile/private disposition, comparison and approval remain due 4 Dec.
 **Type:** Measurement / Content Optimisation / Decision
 **Priority:** P1
 **Scheduled:** 30 November–6 December 2026; execution Day 90 is Saturday 5 December.
@@ -27,9 +27,9 @@ Reach the Day-90 calendar point with comparable evidence, improve one mature opp
 | Day | Concrete outcome / remaining work | Executor / dependency |
 |---|---|---|
 | Mon 30 Nov | DONE within limits: fixed GSC retries, independent GA4 comparison/subsets, read-only lead reconciliation, stored Google states, public audit and bounded authority recheck. W08 28/origin14 coverage closed; Lumo/cache PARTIAL. Select Kubernetes query/UK investigation; changes HOLD. | Codex; canonical 018 captures/limits |
-| Tue 1 Dec | Prepare mature/young portfolio and align baseline/Day-30/Day-60/latest windows without treating domain growth as corporate acquisition. | Codex, review at existing 4 Dec execution |
-| Wed 2 Dec | Prepare UK/query-intent split for Kubernetes and terminal/explicit carry-over audit of weekly specs. Bounded source change only if cause is diagnosed. | Codex; no site change implied |
-| Thu 3 Dec | Prepare next-90-day priorities, capacity, first work item and measurement plan; retain unknown profile/client facts. | Codex draft; Ibrahim factual/programme approval, no sends/publication |
+| Tue 1 Dec | Provisional mature/young portfolio and dated checkpoint alignment prepared early 30 Nov evening; final comparable analysis remains 4 Dec without treating domain growth as corporate acquisition. | Codex, review at existing 4 Dec execution |
+| Wed 2 Dec | UK/query-intent split and weekly carry-over audit prepared early 30 Nov evening; verify parent-query/report discrepancy at 4 Dec review. Bounded source change only if cause is diagnosed. | Codex; no site change implied |
+| Thu 3 Dec | Next-90-day priorities, capacity, first work item and measurement draft prepared early 30 Nov evening; finalise 4 Dec; retain unknown profile/client facts. | Codex draft; Ibrahim factual/programme approval, no sends/publication |
 | Fri 4 Dec | Retry exact Lumo 23–29 Nov GSC/cache 17–30 Nov GSC+GA4; refresh Google/private/authority; finish checkpoint comparison, cluster decisions, next-programme draft and every acceptance disposition; prepare 5 Dec calendar close. | Codex; human fit/reply remains Ibrahim-owned, source lag carried to 7–11 Dec |
 
 **First concrete task executed:** source-boundary GSC retry of original W08 30 Oct–26 Nov, now 28/28. No remaining notification/VoiceOver question or duplicate reminder. Any source candidate stays isolated outside deployable main and needs its applicable publication authority; docs only on main.
@@ -106,3 +106,11 @@ No whole-week/Day-90 PASS. The plan above assigns all remaining deliverables and
 
 
 **30 Nov documentation validation:** Day85 and fixed/adjacent date counts, source-boundary/coverage/metric consistency, exact-path/new local links, privacy-marker/private-record-ID review and `git diff --check` PASS. Fresh analytics/cache and five breadcrumb regressions PASS; no full npm/build/visual certification for documentation-only maintenance. Existing automation prompt read back and matched; ACTIVE, schedule/end and target unchanged. Explicit task-only [skip netlify] staging/normal verified-origin push, no source deployment.
+
+### Monday evening continuation — 30 November 2026
+
+User authorised continuation. Codex completed UK/query-intent and source-overlap investigation, dated checkpoint/mature-young portfolio, explicit W01–W13 dispositions and the [Day-90 decision / next-programme draft](day-90-decision-and-next-programme-draft-2026-11-30.md), including proposed capacity and first read-only investigation spec. This advances Tuesday–Thursday preparation now; it does not complete Friday finalisation or approve a new programme. Fresh UK GSC 58/48 impressions, zero clicks, position 19/22.5 in 1–28 Nov vs 4–31 Oct; global 597/112,48.5/31.6. Country-table/card inconsistency NOT VERIFIED, Codex 4 Dec. **Mature revision HOLD**: no diagnosed harmful title/intent defect, no site change. Full filters/query sample/public sources in draft and 018. Morning account reads remain historical to this evening preparation.
+
+**Deliverable update:** provisional portfolio/weekly-status audit/next-programme draft DONE within stated scope; final source refresh, full aligned Day-90 analysis, criterion dispositions and next-programme approval remain NOT DONE for 4 Dec/verification tail. Missing historical cells remain NOT VERIFIED. All original/cohort/revision clocks and planned source retries unchanged; no duplicate reminder or deployment.
+
+**Evening documentation validation:** local Markdown target checks across the seven task files PASS; frozen baseline duration (45 dates), Day85 and displayed UK query sums58/48 checked; new evidence/draft privacy review and git diff --check PASS. No source change, so no full npm/build or new visual/accessibility result. Existing single automation reads these records; no schedule or prompt change needed. Concurrent Rockimals work was preserved and excluded from staging.

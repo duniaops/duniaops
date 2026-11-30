@@ -1,0 +1,132 @@
+# Day-90 Decision and Next-Programme Draft — 30 November 2026
+
+**Status:** DRAFT — preparation on Day 85, not final Day-90 closure or approval of another programme.
+**Programme owner:** Ibrahim Uylas. **Executor:** Codex.
+**Decision refresh:** 4 Dec pre-close; execution ends 5 Dec; complete-data verification 7–11 Dec under [017](017-organic-growth-data-verification-tail.md).
+**Evidence:** [018](018-organic-growth-measurement-ledger.md), [019](019-organic-growth-asset-register.md), current [016](016-organic-growth-week-13-day-90-review.md). Morning reads are dated approximately 09:00–09:10 GMT; the separate Kubernetes country/query read was captured approximately 18:22–18:24 GMT on 30 Nov. No new GA4/private/index read is implied by this evening draft.
+
+## Provisional decision
+
+Retain the existing five commercial clusters and protect their distinct buyer decisions. No cluster qualifies for SCALE from the available lead evidence. Prioritise unresolved indexing/processing and measurement limitations, then one DevOps/Kubernetes investigation; do not manufacture an article or title experiment to satisfy the Week 13 revision slot. HOLD is the evidence-supported implementation decision today.
+
+Primary outcome remains **0 verified qualified organic enquiries in the 30 Nov morning private read**, not three conversions: the three current raw GA4 generate_lead events carry the 27 Nov controlled-test annotation. End-to-end delivery for those three tested routes is DONE, with owner-confirmed notification receipt. Qualification and service fit are separate. One existing non-test enquiry remains insufficiently evidenced in that dated read; private fit/reply belongs to Ibrahim. No identities/messages/record IDs are copied here.
+
+## Checkpoint comparison and its limits
+
+| Checkpoint / capture | GSC window and property result | GA4 window and property result | Qualification / comparability |
+|---|---|---|---|
+| Frozen baseline, available by 4 Sep | 20 Jul–2 Sep: 472 impressions, 1 click, 0.2% CTR, position 54.6 | 7 Aug–3 Sep: 46 sessions, 31 engaged, four generate_lead events | 0 verified qualified organic; GSC baseline is **45 dates**, not 28. GA4 baseline predates 7 Sep Turkey→London timezone change. |
+| Day-30 dated capture, 9 Oct | 9 Sep–6 Oct, 28 dates: 384 impressions, 4 clicks, 1.0%, 37.8 | 11 Sep–8 Oct, 28 dates: 59 sessions, 35 engaged, three key events; Google organic 5 sessions / 3 engaged / 1 key event | Private qualification NOT VERIFIED at that capture; do not backfill from today's ledger. Current GA4 window uses London, prior comparison crosses timezone change. |
+| Late Day-60 review, 9 Nov | 11 Oct–7 Nov, 28 dates: 1,532 impressions, 8 clicks, 0.5%, 59.1 | 12 Oct–8 Nov, 28 dates: 30 sessions / 21 engaged / three **all key events**; google / organic 3 / 3 / 1 | Fresh private count 0 qualified organic; product hosts in GSC and QA/referrals/consent in GA4. All-key-event grain is not silently relabelled generate_lead. |
+| Pre-Day-90 Monday, 30 Nov | 1–28 Nov, 28 dates: UI-rounded 2.41k impressions, 7 clicks, 0.3%, 52.2 | 2–29 Nov, 28 dates: 48 sessions / 30 engaged / three raw **generate_lead**; google / organic 3 / 3 / 0 | Private count 0 qualified organic; three known 27 Nov tests annotated, no safe row-level exclusion in this report. Day 85, not Day 90. |
+
+This is an aligned inventory of dated checkpoints, **not a comparable corporate growth series**. GSC domain totals include product subdomains, page inventory changed, baseline duration differs, GA4 timezone/event-grain and consent differ. No baseline-to-latest percentage, conversion rate or causal programme lift is calculated. Frozen baseline is preserved. Historical 4–31 Oct GSC and 5 Oct–1 Nov GA4 rereads on 9 Nov are retained separately in 018; 30 Nov GA4's previous 5 Oct–1 Nov window remains 33 sessions / 21 engaged / four raw generate_lead. Earlier Day-30/Day-60 per-page matrices are incomplete: missing cells stay NOT VERIFIED, never inferred from domain totals. Final 4 Dec/7–11 Dec comparison must label source boundaries independently.
+
+## Mature-page portfolio — equivalent rolling duration, not causal cohorts
+
+The following GSC exact corporate-page rows are all-country/device Web performance, no query filter. Day-60 is 11 Oct–7 Nov; latest is 1–28 Nov, each 28 dates. The windows overlap seven dates and asset/revision ages differ. Values are impressions / clicks / position. Original first-live and revision cohort results remain separate in 019/018.
+
+| Cluster / exact www path | Late Day-60 | 30 Nov morning | Provisional disposition / next evidence |
+|---|---|---|---|
+| DevOps service `/services/devops-and-cloud-consultancy` | 143 / 0 / 63.2 | 113 / 1 / 51.4 | **HOLD / first investigation priority**. One click is an early service signal, not proven non-brand qualified demand. |
+| Kubernetes `/blog/kubernetes-consultant-or-permanent-hire-uk` | 146 / 0 / 29.8 | 597 / 0 / 48.5 | **HOLD implementation**; UK segmentation below contradicts a simple UK ranking-decline claim. |
+| DevOps guide `/blog/when-to-hire-devops-consultancy-uk` | 27 / 0 / 20.9 | 3 / 0 / 28 | **HOLD**; tiny changing query mix, not a reason to duplicate the buyer guide. |
+| Rescue service `/services/software-project-rescue` | 46 / 0 / 35 | 137 / 0 / 38.4 | **HOLD**, retain high-intent destination and proof/checklist paths. |
+| Rescue guide `/blog/software-project-rescue-uk` | 34 / 0 / 29.7 | 25 / 0 / 9 | **HOLD**, low volume despite better reported position; no snippet mandate. |
+| Support service `/services/application-support-maintenance` | 137 / 0 / 76 | 237 / 0 / 66.3 | **HOLD**, relevance/authority before CTR at low rank. |
+| Support guide `/blog/can-a-new-company-maintain-software-it-did-not-build` | NOT VERIFIED in that matrix | 21 / 0 / 23.8 | **HOLD**, 16 Nov indexed state supersedes earlier non-indexed notes. No fresh index read tonight. |
+| Custom service `/services/custom-software-development` | 21 / 0 / 80.7 | 60 / 0 / 48.4 | **HOLD**, preserve commercial priority; investigate guide eligibility separately. |
+| Cost guide `/blog/bespoke-software-development-cost-uk` | Original full-daily cohort 10 Oct–6 Nov: 0 / 0 / no rank; not the rolling row | NOT VERIFIED rolling row; 30 Nov stored Index URL unknown | **INVESTIGATE, implementation HOLD**, Codex 4 Dec; original 9 Oct first production differs from 5 Oct front matter. |
+| AI service `/services/ai-software-development` | 374 / 0 / 74 | 472 / 0 / 58.6 | **HOLD**, stronger visibility remains far from reliable buying conversion. |
+| AI comparison `/blog/ai-consultant-vs-ai-development-company` | 238 / 0 / 79 | 356 / 0 / 79.3 | **HOLD**, no CTR-only rewrite at this position. |
+
+No winning cluster is declared. DevOps is the **first research priority**; Custom indexing and W08 Google processing are dependencies. **STOP** quota-driven new articles, unsupported site-wide rewrites and repeat tests of closed delivery/VoiceOver checks. This stops activities, not a commercial service. Revising an asset remains conditional on an observed defect or a specific intent/snippet hypothesis, not the presence of a 50-impression threshold alone.
+
+## Kubernetes country/query decision — fresh evening read
+
+Source: authenticated GSC `sc-domain:duniaops.com`, Web (text), Daily, **Exact URL** `https://www.duniaops.com/blog/kubernetes-consultant-or-permanent-hire-uk`, all devices, no query filter. Fixed comparison **1–28 Nov vs 4–31 Oct**, full requested historical ranges; report freshness **4 hours**. This is not a new latest-source-boundary determination; the morning standard report ended 28 Nov. After visible Countries→United Kingdom selection, Country filter **United Kingdom** is confirmed and the URL shows `country=gbr`.
+
+- Fresh all-country cards agree with morning: 597 vs 112 impressions, 0/0 clicks, 0%/0% CTR, position 48.5 vs 31.6.
+- **Country-filtered cards: 58 vs 48 impressions, 0/0 clicks, 0%/0% CTR, position 19 vs 22.5.** UK visibility/aggregate position improved; no stable-query or causal improvement is established.
+- Before filtering, six displayed country rows total only **159 current impressions**, not the 597 card total. This unreconciled report-grain discrepancy is explicit: do not calculate a complete country share or assign the remainder to particular markets. Country-filtered cards and query rows agree at 58/48; that verifies the bounded UK view, not reconciliation of all-country totals. Codex rechecks the same filter/grain at 4 Dec.
+- UK query table **13/13 displayed rows** inspected across both pages; all have zero clicks. Visible rows are not proof of the complete non-anonymised query population or all demand. None of these displayed queries explicitly contains the consultant-versus-permanent-hire comparison; absence from visible rows does not prove absence of demand.
+
+| UK-country visible query | Impressions current / previous | Position current / previous |
+|---|---:|---:|
+| kubernetes consultancy | 11 / 6 | 21.8 / 43.7 |
+| kubernetes consultant | 10 / 3 | 15.6 / 36.3 |
+| kubernetes consulting uk | 6 / 10 | 14.3 / 10 |
+| kubernetes platform consultancy uk | 5 / 2 | 10.6 / 6.5 |
+| kubernetes consultants | 5 / 4 | 39.2 / 59.5 |
+| kubernetes consultancy uk | 4 / 4 | 12.3 / 6.8 |
+| uk kubernetes consultants | 4 / 1 | 14 / 9 |
+| uk kubernetes platform experts | 4 / 3 | 18.5 / 33.7 |
+| kubernetes consultants uk | 3 / 2 | 14 / 5 |
+| uk kubernetes platform consultancy | 2 / 5 | 9 / 4.8 |
+| uk kubernetes platform consultants | 2 / 5 | 16.5 / 14.4 |
+| uk kubernetes support | 1 / 3 | 40 / 37.7 |
+| kubernetes consultancy services | 1 / 0 | 59 / no meaningful rank |
+
+**Intent/overlap check:** source `content/blog/kubernetes-consultant-or-permanent-hire-uk.md` already answers consultant versus ongoing hire, includes a decision table, operational ownership, handover boundaries and two contextual links to the DevOps commercial parent. `services/devops-and-cloud-consultancy.html` reciprocally links this specific decision and the broader when-to-hire guide; its Health Check is the commercial destination. A generic consultant-service rewrite would overlap that parent. No missing contextual path or diagnosed title defect was found in this bounded source review.
+
+Bounded public search on 30 Nov approximately 18:25–18:26 GMT used `Kubernetes consultant UK consultancy permanent hire decision`, `Kubernetes consultant permanent employee UK platform engineering` and `Kubernetes consultancy UK services consulting`. This was a search-tool sample, **not a controlled Google UK ranking capture, keyword volume estimate or exhaustive SERP**. Direct primary pages verified:
+
+- [LiveWyer Kubernetes Consulting](https://livewyer.io/products/kubernetes-consulting/) sells scoped engineering assistance, reviews and delivery, supporting a commercial-services interpretation of broad consultant terms.
+- [Computacenter Containers Review & Roadmap](https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/717719932573876) describes assessment, capability gaps and an improvement roadmap on Digital Marketplace; another service-intent example.
+- [ControlPlane Senior Cloud Native Consultant](https://job-boards.eu.greenhouse.io/controlplane/jobs/5017510101) is a full-time vacancy, showing recruitment ambiguity in the bounded search. No demand or general market mix is inferred from one vacancy.
+
+**Decision:** query-intent ambiguity is plausible; a harmful title/intent mismatch is **NOT VERIFIED**. Retain the specific comparison angle and existing links. **HOLD title/meta/body, Codex decision refresh 4 Dec**. Before any candidate, inspect the parent service's equivalent UK/query rows and check whether a repeated buyer-query cohort calls for a change; do not infer cannibalisation just because two pages share vocabulary. Keep known query strings stable for comparisons, distinguish country UK from a query containing “uk”, and record a single-variable hypothesis before editing. No new article outline/draft, source change or deployment is part of this decision.
+
+## Publication age and revision clocks
+
+All 14 core assets are older than 28 days on 30 Nov. This does not repair historical missing first-7/14-day records. W08 original full daily **30 Oct–26 Nov** coverage is DONE; its 9 Nov technical/link, 12 Nov origin, 16 Nov cache and 19 Nov consent-copy annotations prevent a clean original-only impact claim. W07 19 Oct revision's **20 Oct–16 Nov** coverage is DONE. Original publication, later revision and report capture dates stay distinct.
+
+Lumo corporate case first live **22 Nov 08:54:06.813 GMT**, compact revision about 09:32 and banner about 11:49: original intended **23–29 Nov** first seven full dates are only 6/7 in morning GSC. It is young proof, not comparable with mature clusters. GA4 property-calendar 7/7 is not case-page traffic. Lumo product-subdomain clicks and App Store visits are not corporate enquiries. No revision/publication clock is reset by scheduled builds or this draft.
+
+## Weekly-status audit — explicit dispositions, not blanket PASS
+
+| Week / spec | Evidence disposition on 30 Nov | Remaining owner / date |
+|---|---|---|
+| W01 / 004 | Foundation DONE; later taxonomy/form work tracked separately. | No recurring foundation retest; preserve dated evidence. |
+| W02 / 005 | Production DONE; 28-day readings recorded 9 Oct in 003. Composite historical 7-day checkpoint NOT VERIFIED despite reconstructed GSC performance. | Carry historical evidence gap to final 4 Dec/11 Dec disposition; Codex, no fabricated backfill. |
+| W03 / 006 | Production DONE; guide indexed in 16 Nov inspection. Earlier discovery discrepancy cause NOT VERIFIED. | Codex 4 Dec review relevance; no stale non-indexed claim. |
+| W04 / 007 | Production/original28 coverage DONE; historical first7/14 gaps NOT VERIFIED. Mature UK investigation done within bounds; revision HOLD. | Codex 4 Dec decision; gaps remain explicitly historical. |
+| W05 / 008 | Production/original28 coverage DONE, actual cost-guide first-live 9 Oct. Stored Google discovery/cause NOT VERIFIED; site eligibility passes. | Codex 4 Dec read-only retry, technical28 in tail. |
+| W06 / 009 | Production/first28 coverage DONE; authorised AI route delivery DONE, notification owner-confirmed. | Preserve closed checks; no repeat production submission. |
+| W07 / 010 | Revisions and 28-date coverage DONE; no causal performance claim. | No repeated old partial; use latest rolling context. |
+| W08 / 011 | Production/original28 coverage and owner-confirmed VoiceOver/three-route delivery DONE; post-fix Google reprocessing NOT VERIFIED. | Codex 4 Dec Google/cache14 retries, later revision clocks below. |
+| W09 / 012 | Production decision/late Day-60 review DONE; no blanket gate PASS with Google/private exceptions. | Codex 4 Dec evidence/disposition; Ibrahim private fit. |
+| W10 / 013 | Approved 9 Nov schema/link release DONE, 7/14-date coverage DONE; optional rewrite HOLD. | Codex technical28 7 Dec/retry11 Dec. |
+| W11 / 014 | Diagnosed origin/cache releases DONE; three-route delivery DONE; cache14 PARTIAL, private fit NOT DONE in morning read. | Codex 4 Dec source retry; Ibrahim fit, no new message authority. |
+| W12 / 015 | Approved Lumo publication DONE; Friday D1/D2/D4/D6 DONE within scope; D3/D5 and A4 external execution NOT VERIFIED. | Codex 4 Dec preparation/disposition; actual outreach/profile/review actions require authority/facts. |
+| W13 / 016 | IN PROGRESS; Monday evidence and this provisional portfolio/next-programme draft DONE within stated limits. Final refresh, dispositions and Day-90 decision NOT DONE. | Codex 4 Dec pre-close/5 Dec calendar checkpoint, 7–11 Dec final evidence. |
+
+This audit inventories each weekly delivery and its remaining exception; it does not mark every historic acceptance box DONE. Detailed acceptance criteria stay in the source specs. Final Week13 criterion-by-criterion classification remains due 4 Dec.
+
+## Next 90-day proposal — capacity and first work item
+
+**Not approved or scheduled.** No continuation beyond the current automation's 11 Dec end is created. Ibrahim decides the next start/end and capacity after final evidence. Proposed operating capacity: one active investigation/improvement at a time, one preparation/read session plus one review/measurement session per week, and at most one bounded implementation candidate in a two-week cycle. These are planning limits, not a promised time budget or publication quota. Maximum two primary public assets per week remains the ceiling; default new-article commitment is **zero** until buyer need, overlap and factual proof support one.
+
+| Proposed relative period | Priority / concrete outcome | Gate |
+|---|---|---|
+| Weeks1–2 | Resolve or explicitly hand over remaining cost-guide/Lumo discovery, W08 processing and attribution/QA-report limitations. Finish first work item below. | Fresh source reads, no requests/settings changes by default; missing access/facts stated precisely. |
+| Weeks3–6 | One diagnosed DevOps/commercial improvement, or continue HOLD. Review rescue/support buyer paths next if page/query evidence overtakes DevOps. | First spec must establish cause, distinct intent, evidence and one variable. Publication only with applicable authority. |
+| Weeks7–10 | Evaluate approved change's complete 7/14/28-day cohorts; strengthen proof/authority using real eligible facts and authorised destinations. | Do not manufacture client quotes/reviews or send prepared drafts without authority. |
+| Weeks11–13 | Refresh comparable source-specific windows, reconcile qualified leads privately, decide scale/revise/hold/stop and next capacity. | At least one privately verified qualified organic enquiry attributable to the originating cluster before considering SCALE; delivery volume alone insufficient. |
+
+**First work item — DevOps/Kubernetes UK intent and report consistency (draft implementation spec):**
+
+- **Problem:** article has 597 global impressions/no clicks while UK-filtered result is 58/no clicks with improving aggregate position. Displayed country rows do not reconcile with global cards. Broad visible service queries do not establish failure of the comparison title or a missing article.
+- **Scope:** read-only exact article **and commercial-parent** UK/all-country page/query views with identical complete windows; reconcile country/table/card grain as far as UI evidence permits. Review overlap and existing conversion path. If the difference is unresolved, record NOT VERIFIED rather than invent a cause.
+- **Executor/owner:** Codex executes; Ibrahim approves service claims and any external publication. First evidence refresh remains current programme **4 Dec**; a subsequent programme date is unassigned until approved.
+- **Acceptance:** exact ranges, source boundary/freshness, filters and query inclusion strings recorded; global/UK and page/query grains separated; anonymisation/discrepancy documented; parent/service overlap assessed; one decision **HOLD or one bounded candidate** with factual basis and no duplicate public intent. A HOLD meets this investigation's outcome.
+- **Conditional implementation:** only a diagnosed candidate gets an isolated local branch/worktree outside deployable main, regression coverage if behaviour changes, applicable full npm/site/content/link/desktop/mobile checks and a concrete reviewable diff. No speculative copy is prepared just to produce a diff. No deployment/indexing/settings authority is implied.
+- **Measurement:** preserve pre-change exact-page/query/country baseline; if approved/live, annotate actual first-live timestamp and full daily D+7/14/28 windows, keep rolling windows separate. GSC latest source-complete date and GA4 prior complete day independent; GA4 requires actual landing/hostname grain to support a page claim and privacy-safe QA exclusion where available. Netlify/private qualification remains business source of truth. No paid SEO tool required.
+
+## Outstanding data and finalisation gates
+
+- **4 Dec, Codex:** retry unchanged Lumo **23–29 Nov** GSC and cache **17–30 Nov** GSC/GA4. Repeat UK/report consistency and parent overlap; fresh Google/private/authority reads; final Week13 deliverable/acceptance dispositions and checkpoint analysis. No repeated unchanged human questions.
+- **7 Dec/retry11 Dec, Codex:** technical/link **10 Nov–7 Dec**, Lumo14 **23 Nov–6 Dec**. **11 Dec:** origin28 **13 Nov–10 Dec**. Keep unavailable dates PARTIAL.
+- **11 Dec handover, Ibrahim owner:** cache28 **17 Nov–14 Dec**, Lumo28 **23 Nov–20 Dec** exceed the existing tail. Proposed18/21 Dec agent reads require separately authorised continuation; not scheduled or completed today.
+- **Human/external gates:** private fit decision and any factual programme approval remain Ibrahim-owned; eligible review recipient/profile destination and actual distribution are NOT VERIFIED. Prepared authority drafts do not count as earned links/reviews. No new request for closed VoiceOver or receipt checks.
+- **Validation:** documentation-only preparation; local link/date/record/privacy consistency and git diff --check recorded in016 after execution. No site source, new test form, publication or deployment. Full npm test not rerun for this docs-only draft; morning bounded checks retain their own date/scope.
