@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="362" viewBox="0 0 480 362" role="img" aria-labelledby="title desc">
+<title id="title">Agree the conditions for a controlled cutover</title>
+<desc id="desc">Before changing the live workflow, check agreed rules against normal and exceptional cases, reconcile records and choose the authoritative source, and assign an operational owner with a recovery route. The business agrees readiness; these are not measured completion scores.</desc>
+<rect width="480" height="362" rx="20" fill="#f5f1e9"/>
+<g font-family="Arial, sans-serif" fill="#172c44">
+<text x="28" y="40" font-size="15" letter-spacing="2" font-weight="700" fill="#526579">BEFORE CUTOVER</text>
+<text x="28" y="75" font-size="26" font-weight="700">Make readiness explicit</text>
+<rect x="24" y="98" width="432" height="70" rx="12" fill="white" stroke="#d6d9d7"/><path d="M42 120h17v17H42z" stroke="#547080" stroke-width="2" fill="#edf3f3"/><text x="77" y="123" font-size="24" font-weight="700">Rules checked</text><text x="77" y="151" font-size="21" fill="#42566a">Normal + exceptional cases</text>
+<rect x="24" y="179" width="432" height="70" rx="12" fill="white" stroke="#d6d9d7"/><path d="M42 201h17v17H42z" stroke="#547080" stroke-width="2" fill="#edf3f3"/><text x="77" y="204" font-size="24" font-weight="700">Records reconciled</text><text x="77" y="232" font-size="21" fill="#42566a">One agreed source of truth</text>
+<rect x="24" y="260" width="432" height="70" rx="12" fill="white" stroke="#d6d9d7"/><path d="M42 282h17v17H42z" stroke="#547080" stroke-width="2" fill="#edf3f3"/><text x="77" y="285" font-size="24" font-weight="700">Responsibility assigned</text><text x="77" y="313" font-size="21" fill="#42566a">Owner + recovery + handover</text>
+</g>
+</svg>

@@ -6,7 +6,19 @@
     <description>Practical articles about software development, AI, DevOps, cloud engineering, booking platforms and mobile products.</description>
     <language>en-gb</language>
     <atom:link href="https://www.duniaops.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Outgrowing Excel? When to Build a Custom Business App—and When Not To</title>
+      <link>https://www.duniaops.com/blog/outgrowing-excel-when-to-build-a-custom-business-app-and-when-not-to</link>
+      <guid isPermaLink="true">https://www.duniaops.com/blog/outgrowing-excel-when-to-build-a-custom-business-app-and-when-not-to</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Decide whether to improve Excel, buy a ready-made tool or build a custom business app by comparing workflow fit, risk, ownership and the cost of change.</description>
+      <author>info@duniaops.com (DuniaOps Team)</author>
+      <category>Software Consultancy</category>
+      <category>Spreadsheet Workflows</category>
+      <category>Custom Business Applications</category>
+      <category>Build or Buy</category>
+    </item>
     <item>
       <title>Building a Privacy-First iOS App: Lessons from Lumo</title>
       <link>https://www.duniaops.com/blog/building-a-privacy-first-ios-app-lessons-from-lumo</link>
