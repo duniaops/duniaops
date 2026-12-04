@@ -1,6 +1,6 @@
 # Organic Growth Week 09 — Day-60 Production Gate
 
-**Status:** 30 Nov W08 original28/origin14 coverage DONE; three-route delivery/notification and owner-confirmed VoiceOver DONE. Google/private/authority exceptions remain; no blanket gate PASS. New source gaps and Week13 decision Codex4 Dec.
+**Status:** Production/lateDay60 decision retained with explicit exceptions.4 Dec private target qualified organic 0 NOT DONE; W08 delivery/VoiceOver closed, cache 14 DONE; Google exceptions NOT VERIFIED, Codex 7/11 Dec. No blanket gate PASS.
 **Type:** Programme Gate / Measurement / Recovery
 **Priority:** P1
 **Scheduled:** 2–8 November 2026; execution Day 60 is 5 November.
@@ -210,3 +210,8 @@ Ibrahim explicitly confirmed that all three controlled-test notifications arrive
 ### 30 November — verification carry-over narrowed
 
 W08 original28/origin14 GSC source coverage is now **DONE**; prior partial retries close. Exact values/filters/rows and source/live annotations in [018](018-organic-growth-measurement-ledger.md). Three-route acknowledgement/Netlify/GA4 plus owner-confirmed notification remains DONE, VoiceOver remains owner-confirmed DONE, no repeat tests/questions. Google W05 URL unknown/W08 stored 2 Nov enhancement reprocessing and human fit remain open; newly inspected Lumo case URL unknown. Codex Google/private/authority follow-up 4 Dec; no indexing/validation request or private write. New cache14/Lumo7 source gaps retry fixed intended windows 4 Dec. Week 13 chosen Kubernetes investigation/implementation HOLD in 016; no blanket gate/programme PASS or quota change. Fresh live audit/bounded analytics/breadcrumb checks pass, no deployment/full-suite/accessibility certificate.
+
+
+### 4 December — final-week source follow-through
+
+Fresh same historical11 Oct–7 Nov GSC 1,532 impressions/8 clicks/0.5%/59.1; GA4 same12 Oct–8 Nov 30 sessions/21 engaged/3 selected generate_lead, original all-key-event capture retained separately. Exact page matrix/filters/caveats in 018. Fresh private0 qualified organic, existing insufficient_evidence fit/reply Ibrahim-owned,11 Dec disposition; routine reads Codex 7/11 Dec, no private write/contact. W08 original 28/origin 14 and delivery/VoiceOver remain DONE; cache 14 closes4 Dec. Cost/Lumo stored discovery and W08 post-fix processing NOT VERIFIED. Current16-page public eligibility passes; no whole gate/programme PASS or site-wide inference. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).

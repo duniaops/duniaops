@@ -1,6 +1,6 @@
 # Organic Growth — Day-90 Complete-Data Verification
 
-**Status:** Planned
+**Status:** PLANNED — 4 Dec carry-in reconciled; pre-close draft/criterion dispositions ready, execution Day 90 remains 5 Dec. Technical28/Lumo 14/origin 28/Excel 7 and final source-window/approval work due7–11 Dec; not completed early.
 **Type:** Measurement / Programme Close
 **Priority:** P1
 **Scheduled:** 7–11 December 2026
@@ -81,3 +81,16 @@ The [Day-90 decision / next-programme draft](day-90-decision-and-next-programme-
 ### 1 December — approved Excel article cohort added within existing tail
 
 User-commissioned W13-A published 1 Dec 00:15:17.115 GMT, 8839973 / Netlify 6b0e118575a16528059e5640; source/live/asset/validation evidence in 018/019. Distinct buyer guide, not another planned quota. First full daily 7 dates **2–8 Dec**, due 8 Dec; **Codex reads 11 Dec** in existing Friday run, not a full cohort on 7 Dec. Use latest source-complete GSC boundary and independent GA4 complete prior day; missing dates PARTIAL, page grain separate from property totals. **14 dates 2–15 Dec / 28 dates 2–29 Dec** exceed tail: Ibrahim owns 11 Dec handover, later agent reads require authorised continuation. No duplicate automation or extension. Existing technical/origin/Lumo/cache ranges and 4 Dec/5 Dec/7–11 Dec commitments unchanged; Google index/performance of new article NOT VERIFIED, no request.
+
+
+### 4 December — pre-close complete, exact tail work retained
+
+[016](016-organic-growth-week-13-day-90-review.md) has Friday D1–D6/A1–A7 dispositions and [updated decision draft](day-90-decision-and-next-programme-draft-2026-11-30.md); [018](018-organic-growth-measurement-ledger.md) is canonical fresh evidence. **Lumo 23–29 Nov GSC 7/7 and cache 17–30 Nov GSC/GA4 14/14 DONE**; remove those retries. Excel now stored-indexed from 2 Dec 23:44:12 crawl, not performance/lead proof. Earlier closed cohorts, owner-confirmed VoiceOver/notifications remain closed. Fourteen mature core originals, Lumo/Excel young, distinct revision clocks retained.
+
+**Codex 7 Dec:** establish GSC latest source-complete date and independent GA4 prior complete day; capture final programme28-date windows **8 Nov–5 Dec versus 11 Oct–7 Nov** if both sources cover5 Dec, otherwise explicit intended/actual subsets PARTIAL and retry 11 Dec. Keep source-specific latest rolling context separately labelled; do not replace the fixed final range with a more convenient later one. Preserve frozen baseline and identical Day 30/lateDay60 captures/rereads. Reconcile private lead source and Google exceptions read-only; current4 Dec 0 qualified organic, target NOT DONE. No need to repeat the unchanged historical checkpoint UI reads if their exact fixed ranges/source definitions are unchanged; final comparison may cite4 Dec dated evidence.
+
+**Fixed cohorts:** technical 28 **10 Nov–7 Dec →7/retry 11 Dec**; Lumo 14 **23 Nov–6 Dec →7/retry 11 Dec**; origin 28 **13 Nov–10 Dec →11 Dec**; Excel 7 **2–8 Dec →11 Dec**. Readiness on 7 Dec does not make same-day technical end or8 Dec Excel data available. Preserve missing dates as PARTIAL; no shortened replacement. Original W08 ranges span9/12/16/19 Nov changes. Source/page/hostname/query grain andQA annotation remain018 contract.
+
+**Codex 7/11 Dec final disposition:** cost-guide/Lumo unknown stored discovery, W08 invalid Breadcrumbs from 2 Nov crawls despite public eligibility; no request. UK article/parent investigation DONE/HOLD; historical country/card discrepancy cause NOT VERIFIED, carry limitation rather than pretend resolved. Profiles/review eligibility/actual distribution NOT VERIFIED; prepared drafts remain unsent. Ibrahim owns existing private fit/reply and next-programme factual approval; no repeated closed checks or unchanged question. Approval of next-programme capacity/first spec remains required for final programme completion, not inferred from a prepared draft.
+
+**11 Dec handover to Ibrahim:** cache 28 **17 Nov–14 Dec**, Lumo 28 **23 Nov–20 Dec**, Excel 14 **2–15 Dec**, Excel 28 **2–29 Dec** extend beyond tail. Record intended ranges, read after end/source lag, owner and evidence location. No automatically scheduled18/21/30 Dec reads, extension or new programme. Preserve single existing Monday/Friday09:00 automation, end11 Dec; do not close017/master merely because calendar execution ends 5 Dec.

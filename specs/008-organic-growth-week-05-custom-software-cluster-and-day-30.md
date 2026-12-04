@@ -1,6 +1,6 @@
 # Organic Growth Week 05 — Custom Software Cluster and Day-30 Check
 
-**Status:** Both assets live; 27 Nov technical/link 10–23 Nov coverage DONE, 14/14: parent 20/0/25.5, guide 0/0/no rank. Cost-guide Index still URL unknown, cause NOT VERIFIED, Codex 30 Nov. Original clocks unchanged; no request/site change.
+**Status:** Production/original 28 complete.4 Dec cache 17–30 Nov GSC 14/14 DONE, parent 47/0/39.2, guide 0/0. Cost stored URL unknown, cause NOT VERIFIED, Codex 7/11 Dec; actual9 Oct publication retained.
 **Type:** Commercial Service Page / Blog Article / Measurement
 **Priority:** P1
 **Scheduled:** 5–11 October 2026
@@ -176,3 +176,8 @@ Technical/link intended **10–23 Nov**, GSC actual **10–21 Nov, 12/14 PARTIAL
 Fresh exact cost-guide stored Index remains **URL unknown**, no detected sitemap/referrer/crawl; cause NOT VERIFIED, **Codex 30 Nov**, no live test/index request. Public URL passes HTTP 200/self-canonical/no noindex/sitemap; submitted sitemap Success/read 23 Nov/51 pages matches public 51. Original source `content/blog/bespoke-software-development-cost-uk.md`, www canonical, **9 Oct 16:39 BST** first-live and completed **10 Oct–6 Nov** original cohort remain unchanged.
 
 Technical/link **10–23 Nov DONE, 14/14**, GSC standard 25 Nov/freshness 3.5h, Exact URL/Web/daily/all countries/devices/no query filter: Custom Software **20 impressions/0 clicks/0%/25.5**, guide 0/0/no meaningful rate/rank. Cache **17–23 Nov DONE, 7/7**: parent 14/0/0%/4.9, guide 0/0. Independent GA4 full-window property context and intervening changes are in 018; no discovery/link/cache-impact conclusion. Coverage closed; next technical **10 Nov–7 Dec → 7 Dec/retry 11 Dec**. No article, copy, source or deployment change.
+
+
+### 4 December — final-week source follow-through
+
+Fresh stored cost guide URL unknown, no detected sitemap/referrer/crawl; not a current discovered-not-indexed claim. Public HTTP/canonical/robots/sitemap eligibility passes. Cause **NOT VERIFIED**, Codex 7/11 Dec disposition, no request. Cache17–30 Nov GSC 14/14 now DONE, parent 47 impressions/0 clicks/39.2, guide 0/0/no rank. Same historical Day 30/lateDay60 ranges refreshed in 018, not silent baseline replacement. New commissioned Excel guide 1 Dec is a distinct workflow-fit buyer decision and now indexed, not evidence the cost guide succeeded. Source/live/first-live/front-matter dates unchanged. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).

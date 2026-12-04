@@ -1,6 +1,6 @@
 # Organic Growth Week 12 — Authority and Second Proof
 
-**Status:** Week12 Friday dispositions retained: D1/D2/D4/D6 DONE within scope, D3/D5 NOT VERIFIED; A4 external execution NOT VERIFIED. 30 Nov Lumo first-seven GSC6/7 PARTIAL, retry4 Dec; W08 original28/origin14 DONE. Three-route end-to-end delivery DONE; no new publication/outreach.
+**Status:** Week 12 scoped D1/D2/D4/D6 DONE, D3/D5/A4 external execution NOT VERIFIED.4 Dec Lumo 23–29 Nov GSC 7/7 DONE0/0, stored URL unknown, Codex 7/11 Dec. No new outreach/review action.
 **Type:** Proof / Distribution / Authority
 **Priority:** P1
 **Scheduled:** 23–29 November 2026
@@ -215,3 +215,8 @@ The three-route form/notification closure remains DONE and is not retried. Remai
 ### 30 November — Lumo first-seven-date read and authority carry-over
 
 Lumo original intended **23–29 Nov** GSC actual 23–28 Nov **6/7 PARTIAL**, exact case URL/Web/daily, 0 impressions/clicks/no rank, standard boundary28 Nov/freshness3h. Codex repeats intended range **4 Dec**. Independent GA4 same intended calendar range **7/7**, property 12 sessions/5 engaged/53 events/3 raw generate_lead; no hostname/case-page filter and known27 Nov tests annotated, not Lumo acquisition. Stored case URL Inspection URL unknown/no detected sitemap/referrer/crawl, cause NOT VERIFIED, Codex 4 Dec; public eligibility passes, no Google request. Original22 Nov first-live/compact/banner annotations and 7 Dec Lumo14 observation unchanged. W08 original28/origin14 now DONE, delivery/owner-confirmed notification/VoiceOver remain closed. Fresh public profile searches/The Org support read still cannot establish GBP/Clutch/eligible-client facts or actual Lumo posting. Prepared drafts unsent, no earned link/review; Codex 4 Dec preparation/disposition. Week12 Friday outcomes remain dated, not a new whole-week PASS. Current Week13 plan016 and [018](018-organic-growth-measurement-ledger.md) hold exact captures/limits.
+
+
+### 4 December — final-week source follow-through
+
+Lumo original 23–29 Nov first7 GSC dates now7/7,0 impressions/clicks, no meaningful rank; coverage **DONE**, old6/7 retry closed. Stored corporate-case URL unknown, no detected sitemap/referrer/crawl, cause NOT VERIFIED; separate product subdomain excluded. Lumo 14 23 Nov–6 Dec observe 7/retry 11 Dec; 28 23 Nov–20 Dec Ibrahim 11 Dec handover. Bounded exact-brand public research/primary The Org read and fresh Links2 external/homepage/crunchbase.com,294 internal do not verify owned GBP/Clutch/review destination, eligible direct client or actual posting. D3/D5/A4 remain NOT VERIFIED; prepared support/review/social copy unsent/no earned-result claim. Codex 11 Dec final disposition, Ibrahim relationship/permission facts. No repeated unchanged question. Full evidence in 018/distribution brief. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).

@@ -1,6 +1,6 @@
 # Organic Growth Week 04 — DevOps Cluster
 
-**Status:** Production complete; dated original 28-day observations retained, historical 7/14-day gaps NOT VERIFIED. 30 Nov mature Kubernetes query/UK investigation selected (rolling597/112 impressions, no clicks), implementation HOLD, Codex4 Dec; no quota revision.
+**Status:** Production/original 28 coverage complete, historical first7/14 gaps NOT VERIFIED.4 Dec UK article/parent investigation DONE; implementation HOLD, no diagnosed title/intent defect. Codex 7/11 Dec final disposition.
 **Type:** Commercial Optimisation / Blog Article
 **Priority:** P1
 **Scheduled:** 28 September–4 October 2026
@@ -115,3 +115,8 @@ Fresh exact-page GSC rolling 1–28 Nov vs 4–31 Oct: Kubernetes buyer guide 59
 ### 30 November evening — UK-filtered investigation completed; HOLD
 
 Fresh approximately 18:22–18:24 GMT Exact URL/Web/Daily/all-device GSC 1–28 Nov vs 4–31 Oct, Country United Kingdom: **58/48 impressions, 0/0 clicks, 0% CTR, position 19/22.5**, freshness 4h. Global cards 597/112 and 48.5/31.6; displayed country rows do not reconcile with global total, cause NOT VERIFIED. All 13 visible UK query rows inspected; no explicit consultant-versus-permanent-hire term in the displayed sample, not proof of absent demand. Source comparison article already links commercial parent twice; parent reciprocally links both distinct buyer guides. Bounded primary-source search shows service and recruitment ambiguity. **HOLD title/meta/body**; UK aggregate does not support a UK decline claim or diagnose harmful intent mismatch. Codex 4 Dec parent-query/report-consistency follow-up, no new article/site edit. Exact query table, sources and limits in the [Day-90 decision / next-programme draft](day-90-decision-and-next-programme-draft-2026-11-30.md) and 018. Original/revision/legacy cohorts and historic gaps unchanged.
+
+
+### 4 December — final-week source follow-through
+
+Fresh5 Nov–2 Dec vs 8 Oct–4 Nov exact-page UK GSC: Kubernetes54/60 impressions,0/0 clicks,18.5/22.3; DevOps parent 98/133,1/0,55.1/64.2. Distinct visible query mixes and existing reciprocal paths do not establish cannibalisation. Same historical1–28 Nov country/card mismatch persists, cause NOT VERIFIED. **Investigation DONE, HOLD title/meta/body**, Codex 7/11 Dec final decision. Full queries/filters/checkpoint matrix in 018; publication5/7 Oct,19 Oct service revision and missing historical7/14 records remain unchanged. No source change or forced revision. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).

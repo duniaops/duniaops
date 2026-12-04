@@ -1,6 +1,6 @@
 # Organic Growth Week 08 — First Proof and Handover Checklist
 
-**Status:** 30 Nov original W08 28-date and origin14 GSC coverage DONE. Stored Google enhancement reprocessing NOT VERIFIED, Codex 4 Dec. Cache14 source gap PARTIAL; delivery/notification and owner-confirmed VoiceOver DONE.
+**Status:** Production/original 28/origin 14 and owner-confirmed VoiceOver/delivery DONE.4 Dec cache 14 GSC/GA4 coverage DONE. Stored Google invalid Breadcrumbs still2 Nov crawls, reprocessing NOT VERIFIED, Codex 7/11 Dec.
 **Type:** Proof Page / Linkable Resource
 **Priority:** P1
 **Scheduled:** 26 October–1 November 2026
@@ -241,3 +241,8 @@ Ibrahim explicitly confirmed that all three controlled-test notifications arrive
 ### 30 November — W08 original28 and origin14 GSC coverage closed
 
 Fresh exact www/Web/daily/all-country-device/no-query GSC now covers original 30 Oct–26 Nov **28/28** and origin-tag 13–26 Nov **14/14**. Original proof 0 impressions/0 clicks/no rank, checklist **31/0/0%/22.8**; origin proof 0/0/no rank, checklist **1/0/0%/21**. Standard boundary 28 Nov, freshness 3h; Days table/26 Nov row verified. Both partial retries are **DONE**, no repeat. Original 29 Oct and 9/12/16/19 Nov annotations remain distinct. Cache intended 17–30 Nov actual 17–28 GSC **12/14 PARTIAL**, Codex 4 Dec; source-specific GA4 context and caveats in [018](018-organic-growth-measurement-ledger.md). Both stored URL inspections still indexed/one invalid breadcrumb each from 2 Nov smartphone crawls, both sitemap processing flags; post-fix reprocessing NOT VERIFIED, Codex 4 Dec, no request. Three-route delivery and owner-confirmed VoiceOver remain DONE; no repeat test. Live GET/hash and bounded regressions pass, no source/publication/full-suite claim.
+
+
+### 4 December — final-week source follow-through
+
+Cache intended17–30 Nov now GSC 14/14, DONE: proof 0 impressions/clicks, checklist 4/0/0%/40.8; independent GA4 property-calendar14/14, not page conversion. Fresh stored inspections remain indexed/one invalid Breadcrumbs each from 2 Nov 20:01:06/19:54:13 smartphone crawls; successful/allowed/self canonical, sitemap processing flags. No post-fix recrawl, cause/reprocessing **NOT VERIFIED**, Codex 7/11 Dec. Original29 Oct and 9/12/16/19 Nov changes remain distinct; technical 28/origin 28 tail and cache 28 handover unchanged. Fresh public audit/bounded tests pass; VoiceOver10 Nov and three-route notification27 Nov stay owner-confirmed DONE. No retest/request/source/deploy. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).

@@ -1,6 +1,6 @@
 # Organic Growth Week 13 — Day-90 Review and Evidence-Led Revision
 
-**Status:** IN PROGRESS — Day 86, 1 Dec: user-approved W13-A Excel guide published and live-verified (8839973); full npm test PASS, 474 public files. Day-90 final evidence/dispositions 4 Dec still open, Kubernetes implementation HOLD. New Excel 7-date read 11 Dec; original cohorts/tail unchanged.
+**Status:** PRE-CLOSE ASSESSED — 4 Dec / Day 89. Friday evidence/comparison/portfolio/weekly audit/next-programme draft DONE within explicit limits; mature implementation HOLD, qualified-organic target NOT DONE. Excel indexed. Execution ends 5 Dec; final complete-data/approval remains 7–11 Dec.
 **Type:** Measurement / Content Optimisation / Decision
 **Priority:** P1
 **Scheduled:** 30 November–6 December 2026; execution Day 90 is Saturday 5 December.
@@ -13,12 +13,12 @@ Reach the Day-90 calendar point with comparable evidence, improve one mature opp
 
 ## Weekly Deliverables
 
-- [ ] Capture the latest complete GSC, GA4, Netlify lead, indexing, review and authority evidence.
-- [ ] Compare baseline, Day 30, Day 60 and the latest complete pre-Day-90 view by cluster/page.
-- [ ] Separate 28-day-mature assets from younger proof/authority work.
-- [ ] Select one mature opportunity and implement a justified bounded improvement, or explicitly record HOLD with evidence/owner/date when the cause is not established.
-- [ ] Audit all weekly statuses, publications, change annotations and Completion Records.
-- [ ] Draft the next 90-day programme with capacity, winning/uncertain/stopped clusters and first implementation spec.
+- [x] Capture the latest complete GSC, GA4, Netlify lead, indexing, review and authority evidence.
+- [x] Compare baseline, Day 30, Day 60 and the latest complete pre-Day-90 view by cluster/page.
+- [x] Separate 28-day-mature assets from younger proof/authority work.
+- [x] Select one mature opportunity and implement a justified bounded improvement, or explicitly record HOLD with evidence/owner/date when the cause is not established.
+- [x] Audit all weekly statuses, publications, change annotations and Completion Records.
+- [x] Draft the next 90-day programme with capacity, winning/uncertain/stopped clusters and first implementation spec.
 
 ## Working Schedule
 
@@ -63,13 +63,13 @@ Reach the Day-90 calendar point with comparable evidence, improve one mature opp
 
 ## Acceptance Criteria
 
-- [ ] Latest ledger uses exact comparable windows and page-age cohorts.
-- [ ] Qualified leads exclude tests, spam, jobs and sales solicitations.
-- [ ] Any revision and changed elements are tied to evidence; if HOLD, its rationale, owner and next decision date are explicit.
-- [ ] All weekly specs have terminal status or explicit disposition.
-- [ ] Winning, uncertain and stopped clusters are named provisionally.
-- [ ] `npm test`, applicable content/site checks and `git diff --check` pass.
-- [ ] Spec 017 has the final unresolved data list and next-programme draft.
+- [x] Latest ledger uses exact comparable windows and page-age cohorts.
+- [x] Qualified leads exclude tests, spam, jobs and sales solicitations.
+- [x] Any revision and changed elements are tied to evidence; if HOLD, its rationale, owner and next decision date are explicit.
+- [x] All weekly specs have terminal status or explicit disposition.
+- [x] Winning, uncertain and stopped clusters are named provisionally.
+- [x] `npm test`, applicable content/site checks and `git diff --check` pass.
+- [x] Spec 017 has the final unresolved data list and next-programme draft.
 
 ## Completion Record
 
@@ -142,3 +142,44 @@ Git main/origin/main, expected origin verified and fetched with 0/0 divergence b
 Fresh release-candidate **npm test PASS (474 public files)**, generator syntax, sitemap/feed/SVG XML and git diff --check PASS. Expected generated homepage/blog/related-card/RSS/sitemap/redirect changes reviewed and committed. No shared CSS/JS change or unrelated files included. Publishing is DONE; GSC index state/performance and qualified acquisition remain **NOT VERIFIED**, not inferred from HTTP 200.
 
 **New observation contract:** first full daily dates exclude partial 1 Dec: **7 dates 2–8 Dec**, due 8 Dec, **Codex observes 11 Dec** in the existing Friday run (not prematurely on 7 Dec). Source-specific reporting lag retains PARTIAL. **14 dates 2–15 Dec** and **28 dates 2–29 Dec** exceed the current 7–11 Dec verification tail: **Ibrahim owns 11 Dec handover**, follow-up after each intended end date; agent execution only with authorised continuation. No extra reminder, programme extension or replacement of Lumo/cache/technical/origin ranges. Existing 4 Dec refresh, 5 Dec execution end and 7–11 Dec tail remain unchanged. No fresh GSC/GA4/private-lead read in this publication task.
+
+
+### Friday execution and recovery — 4 December 2026
+
+Codex completed the fresh source reads and pre-close assessment on Week 13 / Day 89, optimisation. Canonical capture/windows/filters/values and limitations in [018,4 Dec](018-organic-growth-measurement-ledger.md); [decision draft](day-90-decision-and-next-programme-draft-2026-11-30.md) now includes the refreshed checkpoint/cluster/weekly dispositions. Main 003 and asset 019 reconciled together, linked source exceptions updated. The09:00 scheduled run did start and read accounts, but after compaction ended09:13:22 with an older LinkedIn answer before record maintenance. User follow-up prompted recovery/completion of the same due work. This was incomplete execution/reporting, not proof of scheduler non-delivery.
+
+**Closed today:** Lumo 23–29 Nov GSC 7/7,0 impressions/clicks; cache 17–30 Nov GSC 14/14 (proof 0, checklist 4, Custom 47, cost0 impressions; all 0 clicks), independent GA4 calendar14/14. Excel stored Index now indexed, successful smartphone2 Dec 23:44:12, self canonical, one valid Breadcrumbs. No first-seven performance claim: Excel 2–8 Dec read 11 Dec. No repeat old partials or closed VoiceOver/notification tests.
+
+Latest independent GSC 5 Nov–2 Dec versus 8 Oct–4 Nov:2,532/1,394 impressions,7/7 clicks,0.3%/0.5%,51.4/58.1; GA4 independently6 Nov–3 Dec versus 9 Oct–5 Nov:48/31 sessions,27/22 engaged,3/3 raw generate_lead; Google organic 3/3 sessions,0/1 raw leads. Domain/property context, not individual corporate acquisition. Current raw 3 annotate27 Nov QA. Fresh restricted reconciliation0 qualified organic/5 tests/1 unresolved excluding template; Netlify 9 retained/8 known tests, same joins/limitations, no private write. Primary outcome at least1 qualified organic **NOT DONE**. Human fit remains Ibrahim-owned, no repeated question or contact.
+
+**Mature decision DONE — HOLD implementation:** UK Kubernetes54/60 impressions,0 clicks,18.5/22.3 versus commercial parent 98/133,1/0 clicks,55.1/64.2; parent DevOps consultancy query supplies one tiny early commercial signal. Existing distinct reciprocal paths; no diagnosed title/intent/cannibalisation defect. Same historical country/card discrepancy persists, cause NOT VERIFIED. Protect buyer/service distinction; no forced revision, new article or site-wide rewrite. Codex 7/11 Dec final evidence/disposition. All five commercial clusters HOLD; none SCALE; STOP quota/unsupported activities. All14 core originals >28 days, Lumo/Excel young; revision clocks remain separate.
+
+#### Friday deliverable dispositions
+
+| Item | Status | Evidence / remaining boundary |
+|---|---|---|
+| D1 Latest GSC, GA4, lead, index, review/authority evidence | **DONE for capture and explicit disposition** | Fresh independent windows, private reconciliation, stored Index, Links/bounded profile research in 018. Owned review destination/direct-client eligibility/actual authority execution remain **NOT VERIFIED**, not delivered or zero. Codex 11 Dec disposition; Ibrahim factual/send authority. |
+| D2 Baseline/Day 30/Day 60/latest cluster/page comparison | **DONE within bounded grain** | Frozen baseline preserved; identical historical ranges reread 4 Dec; exact page matrix/GA4 selected-event caveat in 018 and draft. Missing historical page cells NOT VERIFIED, not backfilled. Day 90 final data not yet available. |
+| D3 Mature/young separation | **DONE** |14 core originals mature; 22 Nov Lumo and 1 Dec Excel young.9/12/16/19 Nov revision annotations and fixed cohorts retained; scheduled builds do not reset clocks. |
+| D4 Justified revision or explicit HOLD | **DONE — HOLD** | UK article/parent/query review complete, no diagnosed defect; rationale/owner/date above. Implementation deliberately not performed. |
+| D5 Weekly/publication/annotation/Completion audit | **DONE with named exceptions** | W01–W13 matrix in updated draft; 008/011/012/013/014/015 source follow-through,003/018/019 agree. Historical missing7/14 records retain NOT VERIFIED. |
+| D6 Next90 draft, capacity, first work item | **DONE — DRAFT** | Proposed capacity/cluster priorities and bounded first work item in draft. Approval, start/end and external actions **NOT VERIFIED/not authorised**, Ibrahim final decision in tail. |
+
+#### Friday acceptance dispositions
+
+| Criterion | Status | Evidence / limits |
+|---|---|---|
+| A1 Exact comparable windows/page ages | **DONE for pre-close** | Independent latest boundaries GSC 2 Dec/GA4 3 Dec, historical fixed ranges and age matrices in 018; final Day 90 coverage remains future. |
+| A2 Qualified leads exclude tests/spam/jobs/solicitations | **DONE for classification contract and observed reconciliation** |0 qualified organic,8 known tests excluded from 9 retained; template excluded; source does not expose complete spam queue. This does not meet the at-least1 business target. |
+| A3 Evidence-linked revision or explicit HOLD | **DONE** | No diagnosed source defect; HOLD, Codex 7/11 Dec final decision, no candidate/deployment. |
+| A4 Every weekly spec terminal or explicit disposition | **DONE for explicit dispositions** | Draft weekly audit, linked latest records and future017 tail; not every historical acceptance box is DONE. |
+| A5 Winning/uncertain/stopped clusters named provisionally | **DONE** | No winner/SCALE; five clusters HOLD/uncertain, DevOps first research signal; stop quota/unsupported activity, not services. |
+| A6 npm/site/content/diff validation | **DONE within dated applicable scopes** |1 Dec unchanged8839973 full npm PASS474 files and bounded desktop/mobile release checks retained; 4 Dec fresh16-page GET/robots/sitemap/hash, analytics4 cache cases and 5 breadcrumb cases PASS. Documentation checks recorded below. No fresh full-suite/visual/VoiceOver certificate. |
+| A7 Spec017 unresolved-data/next-programme draft | **DONE for handoff preparation** | Exact future ranges/owners/dates and draft linked in 017. Tail not executed early; next programme not approved. |
+
+**Remaining business/finalisation results:** qualified-organic target **NOT DONE**; W05/Lumo discovery and W08 post-fix stored reprocessing **NOT VERIFIED**, Codex 7/11 Dec; review/profile/direct-client and actual distribution execution **NOT VERIFIED**, Ibrahim facts/authority and Codex 11 Dec disposition; final5 Dec complete-window evidence/next-programme approval **NOT VERIFIED until tail**. Existing fit/reply is Ibrahim-owned at 11 Dec disposition. No generic user to-do list or new unchanged approval request.
+
+**Calendar and validation:** prepare5 Dec execution-end record without claiming the date has occurred. Existing7/11 Dec runs handle final source-boundary refresh, Lumo 14, technical 28, origin 28 and Excel 7; missing dates remain PARTIAL. Four beyond-tail cache/Lumo/Excel windows have Ibrahim-owned11 Dec handover, not new reminders. No site changes, full build, form, Google request, contact or deployment. Existing scheduled Netlify 00:20 rebuild is dated external state. Documentation-only commit uses explicit paths and[skip netlify]; normal verified-origin push, no source deployment.
+
+
+**4 Dec documentation close validation:** source/date/Day89/fixed-window and UK-query count consistency PASS; 40 new local Markdown targets PASS; privacy/known private-record-ID and email/Sheet-URL scan PASS; task-only14 Markdown paths and git diff --check PASS. Fresh analytics attribution guard+4 cache cases and5 breadcrumb cases PASS. No new full suite or visual/manual result;1 Dec unchanged source evidence remains dated. Existing automation prompt updated and read back ACTIVE with identical Monday/Friday09:00 Europe/London schedule,11 Dec end and target; no duplicate. Commit/push authorised for these documentation paths only,using[skip netlify],expectedorigin/upstream verified/fetched before normal push. Source/deployment unchanged.

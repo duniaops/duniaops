@@ -1,6 +1,6 @@
 # Organic Growth Week 11 — Conversion and Qualified-Lead Optimisation
 
-**Status:** Scoped Week11 outcomes retained; three-route delivery DONE. 30 Nov cache14 GSC12/14 and GA4 13/14 PARTIAL, Codex4 Dec. Current known tests excluded from qualified pipeline; human fit NOT DONE, no causal improvement claim.
+**Status:** Scoped delivery DONE.4 Dec cache 17–30 Nov GSC/GA4 coverage DONE14/14; no causal conversion claim. Qualified-organic target0 NOT DONE, private fit Ibrahim-owned; tail/handover retained.
 **Type:** Conversion / Measurement
 **Priority:** P1
 **Scheduled:** 16–22 November 2026
@@ -183,3 +183,8 @@ Ibrahim explicitly confirmed that all three controlled-test notifications arrive
 ### 30 November — cache14 partial; tests excluded from pipeline
 
 Cache intended **17–30 Nov** remains **PARTIAL**: GSC actual 17–28 Nov **12/14** (proof 0/0, checklist 4/0/40.8, Custom Software 45/0/37.7, cost 0/0/no rank); independent GA4 actual 17–29 Nov **13/14**, property 41 sessions/24 engaged/168 events/3 raw generate_lead, Google organic2/2/0. Repeat intended range **Codex 4 Dec**, no silent shortening or cache-lift claim. Raw current events carry known27 Nov QA annotation; no safe row-level exclusion/identity join, not business conversions. Fresh private Sheet 5 tests/1 unresolved/0 qualified organic, Netlify 9 records / 8 known tests, Sheet lag3 tests/no write. Qualification/reply remains Ibrahim-owned; routine read-only follow-up4 Dec, no repeated unchanged question. Three-route actual delivery/notification remains DONE; no repeat form. Original W08/origin14 now DONE; all clocks retained in [018](018-organic-growth-measurement-ledger.md). Fresh analytics/cache/breadcrumb checks pass; no source/deploy/full npm claim.
+
+
+### 4 December — final-week source follow-through
+
+Fixed cache 17–30 Nov now GSC 14/14: proof 0, checklist 4/0/40.8, Custom 47/0/39.2, cost0 impressions; all 0 clicks. Independent GA4 calendar14/14,41 sessions/24 engaged/168 events/3 raw generate_lead, googleorganic2/2/0; property context includes27 Nov QA, not cache/page conversion. Coverage **DONE**, not measured lift. Fresh Sheet0 qualified organic/5 actual tests/1 unresolved excludingtemplate; Netlify 9 retained/8 known tests, five exact joins plus bounded19 Oct test match, three27 Nov QA missing from uneditedSheet. No private IDs/write. Human fit Ibrahim-owned11 Dec disposition; routine fresh reads Codex 7/11 Dec. Closed delivery/VoiceOver unchanged. Cache28 17 Nov–14 Dec goes to11 Dec handover, no schedule extension. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).

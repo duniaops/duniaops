@@ -1,6 +1,6 @@
 # Organic Growth Week 10 — Indexation and Search-Result Optimisation
 
-**Status:** Week10 delivery closed; technical/link14 and cache7 coverage DONE. W08 original28/origin14 GSC coverage closed30 Nov. Stored Google exceptions remain NOT VERIFIED, Codex4 Dec; mature Kubernetes investigation/HOLD in016, no new article/deployment.
+**Status:** Delivery/technical 7+14 coverage DONE.4 Dec Google exceptions freshly retained, Codex 7/11 Dec; Kubernetes UK/parent investigation DONE/HOLD. Technical28 10 Nov–7 Dec due7/retry 11 Dec, no quota revision.
 **Type:** Technical SEO / Content Optimisation
 **Priority:** P1
 **Scheduled:** 9–15 November 2026
@@ -212,3 +212,8 @@ Original W08 GSC 27/28 and origin-tag GSC 13/14 retry 30 Nov; cache seven-date c
 ### 30 November — stored Index and mature-query follow-through
 
 Fresh stored Google: W05 cost guide URL unknown; W08 proof/checklist indexed with one invalid breadcrumb each from 2 Nov 20:01:06/19:54:13 smartphone crawls, both sitemap Temporary processing error. New Lumo case first-week inspection URL unknown/no detected referrer/sitemap/crawl. Submitted sitemap Success/read 28 Nov/51 pages; public map 51/200. Domain128 indexed/29 not indexed/12 valid0 invalid is not a fresh 14-core inventory or per-URL recrawl. Cause/reprocessing NOT VERIFIED, Codex 4 Dec; no requests. Current page evidence selects Kubernetes query/UK investigation, change HOLD; exact 1–28 Nov and 20–26 Nov comparisons in [018](018-organic-growth-measurement-ledger.md). Original W08/origin14 coverage DONE; later technical28 10 Nov–7 Dec still 7/retry11 Dec. No article/title/deployment quota; no source edit.
+
+
+### 4 December — final-week source follow-through
+
+Four-page cache 17–30 Nov fixed coverage DONE4 Dec; technical 10 Nov–7 Dec 28-date window remains future7/retry 11 Dec. Public16-page eligibility passes, submitted sitemap Success/read 3 Dec/52. W08 invalid Breadcrumbs remain stored2 Nov crawls, W05/Lumo URL unknown, post-fix processing/cause NOT VERIFIED, Codex 7/11 Dec, no indexing/validation request. Excel now indexed is a separate1 Dec commissioned asset, not retrospective proof of 9 Nov release impact. UK mature article/parent review DONE, HOLD, no diagnosed source defect/title quota. Approved9 Nov release remains complete. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).
