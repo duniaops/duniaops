@@ -14,6 +14,8 @@
 .rk-sticky-play img{display:block;width:120px;height:auto}
 .rk-sticky-cta--dual .rk-sticky-icon,.rk-sticky-cta--dual .rk-sticky-text{display:none}
 .rk-sticky-cta--dual .rk-sticky-stores{margin-left:auto}
+.rk-sticky-cta--inline.rk-sticky-cta--dual{justify-content:center;padding-inline:12px}
+.rk-sticky-cta--inline.rk-sticky-cta--dual .rk-sticky-stores{margin:0}
 .rk-sticky-cta--dual .rk-sticky-store img,.rk-sticky-cta--dual .rk-sticky-play img{width:112px;height:auto}
 .rk-sticky-close{flex:none;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;color:#c9d4e3;background:transparent;font:400 22px/1 Inter,system-ui,sans-serif;cursor:pointer}
 .rk-sticky-close:focus-visible{outline:2px solid #ffb36b;outline-offset:2px}

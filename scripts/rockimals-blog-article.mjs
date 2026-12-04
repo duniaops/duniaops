@@ -9,7 +9,7 @@ import { renderRockimalsSeo } from './rockimals-blog-seo.mjs';
 import {
   ROCKIMALS_GOOGLE_PLAY_URL,
   ROCKIMALS_SMART_APP_BANNER,
-  ROCKIMALS_STICKY_CTA_STYLE,
+  ROCKIMALS_BLOG_STICKY_CTA_STYLE,
   renderRockimalsStickyCta,
   rockimalsGooglePlayBadge
 } from './rockimals-blog-cta.mjs';
@@ -312,7 +312,7 @@ ${preview ? '<meta name="robots" content="noindex,nofollow">\n' : seo}<meta name
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+JP:wght@400;600;700&amp;family=Noto+Sans+KR:wght@400;600;700&amp;family=Noto+Sans+SC:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/rockimals-blog.css?v=20261116-korean-wrap">${sticky ? `\n${ROCKIMALS_STICKY_CTA_STYLE}` : ''}
+<link rel="stylesheet" href="/css/rockimals-blog.css?v=20261204-card-labels">${sticky ? `\n${ROCKIMALS_BLOG_STICKY_CTA_STYLE}` : ''}
 </head>
 <body class="rkb-page">
 <a class="rkb-skip" href="#article-content">${escapeHtml(ui.skip)}</a>
@@ -331,7 +331,7 @@ ${preview ? '<meta name="robots" content="noindex,nofollow">\n' : seo}<meta name
         <h1>${escapeHtml(post.title)}</h1>
         <p class="rkb-deck">${escapeHtml(post.description)}</p>
         ${storeActions}
-        <figure class="rkb-cover"><img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}" width="1200" height="630" fetchpriority="high"></figure>
+        <figure class="rkb-cover"><img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}" width="1200" height="630" fetchpriority="high">${post.imageLabels?.length ? `<figcaption class="rkb-cover-labels">${post.imageLabels.map((label) => `<span>${escapeHtml(label)}</span>`).join('')}</figcaption>` : ''}</figure>
       </div>
     </header>
     <div class="rkb-wrap rkb-article-layout">

@@ -41,6 +41,13 @@ A non-draft source must also contain Markdown body content. The image path must
 be below `/assets/rockimals-blog/<translation-key>/` and use AVIF, JPEG, PNG,
 or WebP. Physical image preparation and inspection belong to spec 026.
 
+For a three-panel cover, optional `imageLabels` contains exactly three
+non-empty localized strings in left-to-right panel order. The article renders
+them as real text over the corresponding image panels, so labels stay sharp and use
+the article's language. Omit the field for other covers. Labels supplement,
+rather than replace, `imageAlt`; neither field accepts raw HTML.
+Prepare clear space in the lower part of each panel for these overlaid labels.
+
 ## Stable categories
 
 Category IDs never change with locale. Display names do:

@@ -164,6 +164,11 @@ function validatePost({ raw, source, expectedTranslationKey, expectedLocale }) {
   const category = addRequiredString(data, 'category', source, issues);
   const image = addRequiredString(data, 'image', source, issues);
   const imageAlt = addRequiredString(data, 'imageAlt', source, issues);
+  const imageLabels = data.imageLabels === undefined ? [] : data.imageLabels;
+  if (!Array.isArray(imageLabels) || (data.imageLabels !== undefined && imageLabels.length !== 3)
+    || (Array.isArray(imageLabels) && imageLabels.some((label) => typeof label !== 'string' || !label.trim()))) {
+    issues.push(`${source}: "imageLabels", when provided, must contain three non-empty localized strings.`);
+  }
   const published = normalizeTimestamp(data.published, 'published', source, issues);
   const updated = normalizeTimestamp(data.updated, 'updated', source, issues);
   const author = normalizeAuthor(data.author, source, issues);
@@ -234,6 +239,7 @@ function validatePost({ raw, source, expectedTranslationKey, expectedLocale }) {
     draft: data.draft,
     image,
     imageAlt,
+    imageLabels: Object.freeze(imageLabels.map((label) => label.trim())),
     author: Object.freeze(author),
     relatedPosts: Object.freeze(relatedPosts),
     cta: Object.freeze(cta),

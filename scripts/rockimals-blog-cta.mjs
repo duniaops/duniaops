@@ -63,4 +63,5 @@ export function renderRockimalsStickyCta({ href, text, storeLabel, closeLabel, p
 }
 
 export const ROCKIMALS_STICKY_CTA_STYLE = '<link rel="stylesheet" href="/css/rockimals-sticky-cta.css?v=20261007-play">';
+export const ROCKIMALS_BLOG_STICKY_CTA_STYLE = '<link rel="stylesheet" href="/css/rockimals-sticky-cta.css?v=20261204-centered-blog">';
 export const ROCKIMALS_STICKY_CTA_ASSETS = `${ROCKIMALS_STICKY_CTA_STYLE}<script src="/js/rockimals-sticky-cta.js?v=20260923" defer></script>`;

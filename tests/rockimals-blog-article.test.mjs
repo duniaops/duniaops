@@ -56,6 +56,16 @@ const experience = {
   height: 1800
 };
 
+test('shows localized cover labels and escapes label text', () => {
+  const html = renderRockimalsBlogArticle({
+    post: post({ imageLabels: ['Keşfet', 'Oku', 'Seç <birini>'] }),
+    ctaHref: 'https://apps.apple.com/example',
+    preview: true
+  });
+  assert.match(html, /<figcaption class="rkb-cover-labels"><span>Keşfet<\/span><span>Oku<\/span><span>Seç &lt;birini&gt;<\/span><\/figcaption>/);
+  assert.doesNotMatch(renderRockimalsBlogArticle({ post: post(), preview: true }), /<figcaption class="rkb-cover-labels">/);
+});
+
 test('renders a complete semantic article without client-side JavaScript', () => {
   const html = renderRockimalsBlogArticle({
     post: post(),

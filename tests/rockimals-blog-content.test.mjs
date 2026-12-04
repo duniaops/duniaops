@@ -33,6 +33,7 @@ function frontmatter({
   published = '2026-09-22T10:00:00Z',
   updated = '2026-09-22T10:00:00Z',
   draft = false,
+  imageLabels,
   relatedPosts = [],
   productGuide = true,
   reviewedAppVersion = '1.3.0'
@@ -50,6 +51,7 @@ updated: "${updated}"
 draft: ${draft}
 image: "/assets/rockimals-blog/${translationKey}/cover.jpg"
 imageAlt: "Image ${locale}"
+${imageLabels === undefined ? '' : `imageLabels: ${JSON.stringify(imageLabels)}`}
 author:
   id: "duniaops-team"
   name: "DuniaOps Team"
@@ -92,6 +94,21 @@ test('creates one deterministic manifest topic for a complete eligible locale gr
   assert.equal(manifest.posts.find((post) => post.locale === 'en').canonicalPath, '/blog/first-visitor-en');
   assert.equal(manifest.posts.find((post) => post.locale === 'tr').canonicalPath, '/tr/blog/first-visitor-tr');
   assert.deepEqual(Object.keys(manifest.posts[0].alternatePaths), ROCKIMALS_BLOG_LOCALES);
+});
+
+test('preserves localized cover labels from Markdown in the public manifest', async () => {
+  const contentDir = await fixtureDirectory();
+  await writeCompleteGroup(contentDir);
+  await writePost(contentDir, { locale: 'tr', imageLabels: ['Keşfet', 'Oku', 'Seç'] });
+  const sources = await loadRockimalsBlogSources({ contentDir });
+  const manifest = createRockimalsBlogManifest(sources, { asOf: NOW });
+  assert.deepEqual(manifest.posts.find((post) => post.locale === 'tr').imageLabels, ['Keşfet', 'Oku', 'Seç']);
+});
+
+test('rejects an incomplete cover label set', async () => {
+  const contentDir = await fixtureDirectory();
+  await writePost(contentDir, { imageLabels: ['Explore', ''] });
+  await assert.rejects(() => loadRockimalsBlogSources({ contentDir }), /imageLabels/);
 });
 
 test('excludes groups whose locales are all drafts or future publications', async () => {
