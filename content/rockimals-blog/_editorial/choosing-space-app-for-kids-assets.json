@@ -1,0 +1,232 @@
+{
+  "topicId": "34",
+  "translationKey": "choosing-space-app-for-kids",
+  "reviewDate": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608",
+      "status": 200,
+      "finalUrl": "https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608",
+      "bytes": 570069,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.duniaops.rockimals",
+      "status": 200,
+      "finalUrl": "https://play.google.com/store/apps/details?id=com.duniaops.rockimals",
+      "bytes": 1174324,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "url": "https://rockimals.duniaops.com/privacy-policy",
+      "status": 200,
+      "finalUrl": "https://rockimals.duniaops.com/privacy-policy",
+      "bytes": 78420,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "url": "https://rockimals.duniaops.com/support",
+      "status": 200,
+      "finalUrl": "https://rockimals.duniaops.com/support",
+      "bytes": 43693,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "url": "https://support.apple.com/en-gb/102399",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-gb/102399",
+      "bytes": 138807,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "url": "https://support.google.com/googleplay/answer/11416267?hl=en",
+      "status": 200,
+      "finalUrl": "https://support.google.com/googleplay/answer/11416267?hl=en",
+      "bytes": 1690206,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "url": "https://support.google.com/googleplay/answer/6209544?hl=en",
+      "status": 200,
+      "finalUrl": "https://support.google.com/googleplay/answer/6209544?hl=en",
+      "bytes": 1679582,
+      "checkedOn": "2026-12-04"
+    }
+  ],
+  "productEvidence": {
+    "iosVersion": "1.5.8",
+    "iosRelease": "2026-11-12T16:48:57Z",
+    "androidVersion": "not established; public listing reviewed separately",
+    "narration": [
+      "en",
+      "tr",
+      "ja",
+      "fr",
+      "de",
+      "es"
+    ],
+    "englishListeningOption": [
+      "ko",
+      "zh-Hans"
+    ],
+    "privacy": "No advertising/account registration does not mean no data processing. Store labels are developer disclosures; policy includes operational processing and diagnostics."
+  },
+  "output": {
+    "path": "assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 191499,
+    "sha256": "3900951a8feb3903ac640401e03e586e4af5e239e3d3ef2c05ca15941d095d55"
+  },
+  "composition": "AI-assisted paper-cut three-card cover with blank lower card areas for localized, playful golden text stickers. No separate footer band. No app UI, story characters, safety certification or scientific scale.",
+  "localizedAlt": {
+    "en": "Three cards with a planet, an open book and a checklist; an original editorial diagram for choosing a space app",
+    "tr": "Gezegen, açık kitap ve kontrol listesi içeren üç kart; uzay uygulaması seçimi için özgün editoryal çizim",
+    "ja": "惑星、開いた本、チェックリストを描いた3枚のカード。宇宙アプリ選びのためのオリジナル図解",
+    "ko": "행성, 펼친 책, 확인 목록이 담긴 카드 세 장. 우주 앱 선택을 위한 독창적인 편집용 도해",
+    "zh-Hans": "三张卡片分别画着行星、打开的书和核对清单，是选择太空应用的原创编辑示意图",
+    "fr": "Trois cartes avec une planète, un livre ouvert et une liste à cocher ; schéma éditorial original pour choisir une application sur l’espace",
+    "de": "Drei Karten mit einem Planeten, einem offenen Buch und einer Checkliste; eine eigene redaktionelle Grafik zur Auswahl einer Weltraum-App",
+    "es": "Tres tarjetas con un planeta, un libro abierto y una lista de comprobación; diagrama editorial original para elegir una app del espacio"
+  },
+  "articles": [
+    {
+      "locale": "en",
+      "path": "content/rockimals-blog/choosing-space-app-for-kids/en.md",
+      "sha256": "e087cfffb53687820878b2eaa3b3199f4f1fee6c3a315a33e1db7db8f5f6069a",
+      "slug": "choosing-space-app-for-kids",
+      "draft": true
+    },
+    {
+      "locale": "tr",
+      "path": "content/rockimals-blog/choosing-space-app-for-kids/tr.md",
+      "sha256": "a2efdd6b2c2404c4ede869161efeb9b534f8360072e72d18c2da6f23c1d71543",
+      "slug": "cocuklar-icin-uzay-uygulamasi-secme",
+      "draft": true
+    },
+    {
+      "locale": "ja",
+      "path": "content/rockimals-blog/choosing-space-app-for-kids/ja.md",
+      "sha256": "69b94e3fa6fffd15302a54863ee39f15b4289889a7839d37045ca530d3201d30",
+      "slug": "kodomo-uchu-app-erabikata",
+      "draft": true
+    },
+    {
+      "locale": "ko",
+      "path": "content/rockimals-blog/choosing-space-app-for-kids/ko.md",
+      "sha256": "451bf3e54e41edfe9621e63c0e48c1db978bca3a9a3cf3b2a60523f15cf86959",
+      "slug": "ai-ujoo-aep-goreugi",
+      "draft": true
+    },
+    {
+      "locale": "zh-Hans",
+      "path": "content/rockimals-blog/choosing-space-app-for-kids/zh-Hans.md",
+      "sha256": "72cc91f894096ae61d3675a519eab37066362e2e1af197abd788276c28abed5d",
+      "slug": "ru-he-xuan-ze-er-tong-tai-kong-ying-yong",
+      "draft": true
+    },
+    {
+      "locale": "fr",
+      "path": "content/rockimals-blog/choosing-space-app-for-kids/fr.md",
+      "sha256": "15dd16fed9dc96bb49b5f6288efa9206281227b890f03c85ab3fd31992894d66",
+      "slug": "choisir-application-espace-enfant",
+      "draft": true
+    },
+    {
+      "locale": "de",
+      "path": "content/rockimals-blog/choosing-space-app-for-kids/de.md",
+      "sha256": "3e4df69ec66831917dba06791845f2d823f7fc8f00ce286338f38fad3903eaef",
+      "slug": "weltraum-app-fuer-kinder-auswaehlen",
+      "draft": true
+    },
+    {
+      "locale": "es",
+      "path": "content/rockimals-blog/choosing-space-app-for-kids/es.md",
+      "sha256": "c2530edd3b669c26eb848123863c2b972626f6921e2a02b4b71e1df6fb676699",
+      "slug": "elegir-app-espacio-para-ninos",
+      "draft": true
+    }
+  ],
+  "reviewStatus": {
+    "editorialLanguageReview": "AI-assisted author review in all eight locales; no independent native-speaker sign-off claimed",
+    "visualReview": "Cover labels moved onto each card after user feedback; playful Fredoka text with golden sticker styling; revised art and prompt retained",
+    "phoneLayoutReview": "24 touch-enabled Chromium emulation cases at 320/390/430 CSS px: three localized Fredoka sticker labels over their cards, no overflow or footer strip; centered download group rechecked in all locales; 1280 px wide view inspected",
+    "physicalDeviceAcceptance": "not performed",
+    "reviewRecord": "content/rockimals-blog/_editorial/choosing-space-app-for-kids-review-2026-12-04.md"
+  },
+  "referenceArtwork": {
+    "path": "assets/rockimals-blog/choosing-space-app-for-kids/cover.jpg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 67377,
+    "sha256": "8ca14c9ba577f4e04ec0dcbae5a695fb884ac6007edb9f81c9550d2272aae0ee",
+    "renderSource": "scripts/render-rockimals-space-app-cover.swift",
+    "renderSourceSha256": "abb38a1d5d497f39e528fab91b3ff2d0c5adfdb175abc62b753a2435ffb30a61"
+  },
+  "generation": {
+    "mode": "Built-in image_gen edit; no CLI/API fallback",
+    "referenceImage": "assets/rockimals-blog/choosing-space-app-for-kids/cover.jpg",
+    "referenceSha256": "8ca14c9ba577f4e04ec0dcbae5a695fb884ac6007edb9f81c9550d2272aae0ee",
+    "originalResultSha256": "911fc134ee49bc8533ebd741da08e781828a3e5070a25d2e99345544c8e4d33e",
+    "export": "JPEG quality 92, 1200 × 630; original generated PNG retained in Codex generated_images",
+    "prompt": "Edit the provided Rockimals editorial blog cover to substantially improve its illustration quality. Keep the underlying subject and composition: THREE elegant rounded cards arranged horizontally, containing a ringed planet, an open book, and a simple checklist respectively. Asset type: premium family space-education blog hero, wide landscape 1200:630 aspect ratio, crisp high-resolution export. Replace the flat placeholder-like vector execution with a beautiful, meticulously crafted tactile paper-cut editorial illustration: layered cut paper, subtle paper grain, softly beveled card edges, convincing gentle studio shadows, rich but restrained tonal variation, detailed warm golden planet with a nuanced ring and very subtle bands, teal open book with layered pages and graceful page curvature, finely drawn teal checks and dark blue strokes. Deep midnight navy-to-teal cosmic backdrop with a sparse delicate star field, warm cream cards, muted teal and gold accents. Balanced generous whitespace, very legible at small mobile sizes, sophisticated children's publishing art direction, avoid busy clutter. Preserve all three recognizable concepts and the calm noncompetitive selection-guide meaning. No words, letters, numbers, labels, logos, app interface, store badges, people, animal characters, spacecraft, certification marks or watermarks. This is a symbolic editorial illustration, not a scientific scale or real app screenshot. Improve the drawing/material quality, not merely upscale the existing flat shapes."
+  },
+  "localizedLabels": {
+    "en": [
+      "Explore",
+      "Read",
+      "Choose"
+    ],
+    "tr": [
+      "Keşfet",
+      "Oku",
+      "Seç"
+    ],
+    "ja": [
+      "探検",
+      "読書",
+      "選択"
+    ],
+    "ko": [
+      "탐험",
+      "독서",
+      "선택"
+    ],
+    "zh-Hans": [
+      "探索",
+      "阅读",
+      "选择"
+    ],
+    "fr": [
+      "Explorer",
+      "Lire",
+      "Choisir"
+    ],
+    "de": [
+      "Entdecken",
+      "Lesen",
+      "Wählen"
+    ],
+    "es": [
+      "Explorar",
+      "Leer",
+      "Elegir"
+    ]
+  },
+  "paperReference": {
+    "path": "assets/rockimals-blog/choosing-space-app-for-kids/cover-paper.jpg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 246941,
+    "sha256": "3a9ddd6cc014a65767bfa48c26e52e7fe92559ff8104edc6fbe7ea03134de478"
+  },
+  "overlayEdit": {
+    "mode": "Built-in image_gen edit; HTML text overlay styled in CSS",
+    "referenceImage": "assets/rockimals-blog/choosing-space-app-for-kids/cover-paper.jpg",
+    "referenceSha256": "3a9ddd6cc014a65767bfa48c26e52e7fe92559ff8104edc6fbe7ea03134de478",
+    "originalResultSha256": "dcacfc2dc22a2cca6ea4942079b1b7159602d895fede95d673117ebd46d6766e",
+    "prompt": "Precise object edit for a blog cover. Remove ONLY the TWO small pale sage horizontal decorative placeholder bars near the BOTTOM of EACH of the three cream cards (six pale bars total). Fill those removed areas seamlessly with the same warm cream paper texture so the lower third of each card is clean and blank for localized HTML label overlays. Keep the three DARK NAVY checklist lines beside the teal ticks on the RIGHT card untouched: those are meaningful checklist artwork, not the pale decorative bars to remove. Preserve EVERYTHING ELSE: original three-card horizontal composition, golden ringed planet, layered teal open book, three teal ticks and dark navy checklist lines, cream rounded card edges, paper-cut texture, deep navy/teal cosmic background and small stars, lighting, colours and high detail. Same wide landscape aspect ratio. Do not add any text, letters, labels, marks, logos, characters or new objects.",
+    "font": "Fredoka 700, rounded CJK fallbacks; golden sticker labels with slight rotation; real localized figcaption text positioned over each card",
+    "export": "JPEG quality 92, 1200 × 630"
+  }
+}
