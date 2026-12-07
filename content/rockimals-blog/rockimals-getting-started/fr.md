@@ -6,7 +6,7 @@ title: "Comment jouer à Rockimals : rencontrez votre premier visiteur spatial"
 description: "Ouvrez le Radar, rencontrez un véritable objet proche de la Terre, consultez ses informations et commencez votre première histoire dans Rockimals."
 category: "discover-game"
 published: "2026-09-22T19:39:00Z"
-updated: "2026-10-17T19:19:52Z"
+updated: "2026-12-07T10:54:57Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-getting-started/cover.jpg"
 imageAlt: "Niko et Enoli autour des cercles d’un Radar simplifié dans l’espace de Rockimals"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Télécharger gratuitement Rockimals sur l’App Store"
 productGuide: true
-reviewedAppVersion: "1.5.0"
+reviewedAppVersion: "1.5.8"
 ---
 
 Pour jouer à Rockimals, commencez sur le **Radar**. Touchez l’un des visiteurs qui entourent la Terre, lisez sa fiche, puis ouvrez l’histoire disponible. Ce parcours très court présente l’idée centrale de l’application : de véritables données sur les objets géocroiseurs deviennent une rencontre avec un animal sympathique, tandis que le personnage et son histoire restent imaginaires.
@@ -47,9 +47,9 @@ Lorsqu’un nouveau chapitre est disponible, poursuivez vers son histoire illust
 
 Choisissez 10 chapitres gratuits au total, avec au maximum 3 nouveaux chapitres par jour. Ces chapitres gratuits restent disponibles pour être relus. Tous les accès, y compris Plus, permettent de découvrir au plus un nouveau chapitre par animal et par jour : terminez le chapitre actuel, puis retrouvez cet ami sur le Radar un autre jour.
 
-Pendant sa période de validité, Rockimals Plus comprend la bibliothèque publiée et les narrations disponibles en anglais et en turc, Bouclier terrestre sans limite de temps, les 12 missions de découverte, quatre jeux supplémentaires et les décorations du carnet. La progression quotidienne reste applicable.
+Pendant sa période de validité, Rockimals Plus comprend la bibliothèque publiée et les narrations disponibles dans les six langues prises en charge, Bouclier terrestre sans limite de temps, les 12 missions de découverte, quatre jeux supplémentaires et les décorations du carnet. La progression quotidienne reste applicable.
 
-Écoutez les aventures en anglais ou en turc. Chaque nouvelle installation permet de choisir un chapitre audio gratuit, indépendamment des 10 chapitres gratuits à lire. Téléchargez la narration avec une connexion, puis écoutez les fichiers téléchargés hors ligne lorsque vos droits le permettent.
+Pour chaque nouvelle installation, choisir **un seul chapitre audio gratuit au total, toutes langues de narration confondues**, et non un par langue. La narration est proposée **en anglais, turc, allemand, français, espagnol et japonais**. Le coréen et le chinois simplifié disposent d’une option d’écoute en anglais, sans narration dans ces deux langues. Ce droit est distinct des 10 chapitres gratuits à lire et ne se renouvelle pas chaque jour. Les autres chapitres audio nécessitent Rockimals Plus. Téléchargez la narration avec une connexion, puis écoutez les fichiers téléchargés hors ligne lorsque vos droits le permettent.
 
 Si vous retrouvez le même héros, consultez la Bibliothèque d’histoires pour voir les chapitres déjà ouverts. C’est le moyen le plus simple pour un adulte et un enfant de reprendre là où ils s’étaient arrêtés.
 
@@ -77,6 +77,8 @@ Rockimals utilise des données NASA/JPL sur les objets proches de la Terre, mais
 ## Si votre écran est différent
 
 Vérifié le 17 octobre 2026 avec la fiche publique iOS 1.5.0 et les sources de cette version. La version Android peut différer : consultez sa fiche et les libellés de l’application installée.
+
+Les informations audio ont été actualisées le 7 décembre 2026 avec la fiche publique iOS 1.5.8 et la description Google Play actuelle. Le contrôle initial du parcours ci-dessus date du 17 octobre ; suivez les libellés de votre application. Le chapitre audio gratuit est unique, toutes langues confondues.
 
 ## Sources
 

@@ -6,7 +6,7 @@ title: "Rockimals Nasıl Oynanır? İlk Uzay Ziyaretçinle Tanış"
 description: "Radar'ı açın, Dünya'ya yaklaşan gerçek bir ziyaretçiyle tanışın, bilgilerini inceleyin ve Rockimals'taki ilk hikâyenize geçin."
 category: "discover-game"
 published: "2026-09-22T19:39:00Z"
-updated: "2026-10-17T19:19:52Z"
+updated: "2026-12-07T10:54:57Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-getting-started/cover.jpg"
 imageAlt: "Rockimals uzay sahnesinde sade Radar halkalarının çevresindeki Niko ve Enoli"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Rockimals’ı App Store’dan ücretsiz indirin"
 productGuide: true
-reviewedAppVersion: "1.5.0"
+reviewedAppVersion: "1.5.8"
 ---
 
 Rockimals oynamaya **Radar** ekranından başlayın: Dünya'nın çevresindeki ziyaretçilerden birine dokunun, bilgi kartını inceleyin ve açılabilen hikâyesine geçin. Bu kısa yol, uygulamanın temel fikrini gösterir: Dünya'ya yakın gerçek gökcismi verileri sevimli bir hayvan karşılaşmasına dönüşür; karakter ve hikâye ise hayal ürünüdür.
@@ -47,9 +47,9 @@ Yeni bir bölüm erişime açıksa ziyaretçi ekranından resimli hikâyeye deva
 
 Toplam 10 ücretsiz hikâye bölümü seçebilirsiniz; günde en fazla 3 yeni bölüm açılır. Bu ücretsiz bölümler tekrar okumak için sizde kalır. Plus dahil bütün planlarda her hayvan için günde en fazla bir yeni bölüm keşfedilir: mevcut bölümü bitirin, ardından o dostla sonraki bir gün Radar’da yeniden tanışın.
 
-Rockimals Plus, etkin olduğu sürece yayımlanmış hikâye kütüphanesini ve hazır Türkçe/İngilizce sesli anlatımları, sınırsız Dünya Kalkanı’nı, 12 keşif görevinin tamamını, dört ek oyunu ve günlük süslemelerini içerir. Günlük bölüm ilerleme kuralı yine geçerlidir.
+Rockimals Plus, etkin olduğu sürece yayımlanmış hikâye kütüphanesini ve desteklenen altı dildeki sesli anlatımları, sınırsız Dünya Kalkanı’nı, 12 keşif görevinin tamamını, dört ek oyunu ve günlük süslemelerini içerir. Günlük bölüm ilerleme kuralı yine geçerlidir.
 
-Maceraları Türkçe veya İngilizce dinleyin. Her yeni kurulum bir sesli bölümü ücretsiz seçebilir; bu hak, 10 ücretsiz okuma bölümünden ayrıdır. Sesli anlatımı bağlantı varken indirin; indirilmiş sesi erişim hakkınız uygunsa çevrimdışı dinleyin.
+Yeni bir kurulumda **tüm seslendirme dilleri için toplam bir sesli bölümü ücretsiz** seçin; her dil için ayrı bir bölüm verilmez. Seslendirme **Türkçe, İngilizce, Almanca, Fransızca, İspanyolca ve Japonca** sunulur. Korece ve basitleştirilmiş Çince için İngilizce dinleme seçeneği vardır; bu iki dilde yerel seslendirme yoktur. Bu hak 10 ücretsiz okuma bölümünden ayrıdır ve her gün yenilenmez. Diğer sesli bölümler Rockimals Plus gerektirir. Sesli anlatımı bağlantı varken indirin; indirilmiş sesi erişim hakkınız uygunsa çevrimdışı dinleyin.
 
 Aynı kahramanla yeniden karşılaştığınızda daha önce hangi bölümü açtığınızı Hikâye kitaplığından kontrol edin. Bir yetişkinle çocuğun kaldığı yerden devam etmesinin en kolay yolu budur.
 
@@ -77,6 +77,8 @@ Rockimals, NASA/JPL'nin Dünya'ya yakın gökcismi verilerini kullanır; bağım
 ## Ekranınız farklı görünüyorsa
 
 17 Ekim 2026’da herkese açık iOS 1.5.0 mağaza kaydı ve sürüm kaynaklarıyla karşılaştırıldı. Android sürümü farklı olabilir; mağaza kaydını kontrol edin. Kurulu uygulamanızdaki ekran adlarını izleyin.
+
+Seslendirme bilgisi, 7 Aralık 2026’da herkese açık iOS 1.5.8 kaydı ve güncel Google Play açıklamasıyla yenilendi. Yukarıdaki ilk ekran akışı incelemesi 17 Ekim tarihlidir; kurulu uygulamanızın adlarını izleyin. Ücretsiz sesli bölüm hakkı diller arasında toplam birdir.
 
 ## Kaynaklar
 

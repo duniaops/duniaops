@@ -4,7 +4,7 @@
 
 **Aktif Codex görevi:** `Rockimals haftalık hatırlatma ve yayın` (`rockimals-haftal-k-hat-rlatma-ve-yay-n`); 16 Kasım 2026’da mevcut sohbete bağlı tek aktif takip görevi olarak yeniden kuruldu. Aynı görev cuma salt okunur hatırlatma, pazartesi koşullu yayın çalıştırır. Ayrı bir GitHub/Netlify sunucu zamanlayıcısı kurulmadı.
 
-**1.5.0 ürün güncellemesi:** [Web sitesi uyum işi](../specs/037-rockimals-1-5-web-refresh.md) 17 Ekim 2026’da uygulandı ve canlıda doğrulandı. Güncel ürün referansı 10 ücretsiz okuma bölümü, günde en fazla üç yeni ücretsiz bölüm, üç dakikalık Dünya Kalkanı ve ayrı EN/TR sesli deneme hakkını içerir. Yeni yazıları bu kaynakla karşılaştır; iOS 1.5.0 ile Android yayın durumunu ayır. Eski snapshotlar yalnızca tarihsel kanıttır.
+**Ürün kaynaklarının tarih kapsamı:** [1.5.0 web sitesi uyum işi](../specs/037-rockimals-1-5-web-refresh.md) ve `product-reference.json` 17 Ekim 2026 snapshot'ıdır. Ses bilgisi için [7 Aralık 2026 bakım incelemesini](../content/rockimals-blog/_editorial/narration-languages-maintenance-2026-12-07.md) kullan: güncel herkese açık iOS 1.5.8 ve Google Play açıklamalarında EN/TR/DE/FR/ES/JA seslendirme, KO/zh-Hans için İngilizce dinleme ve yeni kurulum başına diller arasında toplam bir ücretsiz sesli bölüm var. Android'in kurulu sürümü bu açıklamadan çıkarılmaz. Eski snapshot'ların EN/TR ses sınırını yeni yazılara taşıma; yayın öncesi mağaza ve ürün iddialarını yeniden doğrula.
 
 ## Kuyruk ve tempo
 

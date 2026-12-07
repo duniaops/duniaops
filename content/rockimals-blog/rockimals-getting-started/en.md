@@ -6,7 +6,7 @@ title: "How to Play Rockimals: Meet Your First Space Visitor"
 description: "Open Radar, meet a real near-Earth visitor, read its facts and unlock a story in Rockimals with this simple first-session guide for families."
 category: "discover-game"
 published: "2026-09-22T19:39:00Z"
-updated: "2026-10-17T19:19:52Z"
+updated: "2026-12-07T10:54:57Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-getting-started/cover.jpg"
 imageAlt: "Niko and Enoli orbiting a simple Radar graphic in a Rockimals space scene"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Download Rockimals free on the App Store"
 productGuide: true
-reviewedAppVersion: "1.5.0"
+reviewedAppVersion: "1.5.8"
 ---
 
 To play Rockimals, start on **Radar**, tap one of the visitors circling Earth, read its information card, then continue to its available story. That short path introduces the central idea of the app: real near-Earth object data becomes a friendly animal encounter, while the character and story remain imaginative fiction.
@@ -47,9 +47,9 @@ When a new chapter is available, continue from the visitor into its picture-book
 
 Choose 10 free story chapters in total, with up to 3 new chapters per day. These free chapters stay yours to replay. Every plan, including Plus, discovers at most one new chapter per animal per day: finish the current chapter, then meet that friend on Radar on a later day.
 
-While active, Rockimals Plus includes the published story library and available English/Turkish narration, unlimited Earth Shield, all 12 discovery missions, four more games and journal decorations. Daily chapter progression still applies.
+While active, Rockimals Plus includes the published story library and available narration in the supported six languages, unlimited Earth Shield, all 12 discovery missions, four more games and journal decorations. Daily chapter progression still applies.
 
-Hear the adventures in English or Turkish. Each fresh installation can choose one narrated chapter free; this is separate from the 10 free reading chapters. Download narration while connected, then listen to downloaded audio when your access allows it.
+On a fresh installation, choose **one narrated chapter free in total across all narration languages**, not one per language. Narration is available in **English, Turkish, German, French, Spanish and Japanese**. Korean and simplified Chinese offer an English listening option, without native narration in those two languages. This audio allowance is separate from the 10 free reading chapters and does not renew daily. Other narrated chapters require Rockimals Plus. Download narration while connected, then listen to downloaded audio when your access allows it.
 
 If you meet the same hero again, check the Story library to see what you have already opened. That is the simplest way for a grown-up and child to pick up where they left off.
 
@@ -77,6 +77,8 @@ Rockimals uses NASA/JPL near-Earth object data, but it is an independent app and
 ## If your screen looks different
 
 Reviewed on 17 October 2026 against the public iOS 1.5.0 listing and release sources. Android may have a different version; check its store listing. Follow the labels in your installed app.
+
+Narration information was updated on 7 December 2026 against the public iOS 1.5.8 listing and current Google Play description. The original screen-flow review above is dated 17 October; follow your installed app’s labels. The free audio chapter is one total across narration languages.
 
 ## Sources
 

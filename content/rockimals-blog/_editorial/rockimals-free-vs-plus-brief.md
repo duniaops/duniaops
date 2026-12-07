@@ -1,5 +1,7 @@
 # Konu 29 brief — Rockimals ücretsiz mi? Ücretsiz özellikler ve Plus
 
+**7 Aralık 2026 ses bilgisi bakımı:** [Güncel altı ses dili, ücretsiz hak sınırı ve doğrulama kaydı](narration-languages-maintenance-2026-12-07.md). Aşağıdaki tarihli EN/TR ve iOS 1.5.0 açıklamaları tarihsel snapshot kapsamındadır; güncel ses bilgisi için yeni kayıt önceliklidir. 16 dil kaynağında orijinal yayın tarihleri ve kapaklar korundu; bütün ekran akışının yeniden doğrulandığı iddia edilmez.
+
 - **Durum:** Kullanıcı 19 Ekim 2026'da metin ve resmî karakterli kapağı onayladı. Sekiz dil aynı `2026-10-19T11:04:33Z` yayın alanıyla açıldı; canlı dağıtım ayrıca doğrulanmalıdır.
 - **Hazırlık ve yayın tarihi:** 19 Ekim 2026. Plandaki konu 16'dan sonraki en eski açık aday; bu takvim haftasındaki tek yeni konu.
 - **Translation key:** `rockimals-free-vs-plus`; kategori `family-guide`; ürün rehberi, `reviewedAppVersion: 1.5.0` yalnızca doğrulanan iOS davranışına dayalı.
