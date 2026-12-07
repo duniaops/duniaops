@@ -1,6 +1,6 @@
 # Project Rescue Assessment — teklif ve yazı incelemesi
 
-**Durum:** RELEASE CANDIDATE —7 Aralık2026. Ibrahim özgün kapak/grafikler, yazı + hizmet sayfası yayını ve commit/push için açık onay verdi. £1.000 + VAT / tahmini2–3 iş günü ve aynı projede ilk kurtarma aşamasına mahsup kamu metni hazır; production doğrulaması aşağıda eklenecek. Önceki taslak kayıtları tarihsel.
+**Durum:** LIVE — ilk yayın 7 December 2026 18:08:01.411 GMT; render düzeltmesi 7 December 2026 18:12:22.804 GMT. Son production kaynak `c0ac934`, deploy `6b16f6f3a9440fc3ed6e9f28`; önceki draft/preflight kayıtları tarihsel. Kamu teklifi £1.000 + VAT / tahmini2–3 iş günü ve aynı projedeki ilk kurtarma aşamasına mahsup.
 **Program sahibi / ticari onay:** Ibrahim Uylas. **Hazırlayan:** Codex.
 **Yazı:** [Maliyet yazısı taslağı](../content/blog/software-project-rescue-assessment-cost-uk.md).
 
@@ -20,7 +20,7 @@
 - **Emek / kapasite:** bu iş yalnız bir teklif ve bir yazı taslağıdır; en fazla iki ana public asset sınırı değişmedi. Fiyatın 2–3 günlük tüm raporlama ve görüşme işini kapsaması önerildi; sınırsız audit veya uygulama yok. Codex taslak/yerel kontrol; Ibrahim gerçek kapsam/süre/ödeme/KDV ve son yayın onayı.
 - **Ölçüm:** yayın saati bilinmeden kohort başlatılmaz. Olası yayında exact-page UK/all-country GSC 7/14/28 tam yayın sonrası günlük aralıklar; consent sınırlı GA4 hizmet/contact yolculuğu; gerçek/nitelikli talep özel iş akışıyla ve tüm kanallardan kaynak güveniyle uzlaştırılır. İş hedefi ayda bir hizmete uygun Rescue talebi; organik ayrı alt küme, garanti değil. Mevcut 11 Aralık doğrulama kuyruğu/tek otomasyon korunur; yeni program otomatik başlamaz.
 
-## Önerilen teklif — birlikte incelenecek ticari kapsam
+## İlk iç teklif seçenekleri — kamuya aktarılmayan ayrıntılar tarihsel öneridir
 
 | Alan | İnceleme adayı | Dayanak / onay durumu |
 |---|---|---|
@@ -80,14 +80,14 @@ The assessment covers investigation, the report and a findings discussion. Imple
 
 **Editoryal yayın durumu:** £1.000 + VAT fiyat teyidi tamam. Ödeme zamanı ve ayrıntılı mahsup koşulları son incelemede kabul edilir; bunlar şu an yayımlanmış şart değildir. Güncel blog gövdesi peşin ödeme/artan mahsup iadesi gibi henüz kabul edilmemiş ayrıntıları kamu vaadi olarak içermez.
 
-## İncelemede kalan dar kararlar
+## İlk taslağın inceleme maddeleri — aşağıdaki yayın kaydı güncel durumu belirler
 
 - **DONE — Ibrahim7 Aralık teyidi:** fiyat **£1.000 + VAT**; KDV dahil/hariç sorusu kapalı. Yeniden sorulmaz. Oran veya fatura muhasebesi hakkında yeni iddia eklenmedi.
 - **Ibrahim / sonraki taslak incelemesi:** ücretsiz ilk görüşme → peşin ücretli ön çalışma → aynı projedeki ilk kurtarma uygulama aşamasında bir defalık £1.000 mahsup işleyişi uygun mu? Mahsup uygulanacak aşama bedeli daha düşükse sınır/artan tutar şartı açık kabul edilsin; yeni süre sonu/minimum proje tutarı uydurulmadı.
 - **Ibrahim / sonraki taslak incelemesi:** standart dar kapsam için rapor/görüşme dahil 2–3 iş günü ve başlangıcın erişim/kapasiteye bağlanması uygun mu?
 - **Codex / yayın onayı gelirse:** onaylanan ticari metni hizmet sayfası ve yazıda eşitle, özgün hero hazırlığı için ayrı yetki varsa üret, gerçek ilk-live tarihini belirle, ilgili yayın kontrollerini çalıştır. Bu taslak onayı deployment sayılmaz.
 
-## Taslak / yayın sözleşmesi
+## İlk taslağın yayın sözleşmesi — sonraki açık yayın onayıyla superseded
 
 - Slug: `software-project-rescue-assessment-cost-uk`; kategori `project-rescue`.
 - `draft: true`; `published: 2026-12-07` yalnız zorunlu şablonun geçici taslak tarihi, gerçek yayın tarihi değil. `updated` yok.
@@ -134,7 +134,7 @@ Our Project Rescue Assessment:
 
 If DuniaOps carries out the agreed recovery work, the assessment fee is credited against it.
 
-See what the assessment covers: [LIVE ARTICLE LINK — insert only after publication]
+See what the assessment covers: https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk?utm_source=linkedin&utm_medium=organic_social&utm_campaign=rescue_assessment&utm_content=ibrahim_launch
 
 ### Şirket sayfası için kısa alternatif
 
@@ -144,7 +144,7 @@ DuniaOps’s Project Rescue Assessment combines a focused technical review, writ
 
 The assessment fee is credited if DuniaOps carries out the agreed recovery work on the same project.
 
-Read the scope and process: [LIVE ARTICLE LINK — insert only after publication]
+Read the scope and process: https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk?utm_source=linkedin&utm_medium=organic_social&utm_campaign=rescue_assessment&utm_content=company_launch
 
 **İlk hedef:** yayından sonra doğru hizmete uygun talep ve ilk görüşme. Dağıtım ve7/14/28 gözlemleri gerçek live zamanından başlar; son11 Aralık otomasyonu veya mevcut kohortlar uzatılmadı.
 
@@ -169,7 +169,7 @@ Built-in **image_gen** kullanıldı; CLI/API fallback yok. Üretilen kaynak `exe
 
 **Üretimde kullanılan tam prompt:**
 
-> Use case: stylized-concept. Asset: original wide editorial hero for DuniaOps's British software consultancy blog, aspect ratio about1.905:1, suitable for cropping to1200 by630. A polished restrained isometric architectural illustration of an inherited software system being carefully assessed before recovery: a coherent cluster of navy and frosted-white modular software blocks connected by thin cyan pathways on a deep midnight-blue surface, with one small coral-highlighted uncertain connection under an elegant oversized inspection lens; a simple blank report sheet with only abstract coloured geometric marks nearby. The system stays mostly intact; the focus is understanding and a clear next decision, not destruction or magical automatic repair. Premium editorial design, precise geometry, tactile matte materials, soft studio shadows, clear single focal point and generous breathing room. DuniaOps palette midnight navy #0b1f3a, blue #285de5, cyan #16b7ce, restrained coral #ff5b59; subtle off-white highlights. All meaningful objects safely inside central80% of composition. Visual-only composition. No writing, no letters, no numerals, no logos, no brand marks, no signatures, no watermarks, no people, no globe, no stock-photo handshake, no upward revenue chart, no dashboards or pseudo-code. Create a finished professional illustration, not a webpage mockup.
+> Use case: stylized-concept. Asset: original wide editorial hero for DuniaOps's British software consultancy blog, aspect ratio about 1.905:1, suitable for cropping to 1200 by 630. A polished restrained isometric architectural illustration of an inherited software system being carefully assessed before recovery: a coherent cluster of navy and frosted-white modular software blocks connected by thin cyan pathways on a deep midnight-blue surface, with one small coral-highlighted uncertain connection under an elegant oversized inspection lens; a simple blank report sheet with only abstract coloured geometric marks nearby. The system stays mostly intact; the focus is understanding and a clear next decision, not destruction or magical automatic repair. Premium editorial design, precise geometry, tactile matte materials, soft studio shadows, clear single focal point and generous breathing room. DuniaOps palette midnight navy #0b1f3a, blue #285de5, cyan #16b7ce, restrained coral #ff5b59; subtle off-white highlights. All meaningful objects safely inside central 80% of composition. Visual-only composition. No writing, no letters, no numerals, no logos, no brand marks, no signatures, no watermarks, no people, no globe, no stock-photo handshake, no upward revenue chart, no dashboards or pseudo-code. Create a finished professional illustration, not a webpage mockup.
 
 ### Güncel doğrulama
 
@@ -181,3 +181,26 @@ Built-in **image_gen** kullanıldı; CLI/API fallback yok. Üretilen kaynak `exe
 - **Yerel ekran görüntüleri:** `/Users/uylas/.codex/visualizations/2026/12/07/rescue-article-desktop.png`, `rescue-article-mobile.png`, `rescue-service-desktop.png`, `rescue-service-mobile.png`. Bunlar emulator/yerel test kanıtı; production doğrulaması değil.
 
 **Yayın öncesi Git:** main→origin/main, beklenen origin `github.com/duniaops/duniaops.git`, fetch sonrası0/0 doğrulandı. İlgisiz ürün işleri ve özel bilgiler dahil edilmez. Açık kullanıcı yetkisiyle release dosyaları explicit stage edilip normal push yapılacak; Git-CD üzerinden üretim beklenecek. Netlify ilk okumasındaki deploy6b1686528430fd9905073a65/source5572cee bu yayının değil, önceki ürün yayınının kanıtı. Gerçek yeni deploy/ilk-live/kohort saatleri yayın sonrası kayda eklenir.
+
+
+## Production Completion Record —7 December 2026
+
+**DONE — both pages live.** User-authorised content commit **ed8ba8b96c4d8c2f44116b89cc19fb24a25e6c41** normal-pushed main→origin/main; Git-CD deploy **6b16f5e3244d3912d1841e20** ready/published **7 Dec18:08:01.411 GMT**. This is the new article's actual first publication and the service's new commercial revision time. Service original8 Sep remains unchanged. Native7 Dec midnight metadata is date-only, not the actual publication hour.
+
+**Forward visual fix DONE:** live anchor inspection exposed below-fold SVGs without reserved dimensions. At the established generated-HTML seam, the new regression first failed (5 pass/1 fail), then passed after the renderer derived local SVG intrinsic dimensions/viewBox and emitted width/height while keeping lazy loading. Unsafe local paths remain rejected. Four existing/new generated articles gained only SVG sizing, including the Rescue candidate; no new commercial content was added by this fix. Commit **c0ac934fcb279bc9ca3bf100d483ede7e76c55aa**, deploy **6b16f6f3a9440fc3ed6e9f28**, ready/published **7 Dec18:12:22.804 GMT**; normal verified-origin push. Both changes were on the first publication date, before any full post-live date; keep this annotation without starting duplicate identical daily cohorts.
+
+**Final checks actually run:** fresh full `npm test` **67 tests/0fail**,14 published posts,491 public-file/routes/JSON-LD/navigation checks PASS; JS syntax/XML/diff PASS. `/tmp/duniaops-rescue-release-image-final.log` final full-suite output. Controlled image delivery at1440px and390px showed the process graphic already reserved640×414 /350×226.40625 before image bytes arrived and the same after load, **0px height change**. This is a bounded browser-layout measurement, not a CrUX/Lighthouse/full-site CLS score. Trace-specific MCP tools were unavailable; [web.dev image-dimension guidance](https://web.dev/articles/optimize-cls) was checked7 Dec for the mechanism. Source-only regressions plus before/after delivery measurements justify the small follow-up. Prior seven-state Axe evidence remains the named-role/contrast/menu evidence for unchanged semantics; incomplete gradient/breadcrumb limits and no real VoiceOver certificate remain explicit.
+
+**Production verification:**7 Dec18:08:41.494 GMT ten GETs200/no redirect: article, service, cover, two SVGs, scoped CSS, sitemap, RSS, blog index and homepage. All four new asset/CSS hashes match local bytes; exact self-canonicals, price, existing Rescue CTA parameters, no noindex and discovery listings verified. Sitemap53 URLs. This establishes public eligibility/distribution, not Google indexing or acquisition. Final render deployment checked again **18:12:53.602 GMT**, both URLs200/selfcanonical/£1.000 + VAT and diagram width/height present in actual production HTML. Live CUA reload confirmed the sizing and fee-section anchor at84px below the sticky header; production service CTA reaches a Rescue-selected form. No form submitted. All graphic/control screenshots and mobile checks above retain their local/emulated scope; production checks are separately dated here.
+
+**Live destinations:**
+
+- [Assessment cost article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk)
+- [Project Rescue service](https://www.duniaops.com/services/software-project-rescue)
+
+**Observation handover — no new automation:** both the article first-live and service commercial revision occurred7 Dec; same-day render annotation retained. Intended first complete daily windows are **8–14 Dec (7 dates)**, **8–21 Dec (14 dates)** and **8 Dec–4 Jan2027 (28 dates)**. Owner **Ibrahim**, handover **11 Dec** under017. Proposed source-complete reads **18 Dec /24 Dec /8 Jan**, with delayed-data retry **21 Dec /28 Dec /11 Jan** if needed; these are handover dates, not newly scheduled Codex runs. Codex executes later only under a separately continued programme/request. Source-specific GSC and GA4 completeness remain independent, partial data stays PARTIAL; no measurement fabricated from deployment. Existing11 Dec original tail tasks stay intact and the single automation still ends11 Dec. No 90-day programme restart, paid promotion, social post, indexing request or customer message occurred. LinkedIn copy above has real tagged URLs and remains unsent.
+
+**Git/validation closure:** release and forward-fix source commits normally pushed/remote hashes matched; working tree clean before this documentation reconciliation. This post-live record plus003/017/018/019/decision update is documentation-only, explicit paths and `[skip netlify]` so the site does not redeploy for tracking. Final documentation check/normal-push verification follows; public source is unchanged from c0ac934.
+
+
+**Post-live documentation checks:**108 existing local Markdown targets resolve; source/deploy timestamps, distinct original/revision/full-daily cohorts, privacy and whitespace checks PASS. `git diff --check` PASS. Only six explicit programme documents changed after c0ac934; no public bytes altered. Expected origin/main fetched with0/0 divergence before task-only staging; documentation commit uses `[skip netlify]`, normal push and remote verification. Both release commits already remote-verified. No new automation, message, form, index request or private write.
