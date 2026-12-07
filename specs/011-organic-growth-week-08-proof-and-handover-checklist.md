@@ -1,6 +1,6 @@
 # Organic Growth Week 08 — First Proof and Handover Checklist
 
-**Status:** Production/original 28/origin 14 and owner-confirmed VoiceOver/delivery DONE.4 Dec cache 14 GSC/GA4 coverage DONE. Stored Google invalid Breadcrumbs still2 Nov crawls, reprocessing NOT VERIFIED, Codex 7/11 Dec.
+**Status:** Production/original 28/origin 14/cache 14/manual delivery DONE.7 Dec technical 28 GSC 26/28/GA4 27/28 PARTIAL, retry 11 Dec. W08 invalid Breadcrumbs still2 Nov crawls; checklist sitemap field now actualURL, not newer crawl.
 **Type:** Proof Page / Linkable Resource
 **Priority:** P1
 **Scheduled:** 26 October–1 November 2026
@@ -246,3 +246,7 @@ Fresh exact www/Web/daily/all-country-device/no-query GSC now covers original 30
 ### 4 December — final-week source follow-through
 
 Cache intended17–30 Nov now GSC 14/14, DONE: proof 0 impressions/clicks, checklist 4/0/0%/40.8; independent GA4 property-calendar14/14, not page conversion. Fresh stored inspections remain indexed/one invalid Breadcrumbs each from 2 Nov 20:01:06/19:54:13 smartphone crawls; successful/allowed/self canonical, sitemap processing flags. No post-fix recrawl, cause/reprocessing **NOT VERIFIED**, Codex 7/11 Dec. Original29 Oct and 9/12/16/19 Nov changes remain distinct; technical 28/origin 28 tail and cache 28 handover unchanged. Fresh public audit/bounded tests pass; VoiceOver10 Nov and three-route notification27 Nov stay owner-confirmed DONE. No retest/request/source/deploy. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).
+
+### 7 December — verification-tail follow-through
+
+Technical intended10 Nov–7 Dec actual GSC10 Nov–5 Dec 26/28: proof 0 impressions/clicks/no rank, checklist 8/0/0%/34.3. Independent GA4 actual10 Nov–6 Dec 27/28 is property context, not page conversion. Same ranges retry 11 Dec, origin 28 13 Nov–10 Dec read 11 Dec. Stored proof/checklist stillindexed/one invalid Breadcrumbs each from 2 Nov 20:01:06/19:54:13, successful/allowed/selfcanonical. Proof sitemap processing flag; checklist sitemap/referrer now corporate URL without newcrawl. Post-fix reprocessing NOT VERIFIED, Codex 11 Dec. Original/revision clocks unchanged. Owner-confirmed VoiceOver/delivery remainclosed; no new form/request/deploy. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.

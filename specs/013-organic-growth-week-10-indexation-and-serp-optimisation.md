@@ -1,6 +1,6 @@
 # Organic Growth Week 10 — Indexation and Search-Result Optimisation
 
-**Status:** Delivery/technical 7+14 coverage DONE.4 Dec Google exceptions freshly retained, Codex 7/11 Dec; Kubernetes UK/parent investigation DONE/HOLD. Technical28 10 Nov–7 Dec due7/retry 11 Dec, no quota revision.
+**Status:** Approved delivery/technical 7+14 DONE; technical 28 intended10 Nov–7 Dec PARTIAL at 7 Dec, GSC 26/28/GA4 27/28, retry 11 Dec. Mature change HOLD, Google reprocessing notverified.
 **Type:** Technical SEO / Content Optimisation
 **Priority:** P1
 **Scheduled:** 9–15 November 2026
@@ -217,3 +217,7 @@ Fresh stored Google: W05 cost guide URL unknown; W08 proof/checklist indexed wit
 ### 4 December — final-week source follow-through
 
 Four-page cache 17–30 Nov fixed coverage DONE4 Dec; technical 10 Nov–7 Dec 28-date window remains future7/retry 11 Dec. Public16-page eligibility passes, submitted sitemap Success/read 3 Dec/52. W08 invalid Breadcrumbs remain stored2 Nov crawls, W05/Lumo URL unknown, post-fix processing/cause NOT VERIFIED, Codex 7/11 Dec, no indexing/validation request. Excel now indexed is a separate1 Dec commissioned asset, not retrospective proof of 9 Nov release impact. UK mature article/parent review DONE, HOLD, no diagnosed source defect/title quota. Approved9 Nov release remains complete. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).
+
+### 7 December — verification-tail follow-through
+
+Exact four-page technical GSCactual10 Nov–5 Dec 26/28: proof 0, checklist 8/0/34.3, Custom 95/0/45.8, cost0 impressions; all 0clicks. GA4context10 Nov–6 Dec 27/28. Retry unchanged intended10 Nov–7 Dec 11 Dec, not shortenedrange. Finalprogramme28-day coverage is separatelyDONE. Submittedsitemap Success/read 3 Dec/52; W08 per-URL recrawl notverified despiteaggregate22valid/0invalid. Approved9 Nov release remainscomplete, no index/validation request or forcedtitlechange. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.

@@ -1,10 +1,10 @@
 # Organic Growth Measurement Ledger
 
-**Status:** Active — 4 Dec / Day 89 pre-close captured. Lumo 7 and cache 14 fixed coverage DONE; Excel indexed. Latest GSC through 2 Dec and GA4 through 3 Dec remain independent. Qualified organic 0, no SCALE; mature implementation HOLD. Final Day 90 data/approval remains 7–11 Dec, not a programme-wide PASS.
+**Status:** Verification tail active7 Dec: final Day 90 fixed8 Nov–5 Dec GSC/GA4 coverage DONE 28/28, qualified organic 0/target NOT DONE. Technical 28/Lumo 14 PARTIAL, origin 28/Excel 7 and approval/handover11 Dec remain. No programme-wide PASS.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** `003-organic-client-acquisition-90-day-program.md`
-**Day-30 capture:** 9 October 2026; **Day-60 late review:** 9 November, with exceptions; identical historical ranges reread 4 Dec, separately labelled below. **Next:** Codex 7 Dec Day 90 source-availability/Lumo 14/technical 28, retry 11 Dec; origin 28 and Excel 7 read 11 Dec. Closed fixed cohorts stay closed. Execution Day 90:5 Dec; verification tail:7–11 Dec.
+**Day-30 capture:**9 Oct; **late Day60:**9 Nov; identical historical rereads4 Dec retained. **Day 90 fixed8 Nov–5 Dec captured7 Dec:**GSC/GA4 complete28/28. **Next Codex 11 Dec:**technical 28/Lumo 14 retries, origin 28/Excel 7, fresh qualification/Google/authority final disposition and handover. Closed earlier cohorts stay closed.
 
 This is the durable measurement contract for the organic client-acquisition programme. It records definitions, source precedence, comparable date windows, data-quality limits and decisions. It must never contain a prospect's name, email address, company, enquiry text or another direct identifier.
 
@@ -1403,3 +1403,73 @@ No site change today. Full **npm test PASS474 public files** and live desktop/mo
 
 
 **4 Dec documentation close validation:** source/date/Day89/fixed-window and UK-query count consistency PASS; 40 new local Markdown targets PASS; privacy/known private-record-ID and email/Sheet-URL scan PASS; task-only14 Markdown paths and git diff --check PASS. Fresh analytics attribution guard+4 cache cases and5 breadcrumb cases PASS. No new full suite or visual/manual result;1 Dec unchanged source evidence remains dated. Existing automation prompt updated and read back ACTIVE with identical Monday/Friday09:00 Europe/London schedule,11 Dec end and target; no duplicate. Commit/push authorised for these documentation paths only,using[skip netlify],expectedorigin/upstream verified/fetched before normal push. Source/deployment unchanged.
+
+
+## Monday verification tail — 7 December 2026
+
+**Active scheduled objective:** Spec017 verification tail, Europe/London7 Dec; calendar execution ended 5 Dec/Day 90. Codex executor, Ibrahim programme owner. Source groups were saved as captured and completed below; cross-file reconciliation is recorded in 017. This is not approval for a new programme.
+
+**Fresh source group captured approximately09:01–09:04 GMT:** GSC standard Web/Daily/all-country/device/no-query chart6 Sep–5 Dec, latest included reporting boundary **5 Dec**, freshness **3.5h**. Intended FINAL **8 Nov–5 Dec versus 11 Oct–7 Nov**,28 dates each, now **DONE coverage**: **3,286/1,532 impressions (exact tooltip),6/8 clicks,0.2%/0.5% CTR,50.1/59.1 position**. Non-comparison fixed8 Nov–5 Dec chart and Days footer28 rows confirm full coverage; 5 Dec row71 impressions/0 clicks/0%/45.5. Comparison chart accessibility text itself displayed Invalid Date/1 Jan1970, so that malformed chart label is not used as coverage proof. Exact date cards plus subsequent fixed-range chart/Days provide the evidence. Domain property includes product hosts; no corporate acquisition inference.
+
+**GA4 independent boundary:** complete prior calendar day **6 Dec**; default9 Nov–6 Dec report observed49 sessions/28 engaged/213 events/3 all-key events before selecting fixed final period. Fixed FINAL **8 Nov–5 Dec versus 11 Oct–7 Nov**,28/28 past dates, All Users/Session source-medium/Daily/100% available data, explicitly selected **generate_lead**: **49/30 sessions,28/21 engaged,57.14%/70% engagement,54s/71s average engagement,213/179 events,3/3 raw generate_lead**. Googleorganic3/3 sessions,3/3 engaged,0/1 raw leads; current28 events/24s, previous13/14s. Direct39/12 sessions,21/6 engaged,3/0 raw; Linked In5/4,2/2,0/0; Git Hub1/7,1/7,0/1; loopbackQA1/2,1/1,0/0; prior ChatGPTAI-assistant1/1/1 and Google-corporate referral1/1/0, current0. No page/hostname filter or safe row-level QA/private-ID-event join. Current raw 3 retain27 Nov known synthetic-test annotation; qualification is not inferred. Same intended final periods now captured; other technical/origin/Lumo/Excel windows remain separate and are not closed by these property totals.
+
+
+### 7 Dec cohort and stored-index source group
+
+Fresh Web/Daily/Exact www page/all countries/devices/no query filters, visible freshness3.5h. **Technical 28 intended10 Nov–7 Dec remains PARTIAL:** explicitly queried available **10 Nov–5 Dec,26/28 dates**, not a shortened replacement contract. Proof0 impressions/0 clicks/no meaningful rank; checklist 8/0/0%/34.3; Custom Software95/0/0%/45.8; cost guide 0/0/no meaningful rank. Cost Days footer26,5 Dec row0/0; charts show intended actual subset. Missing6/7 Dec are not zeros. Codex retries unchanged10 Nov–7 Dec **11 Dec**.
+
+**Lumo 14 intended23 Nov–6 Dec remains GSC PARTIAL:** actual **23 Nov–5 Dec,13/14 dates**,0 impressions/clicks/no meaningful rank; Days footer13 and 5 Dec row0/0. Missing6 Dec is not zero. Codex **11 Dec** repeats full23 Nov–6 Dec. Independent GA4 same Lumo calendar range **23 Nov–6 Dec 14/14**:17 sessions/6 engaged/35.29%/75s/67 events/3 selected raw generate_lead; direct13/5/3, Linked In4/1/0. All Users/session source-medium/Daily/100%, no hostname/case-page filter; not Lumo acquisition or closure of GSC.
+
+Independent GA4 technical intended10 Nov–7 Dec actual **10 Nov–6 Dec,27/28 past dates PARTIAL**:48 sessions/27 engaged/56.25%/45s/199 events/3 raw generate_lead; google / organic 3/3/0,28 events/24s; direct39/21/3, Linked In5/2/0, loopback1/1/0. Same property grain/QA caveats. Original W08 windows still span9/12/16/19 Nov changes; technical/copy/origin/cache clocks remain distinct. Closed earlier cohorts are not reopened; Excel 7/origin 28 remain due 11 Dec.
+
+Fresh stored Index reads approximately09:07–09:09 GMT, settled matching inspected URL verified before using data (transitional snapshots were discarded): **cost and Lumo corporate case remainURLunknown**, no detected sitemap/referrer/crawl, N/A fields. **W08 proof** indexed/one invalid Breadcrumbs, stored2 Nov 20:01:06 smartphone successful/allowed/self canonical selected, corporate-sitemap referrer, sitemap Temporary processing error. **W08 checklist** indexed/one invalid Breadcrumbs, stored2 Nov 19:54:13, same successful/allowed/self canonical; **sitemap and referrer now list the corporate sitemap**, superseding4 Dec processing-error field without a new crawl. Post-fix reprocessing/cause remains **NOT VERIFIED**, Codex 11 Dec disposition, no Testlive/indexing/validation request. Excel's4 Dec indexed observation stays closed/dated, no early first 7 performance check. Submitted sitemapfreshread **Success, last read 3 Dec,52 pages,0 videos**. Overview130 indexed/67 not indexed/22 valid0 invalid Breadcrumbs is domain/product context, not core inventory or evidence of newer W08 crawl.
+
+Fresh Links2 external, both homepage/crunchbase.com; 294 internal, delayed/subset, no new earned authority. Same-day final-range **8 Nov–5 Dec vs 11 Oct–7 Nov**, Exact page/Country United Kingdom/Web/Daily/all devices/no query filter: Kubernetes **53/66 impressions,0/0 clicks,0%/0%,18.4/22.5 position**; DevOps parent **100/134,1/0,1%/0%,55.6/63.7**. Visible parent querydevops consultancy60/44 impressions,1/0click; other visible rows devops consulting services in uk22/39, devops consulting5/0, devops consultation4/2. Article visible10-query sample includes consultancy9/10, consultant8/6, uk consultants7/1, consultancy uk5/4; all 0 clicks. These are bounded query rows, not demand estimates. UK aggregate does not support a harmful article-title ranking decline; global article1112/146 and 50.8/29.8 reflect different grain/mix. Historical country/card discrepancy remains dated4 Dec NOT VERIFIED, not freshly retried or resolved. **HOLD implementation**, no forced article/title/candidate.
+
+
+### 7 Dec private reconciliation — fresh read-only evidence
+
+Bounded Lead LedgerA4: K50 and OverviewA1: D16 read today; header contract unchanged. Excluding the demonstrative row without received timestamp, **6 actual classified rows =5 tests+1 unresolved,0 qualified organic**, Overview agrees. Netlify 9 retained records, latest27 Nov 11:54:10.947 UTC,8 known initiated synthetic tests plus existing non-test. Five exact private-ID joins, four tests+unresolved; known19 Oct controlled-time/service/origin match retains missing Sheetlookup-ID caveat. Three27 Nov QA records remain absent from unedited Sheet; client flags alone not qualification evidence. No new retained submission. Existing unresolved/insufficient_evidence/non-organic/unknown-service/home/reply classification last updated2 Nov 10:49 UTC, not newly qualified today. **Primary at-least 1 qualified-organic target NOT DONE**; Ibrahim fit/reply,11 Dec final disposition; Codex routine read-only check11 Dec. No private IDs, identity, message or SheetURL copied to Git, no private write/contact. Retained-list API exposes no full per-record spam/verified flags; not an exhaustive spam-queue audit.
+
+
+### Final Day 90 corporate-page sample and decision —7 Dec
+
+Final fixed **8 Nov–5 Dec versus 11 Oct–7 Nov**, Web/Daily/all countries/devices/no query filter, Pages expanded50 of 73. Exact canonical www rows below are a **bounded rendered sample**, not a complete core-asset/index inventory. Impressions/clicks/position; missing rows are NOT VERIFIED in this rolling sample, not zeros. Cost/proof technical-period results above must not replace this different final range.
+
+| Exact corporate path |Final8 Nov–5 Dec|Previous11 Oct–7 Nov|
+|---|---|---|
+| `/` |41/4/4.2|11/1/2.2|
+| `/services/ai-software-development` |399/1/51.2|374/0/74|
+| `/services/devops-and-cloud-consultancy` |166/1/48.9|143/0/63.2|
+| `/blog/kubernetes-consultant-or-permanent-hire-uk` |1,112/0/50.8|146/0/29.8|
+| `/blog/ai-consultant-vs-ai-development-company` |433/0/76.4|238/0/79|
+| `/services/application-support-maintenance` |310/0/62.1|137/0/76|
+| `/services/software-project-rescue` |185/0/40.1|46/0/35|
+| `/services/custom-software-development` |96/0/46|21/0/80.7|
+| `/services/mobile-app-development` |78/0/37.8|5/0/76.8|
+| `/services/software-consultancy` |49/0/52.1|3/0/33|
+| `/blog/can-a-new-company-maintain-software-it-did-not-build` |44/0/42|0/0/no meaningful rank|
+| `/blog/software-project-rescue-uk` |35/0/8.6|34/0/29.7|
+| `/about` |29/0/8.1|13/0/5.9|
+| `/products` |25/0/4.8|10/3/8.8|
+| `/services/booking-and-allocation-systems` |21/0/18.4|6/0/12.8|
+| `/blog` |17/0/20.2|5/0/10|
+| `/blog/from-ai-prototype-to-production` |12/0/32.9|138/0/61.3|
+| `/resources/software-project-handover-checklist` |8/0/34.3|30/0/22.9|
+
+All 14 core original assets are mature; Lumo 22 Nov and Excel1 Dec remain younger than28 days. Actual original/revision clocks, source paths/live URLs/owners stay019; no scheduled build resets them. Frozen baselineGSC45 dates472/1 remains unchanged; Day 30GSC384/4 andlate Day60GSC1,532/8, GA4 same historical rereads retained as dated4 Dec evidence. New final comparison has equivalent adjacent28-date ranges, not a baseline growth series or isolated intervention experiment. GA4 previous11 Oct–7 Nov differs from legacy late Day60 **12 Oct–8 Nov**; same30/21/3 totals do not make their ranges identical. Current final complete5 Dec range does not imply full technical/Lumo/Excel cohorts.
+
+**Day 90 portfolio decision as captured7 Dec:** all five commercial clusters **HOLD**, no winning/SCALE cluster from 0 qualified organic. DevOps has one final-range service click including visible UKdevops consultancy; AI also one click, early evidence only. Rescue/support remain supported high-intent destinations with low click/lead evidence; Custom retains cost-guide discovery dependency despite new Excel indexed observation. No specific title/copy/source defect diagnosed; Kubernetes UK53/66,18.4/22.5 contradicts a simple UK ranking decline despite larger global exposure. STOP quota articles, unsupported site-wide rewrites, duplicate intents and repetition of closed tests, not services. Codex 11 Dec final cohort/exception disposition; new programme/first spec/capacity remains unapproved, Ibrahim 11 Dec approval or explicit deferral. No new source candidate/publication/deployment.
+
+### Authority, public audit and validation —7 Dec
+
+Bounded exact-brand searches for Dunia Ops+Clutch and Dunia Ops+Google reviews returned corporate/product/third-party cached snippets, including product-store results; they do not establish owned corporate GBP/Clutch/review/admin URLs or an eligible direct client. [The Org entry](https://theorg.com/org/duniaops-solution-and-consulting-ltd) initial extract cached3 days, subsequent7 Dec refresh markedtoday; still **Unverified**, no official website destination exposed in extracted Links. Bounded public evidence is not account-admin verification. Prepared support/review/social drafts remain unsent; actual authorised-owner social posting/reach NOT VERIFIED, not established by third-party snippets. FreshGSCLinks2 external/homepage/crunchbase.com,294 internal, no earned new result.015D3/D5/A4 external execution remain NOT VERIFIED, Codex 11 Dec disposition, Ibrahim factual/external authority; no repeated unchanged permission question or message.
+
+**Live audit7 Dec 09:10:18 GMT:**16/16 corporate pages (14 core+separate Lumo+Excel)HTTP200, no redirect, self canonical, no meta/header noindex, Googlebot allowed; own audit user-agent robots respected.200/parseable52-URL sitemap includes all 16; robots200. All referenceanalytics **ec2b5da81a16**, fetched200/source bytes equal/one-year immutable; About relative path resolved. This is eligibility/HTTP evidence, not new visual/mobile/VoiceOver/index certification or exhaustive link audit. Fresh **npm run check: analytics PASS** (attribution guard+4 cache cases) and **npm run check: breadcrumbs PASS** (5 cases).
+
+Read-only current production confirms ready **6b15fbcce80628bdd6dc3684**, source **875f648b72b82b17174d953ab5c94ab86c00a84b**, published **7 Dec 00:20:42.383 GMT**, title rockimals-today. Existing scheduled product rebuild, not this run's deploy or corporate revision. Two intervening product commits9d5e725/875f648 preserved; no corporate source/analytics changes in the bounded source diff from 8839973 (only its editorial record differs in the checked corporate paths). **1 Dec 474-file full npm/render evidence applies to that dated release, not a new whole-HEAD attestation**. No full npm/build or new mobile/visual/manual check today for documentation-only maintenance. Final documentation consistency/privacy/link/date/diff checks recorded in 017 after execution.
+
+**Remaining11 Dec, Codex:**retry technical intended10 Nov–7 Dec GSC 26/28 andGA4 27/28; Lumo intended23 Nov–6 Dec GSC 13/14 (GA4 calendar14/14 already captured); read origin 13 Nov–10 Dec and Excel2–8 Dec; read private/Google/authority as needed for final dated disposition; approve or explicitly defer next programme with Ibrahim. Final programme8 Nov–5 Dec GSC/GA4 coverage is now DONE, not an old partial to repeat unless a data-quality issue appears.11 Dec Ibrahim-owned beyond-tail handover: cache 17 Nov–14 Dec, Lumo 23 Nov–20 Dec, Excel 2–15 Dec/2–29 Dec. No duplicate automation, automatic later reads or extension. Closed VoiceOver/delivery/earliercohorts stay closed. Primary business target NOT DONE; programme remains in 017 verification, not blanketPASS.
+
+
+**7 Dec documentation/Git validation:** 14 explicit task-related Markdown paths only; 29 new local Markdown targets,14 exact date-range counts, source/value/criterion consistency and privacy/email/private-Sheet-URL/known private-record-ID scans PASS. `git diff --check` PASS. Existing automation prompt updated and read back ACTIVE with unchanged Monday/Friday09:00 Europe/London schedule,11 Dec end and target; closed final programme coverage is removed from unfinished retries. Fresh public/analytics/Breadcrumbs checks retain the scopes above; no full-suite/manual claim. Expected origin and existing main→origin/main upstream verified/fetched,0/0 divergence before staging. Atomic documentation commit uses[skip netlify] and explicit paths; normal push/remote hash verification follows. No source/deployment/private-data change.

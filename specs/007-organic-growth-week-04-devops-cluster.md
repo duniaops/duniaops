@@ -1,6 +1,6 @@
 # Organic Growth Week 04 — DevOps Cluster
 
-**Status:** Production/original 28 coverage complete, historical first7/14 gaps NOT VERIFIED.4 Dec UK article/parent investigation DONE; implementation HOLD, no diagnosed title/intent defect. Codex 7/11 Dec final disposition.
+**Status:** Production/historical cohort dispositions retained.7 Dec final-range UK article/parent evidence supports HOLD; no diagnosed title/intent defect. Historical first 7/14/country-card cause NOT VERIFIED, final disposition11 Dec.
 **Type:** Commercial Optimisation / Blog Article
 **Priority:** P1
 **Scheduled:** 28 September–4 October 2026
@@ -120,3 +120,7 @@ Fresh approximately 18:22–18:24 GMT Exact URL/Web/Daily/all-device GSC 1–28 
 ### 4 December — final-week source follow-through
 
 Fresh5 Nov–2 Dec vs 8 Oct–4 Nov exact-page UK GSC: Kubernetes54/60 impressions,0/0 clicks,18.5/22.3; DevOps parent 98/133,1/0,55.1/64.2. Distinct visible query mixes and existing reciprocal paths do not establish cannibalisation. Same historical1–28 Nov country/card mismatch persists, cause NOT VERIFIED. **Investigation DONE, HOLD title/meta/body**, Codex 7/11 Dec final decision. Full queries/filters/checkpoint matrix in 018; publication5/7 Oct,19 Oct service revision and missing historical7/14 records remain unchanged. No source change or forced revision. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).
+
+### 7 December — verification-tail follow-through
+
+Final fixed8 Nov–5 Dec vs 11 Oct–7 Nov UK/Web/Daily/Exact page: Kubernetes53/66 impressions,0/0 clicks,18.4/22.5; DevOps parent 100/134,1/0,55.6/63.7. Global article1,112/146,50.8/29.8 is different grain, not UK ranking decline. Distinct reciprocal buyer/service paths retained, one early service-queryclick not SCALE/qualifiedpipeline. **HOLD title/meta/body**, no candidate. No repeated historical discrepancy retry or false repair of missing first 7/14. Codex 11 Dec final limitation disposition. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.

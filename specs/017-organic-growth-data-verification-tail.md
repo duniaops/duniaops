@@ -1,6 +1,6 @@
 # Organic Growth — Day-90 Complete-Data Verification
 
-**Status:** PLANNED — 4 Dec carry-in reconciled; pre-close draft/criterion dispositions ready, execution Day 90 remains 5 Dec. Technical28/Lumo 14/origin 28/Excel 7 and final source-window/approval work due7–11 Dec; not completed early.
+**Status:** IN PROGRESS —7 Dec Monday work executed. Final fixed Day 90 GSC/GA4 8 Nov–5 Dec coverage DONE 28/28; qualified-organic target NOT DONE 0. Technical 28/Lumo 14 PARTIAL, origin 28/Excel 7 and next-programme approval/handover due 11 Dec.
 **Type:** Measurement / Programme Close
 **Priority:** P1
 **Scheduled:** 7–11 December 2026
@@ -13,10 +13,10 @@ Close the programme with the latest complete evidence rather than using prelimin
 
 ## Weekly Deliverables
 
-- [ ] Confirm the latest complete Search Console date and whether it covers 5 December.
-- [ ] Refresh Day-90 GSC, GA4, Netlify lead, indexing, review and authority values.
-- [ ] Reconcile final qualified organic enquiries privately.
-- [ ] Finalise scale/revise/hold/stop decisions for every cluster.
+- [x] Confirm the latest complete Search Console date and whether it covers 5 December.
+- [x] Refresh Day-90 GSC, GA4, Netlify lead, indexing, review and authority values.
+- [x] Reconcile final qualified organic enquiries privately.
+- [x] Finalise scale/revise/hold/stop decisions for every cluster.
 - [ ] Finalise unfinished-work disposition and the next 90-day programme/spec.
 
 ## Working Schedule
@@ -48,12 +48,13 @@ Close the programme with the latest complete evidence rather than using prelimin
 
 ## Acceptance Criteria
 
-- [ ] Exact source data end dates and any remaining lag are recorded.
-- [ ] Final comparisons use equivalent windows and identify cohort limitations.
-- [ ] Qualified pipeline result is reconciled without exposing PII.
-- [ ] Every cluster has a scale, revise, hold or stop decision with rationale.
-- [ ] Every unfinished item is carried, deferred or cancelled with owner/date/rationale.
+- [x] Exact source data end dates and any remaining lag are recorded.
+- [x] Final comparisons use equivalent windows and identify cohort limitations.
+- [x] Qualified pipeline result is reconciled without exposing PII.
+- [x] Every cluster has a scale, revise, hold or stop decision with rationale.
+- [x] Every unfinished item is carried, deferred or cancelled with owner/date/rationale.
 - [ ] The next programme has an approved first spec, capacity and measurement schedule.
+
 
 ## Completion Record
 
@@ -94,3 +95,49 @@ User-commissioned W13-A published 1 Dec 00:15:17.115 GMT, 8839973 / Netlify 6b0e
 **Codex 7/11 Dec final disposition:** cost-guide/Lumo unknown stored discovery, W08 invalid Breadcrumbs from 2 Nov crawls despite public eligibility; no request. UK article/parent investigation DONE/HOLD; historical country/card discrepancy cause NOT VERIFIED, carry limitation rather than pretend resolved. Profiles/review eligibility/actual distribution NOT VERIFIED; prepared drafts remain unsent. Ibrahim owns existing private fit/reply and next-programme factual approval; no repeated closed checks or unchanged question. Approval of next-programme capacity/first spec remains required for final programme completion, not inferred from a prepared draft.
 
 **11 Dec handover to Ibrahim:** cache 28 **17 Nov–14 Dec**, Lumo 28 **23 Nov–20 Dec**, Excel 14 **2–15 Dec**, Excel 28 **2–29 Dec** extend beyond tail. Record intended ranges, read after end/source lag, owner and evidence location. No automatically scheduled18/21/30 Dec reads, extension or new programme. Preserve single existing Monday/Friday09:00 automation, end11 Dec; do not close017/master merely because calendar execution ends 5 Dec.
+
+
+### Monday execution —7 December 2026
+
+Current phase is verification tail, not a new production week. Calendar 90-day execution ended 5 Dec. Codex executed fresh account/private/Google/public reads and local checks, then reconciled 003/016/018/019 and linked source exceptions. Canonical [7 Dec evidence in 018](018-organic-growth-measurement-ledger.md); [updated decision draft](day-90-decision-and-next-programme-draft-2026-11-30.md) carries the final fixed programme view and approval limits.
+
+**Primary outcome today:** final **8 Nov–5 Dec vs 11 Oct–7 Nov** GSC/GA4 source coverage **DONE 28/28**. GSC standard boundary 5 Dec,3.5h freshness; non-comparison chart/Days 28 rows confirm. GSC 3,286/1,532 impressions,6/8 clicks,0.2%/0.5% CTR,50.1/59.1 position. GA4 independent complete prior calendar day 6 Dec; fixed final period 49/30 sessions,28/21 engaged,3/3 selected raw generate_lead; google / organic 3/3 sessions,0/1 raw lead. No hostname/page filter or safe QA identity join. Fresh restricted reconciliation 0 qualified organic,5 tests/1 unresolved excluding template, Netlify 9 retained/8 known tests. Business target at least 1 qualified organic **NOT DONE**, not conversion success from raw 3.
+
+#### Operational plan for the final scheduled week
+
+| Day | Outcome / disposition | Executor and evidence dependency |
+|---|---|---|
+| Mon 7 Dec | **DONE:** final 28 source coverage/comparison, private reconciliation, stored Google/Links/public authority follow-through,16-page live audit and bounded checks. **PARTIAL:** technical 28 and Lumo 14 source lag, actual/intended below. Cluster decisions HOLD, record maintenance/next draft updated. | Codex; 018 capture, qualification contract, source-specific reporting lag. |
+| Tue 8 Dec | No additional scheduled run or article quota. Excel first 7 range ends 8 Dec; reading it early would be incomplete. Draft first work item/capacity already prepared for11 Dec review. | Codex at existing11 Dec run; no new reminder. |
+| Wed 9 Dec | Preserve dated final programme comparison and explicit unknowns; no speculative revision while awaiting fixed cohort end dates/source lag. | Codex at 11 Dec; Ibrahim factual/approval decisions remain separate. |
+| Thu 10 Dec | Origin 28 intended range ends 10 Dec; retain contract until11 Dec complete-day read. | Codex 11 Dec; no same-day premature closure. |
+| Fri 11 Dec | Retry exact technical 28/Lumo 14; read origin 28/Excel 7; fresh private/Google/authority final dispositions; approve or explicitly defer next programme and hand over four beyond-tail ranges. | Codex executor; Ibrahim programme capacity/first-spec approval and human fit/external facts. Existing single automation ends 11 Dec. |
+
+**First concrete task executed:** established fresh GSC 5 Dec boundary and captured final8 Nov–5 Dec 28/28; not a future to-do list. All 14 core originals mature; Lumo 22 Nov/Excel 1 Dec young, revision clocks separate. No new article/publication/deployment or reopened manual check.
+
+#### Deliverable / acceptance progress as of 7 Dec
+
+| Item | Status | Evidence / remaining limit |
+|---|---|---|
+| D1 Latest complete GSC date / coverage of 5 Dec | **DONE** |GSC standard through 5 Dec, fixed final chart/Days 28. |
+| D2 Day 90 GSC/GA4/lead/index/review/authority refresh | **DONE for bounded capture/disposition** |018 exact windows/page/query/private/Google/Links/public research. Profile/review/admin/client facts remain NOT VERIFIED, not absent or executed. |
+| D3 Privately reconcile qualified organic | **DONE for dated source read** |0 qualified organic, tests excluded; business target NOT DONE. No private write or identifiers in Git. |
+| D4 Cluster scale/revise/hold/stop decisions | **DONE for final Day 90 programme evidence** |All five HOLD, no SCALE; stop quota/unsupported activity, not services.11 Dec reviews only material cohort evidence/remaining disposition. |
+| D5 Unfinished work / next programme finalisation | **NOT DONE end to end** |Owner/date/range disposition prepared; remaining fixed-cohort reads and approval or deferral due 11 Dec. No next programme activated. |
+| A1 Exact source end dates / lag | **DONE for 7 Dec** |GSC 5 Dec vsGA4 complete prior day 6 Dec; technical 26/28 GSC,27/28 GA4, Lumo 13/14 GSC. |
+| A2 Equivalent final comparison / caveats | **DONE** |Adjacent fixed 28 dates 8 Nov–5 Dec vs 11 Oct–7 Nov; frozen baseline45 dates/timezone/event grain/page ages and historical missing cells retained. |
+| A3 Qualified pipeline reconciled without PII | **DONE for 7 Dec read** |0 qualified organic, existing insufficient_evidence fit/reply remains Ibrahim-owned, no count inflation. |
+| A4 Every cluster has decision/rationale | **DONE** |Draft/current018 portfolio: fiveHOLD; DevOps/AI single clicks early; Custom/Google dependencies and low-volume Rescue/Support limits explicit. |
+| A5 Every unfinished item carried/deferred/cancelled | **DONE for disposition preparation** |Owner/date/intended ranges below; unknown cause not marked resolved, closed manual/delivery checks stay closed. Final handover11 Dec still due. |
+| A6 Approved next programme first spec/capacity/schedule | **NOT DONE / approval pending11 Dec** |Reviewable draft ready; Ibrahim approval or explicitdeferral required. No automatic continuation. |
+
+**Exact remaining ranges, executor Codex 11 Dec:** technical 28 intended **10 Nov–7 Dec**, actual GSC **10 Nov–5 Dec 26/28**, GA4 **10 Nov–6 Dec 27/28**; Lumo 14 intended **23 Nov–6 Dec**, actual GSC **23 Nov–5 Dec 13/14**, GA4 calendar14/14 property context only. Retry intended ranges unchanged; missing dates not zero. Origin 28 **13 Nov–10 Dec** and Excel 7 **2–8 Dec** first reads11 Dec. Final programme28-date coverage is DONE and need not be repeated as unfinished; read fresh final values only if methodology/finality issues justify it.
+
+**Remaining exceptions:** W05/Lumo stored URL unknown and W08 old 2 Nov invalid Breadcrumbs/post-fix reprocessing NOT VERIFIED, Codex 11 Dec. Checklist sitemap field now corporate URL rather than processing flag, without newer crawl; submitted sitemap Success/read 3 Dec/52. Historical missing first 7/14 cohorts/country-card discrepancy retain NOT VERIFIED final limitation, no fake backfill. Profiles/review destinations/eligible direct clients/actual authorised social posting remain NOT VERIFIED; prepared support/review/social copy remains unsent, external action requires authority. Ibrahim existing private fit/reply and next programme facts/approval at 11 Dec disposition; no unchanged repeated question. Owner-confirmed VoiceOver10 Nov and notification27 Nov stay DONE.
+
+**11 Dec handover, Ibrahim:** cache 28 **17 Nov–14 Dec**, Lumo 28 **23 Nov–20 Dec**, Excel 14 **2–15 Dec**, Excel 28 **2–29 Dec**. Record read-after-end/source lag, source path/live URL/publication/revision/owner/caveats; later agent reads require separately authorised continuation. No new reminder or extension. This spec/master remain IN PROGRESS until final required evidence and approval/deferral disposition exist; calendar end or 0 business leads alone is not completion.
+
+**Validation performed 7 Dec:**16-page HTTP/canonical/noindex/robots/sitemap/hash audit PASS 09:10:18 GMT; analytics attribution guard+4 cache cases and 5 breadcrumb cases PASS. No new full npm/build/mobile/visual/VoiceOver test; 1 Dec 474-file exact release evidence stays dated. Current ready 7 Dec 00:20:42.383 scheduled Rockimals build6b15fbcce80628bdd6dc3684/source 875f648 is not an agent deployment/clock reset. Intervening unrelated product work preserved. Documentation consistency/local links/date/privacy/diff and authorised[skip netlify] atomic commit/verified-origin push recorded after checks; no source change or external mutation.
+
+
+**7 Dec documentation/Git validation:** 14 explicit task-related Markdown paths only; 29 new local Markdown targets,14 exact date-range counts, source/value/criterion consistency and privacy/email/private-Sheet-URL/known private-record-ID scans PASS. `git diff --check` PASS. Existing automation prompt updated and read back ACTIVE with unchanged Monday/Friday09:00 Europe/London schedule,11 Dec end and target; closed final programme coverage is removed from unfinished retries. Fresh public/analytics/Breadcrumbs checks retain the scopes above; no full-suite/manual claim. Expected origin and existing main→origin/main upstream verified/fetched,0/0 divergence before staging. Atomic documentation commit uses[skip netlify] and explicit paths; normal push/remote hash verification follows. No source/deployment/private-data change.

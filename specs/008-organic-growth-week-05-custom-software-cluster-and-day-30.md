@@ -1,6 +1,6 @@
 # Organic Growth Week 05 — Custom Software Cluster and Day-30 Check
 
-**Status:** Production/original 28 complete.4 Dec cache 17–30 Nov GSC 14/14 DONE, parent 47/0/39.2, guide 0/0. Cost stored URL unknown, cause NOT VERIFIED, Codex 7/11 Dec; actual9 Oct publication retained.
+**Status:** Production/original 28/cache 14 DONE.7 Dec final-range parent 96/0/46; technical 28 intended10 Nov–7 Dec PARTIAL26/28 GSC, parent 95/0/45.8, cost0/0; cost stored URL unknown. Codex 11 Dec.
 **Type:** Commercial Service Page / Blog Article / Measurement
 **Priority:** P1
 **Scheduled:** 5–11 October 2026
@@ -181,3 +181,7 @@ Technical/link **10–23 Nov DONE, 14/14**, GSC standard 25 Nov/freshness 3.5h, 
 ### 4 December — final-week source follow-through
 
 Fresh stored cost guide URL unknown, no detected sitemap/referrer/crawl; not a current discovered-not-indexed claim. Public HTTP/canonical/robots/sitemap eligibility passes. Cause **NOT VERIFIED**, Codex 7/11 Dec disposition, no request. Cache17–30 Nov GSC 14/14 now DONE, parent 47 impressions/0 clicks/39.2, guide 0/0/no rank. Same historical Day 30/lateDay60 ranges refreshed in 018, not silent baseline replacement. New commissioned Excel guide 1 Dec is a distinct workflow-fit buyer decision and now indexed, not evidence the cost guide succeeded. Source/live/first-live/front-matter dates unchanged. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).
+
+### 7 December — verification-tail follow-through
+
+Technical 28 intended10 Nov–7 Dec actual10 Nov–5 Dec 26/28 GSC: Custom 95 impressions/0 clicks/45.8, cost0/0/no rank; missing6/7 Dec not zeros, same intended range retry 11 Dec. Final programme8 Nov–5 Dec parent 96/0/46 is separate. Cost stored URL unknown/no detected sitemap/referrer/crawl persists despite public eligibility; cause NOT VERIFIED, no request. Original9 Oct first-live vs 5 Oct metadata unchanged; Excel 4 Dec indexed observation is not cost-guide success. Day 30/late Day60 rereads retain4 Dec dates. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.

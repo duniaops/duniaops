@@ -1,6 +1,6 @@
 # Organic Growth Week 11 — Conversion and Qualified-Lead Optimisation
 
-**Status:** Scoped delivery DONE.4 Dec cache 17–30 Nov GSC/GA4 coverage DONE14/14; no causal conversion claim. Qualified-organic target0 NOT DONE, private fit Ibrahim-owned; tail/handover retained.
+**Status:** Scoped delivery/cache 14 DONE.7 Dec private result0 qualified organic/targetNOT DONE; final GA4raw3 QAannotated. Technical 28 propertycontext27/28 PARTIAL; cache 28 handover11 Dec, privatefit Ibrahim-owned.
 **Type:** Conversion / Measurement
 **Priority:** P1
 **Scheduled:** 16–22 November 2026
@@ -188,3 +188,7 @@ Cache intended **17–30 Nov** remains **PARTIAL**: GSC actual 17–28 Nov **12/
 ### 4 December — final-week source follow-through
 
 Fixed cache 17–30 Nov now GSC 14/14: proof 0, checklist 4/0/40.8, Custom 47/0/39.2, cost0 impressions; all 0 clicks. Independent GA4 calendar14/14,41 sessions/24 engaged/168 events/3 raw generate_lead, googleorganic2/2/0; property context includes27 Nov QA, not cache/page conversion. Coverage **DONE**, not measured lift. Fresh Sheet0 qualified organic/5 actual tests/1 unresolved excludingtemplate; Netlify 9 retained/8 known tests, five exact joins plus bounded19 Oct test match, three27 Nov QA missing from uneditedSheet. No private IDs/write. Human fit Ibrahim-owned11 Dec disposition; routine fresh reads Codex 7/11 Dec. Closed delivery/VoiceOver unchanged. Cache28 17 Nov–14 Dec goes to11 Dec handover, no schedule extension. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).
+
+### 7 December — verification-tail follow-through
+
+Fresh private5 tests/1 unresolved/0 qualified organic excluding template; Netlify 9 retained/8 known initiatedtests, no new submission. Knownjoins/missinglookup-ID andunedited Sheet limitations retained. FinalGA4 8 Nov–5 Dec 49 sessions/28 engaged/3 raw generate_lead; google / organic 3/3/0, notpageconversion. Raw3 annotate27 Novtests, no manualsubtraction or conversionrate. Actual delivery/owner-confirmednotifications remainDONE, no repeatedtest/accessquestion. Existingfit/reply Ibrahim-owned 11 Dec disposition; routine Codex sourcechecks11 Dec. No private write/contact. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.

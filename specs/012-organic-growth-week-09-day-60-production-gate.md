@@ -1,6 +1,6 @@
 # Organic Growth Week 09 — Day-60 Production Gate
 
-**Status:** Production/lateDay60 decision retained with explicit exceptions.4 Dec private target qualified organic 0 NOT DONE; W08 delivery/VoiceOver closed, cache 14 DONE; Google exceptions NOT VERIFIED, Codex 7/11 Dec. No blanket gate PASS.
+**Status:** Production/late Day60 gate dispositions retained; Day 90 final window complete7 Dec, qualified-organic target0 NOT DONE. Closed manual/delivery checks stay closed; Google/cohort exceptions Codex 11 Dec, no blanketgatePASS.
 **Type:** Programme Gate / Measurement / Recovery
 **Priority:** P1
 **Scheduled:** 2–8 November 2026; execution Day 60 is 5 November.
@@ -215,3 +215,7 @@ W08 original28/origin14 GSC source coverage is now **DONE**; prior partial retri
 ### 4 December — final-week source follow-through
 
 Fresh same historical11 Oct–7 Nov GSC 1,532 impressions/8 clicks/0.5%/59.1; GA4 same12 Oct–8 Nov 30 sessions/21 engaged/3 selected generate_lead, original all-key-event capture retained separately. Exact page matrix/filters/caveats in 018. Fresh private0 qualified organic, existing insufficient_evidence fit/reply Ibrahim-owned,11 Dec disposition; routine reads Codex 7/11 Dec, no private write/contact. W08 original 28/origin 14 and delivery/VoiceOver remain DONE; cache 14 closes4 Dec. Cost/Lumo stored discovery and W08 post-fix processing NOT VERIFIED. Current16-page public eligibility passes; no whole gate/programme PASS or site-wide inference. See [4 Dec canonical evidence](018-organic-growth-measurement-ledger.md) and [Friday dispositions](016-organic-growth-week-13-day-90-review.md).
+
+### 7 December — verification-tail follow-through
+
+Final8 Nov–5 Dec GSC/GA4 coverage now28/28; freshprivate 0 qualified organic, existing fit/reply Ibrahim-owned 11 Dec disposition. Three known27 Nov QA events remain annotated, not qualifiedpipeline. Google cost/Lumo unknown/W08 oldcrawl reprocessing remain NOT VERIFIED; technical 28/Lumo 14 remain PARTIAL. Routine fresh reads completed by Codex, no new humanquestion/contact/private write. No blanket Day 60 orprogrammePASS. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.

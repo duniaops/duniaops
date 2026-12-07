@@ -1,6 +1,6 @@
 # Organic Growth Week 13 — Day-90 Review and Evidence-Led Revision
 
-**Status:** PRE-CLOSE ASSESSED — 4 Dec / Day 89. Friday evidence/comparison/portfolio/weekly audit/next-programme draft DONE within explicit limits; mature implementation HOLD, qualified-organic target NOT DONE. Excel indexed. Execution ends 5 Dec; final complete-data/approval remains 7–11 Dec.
+**Status:** EXECUTION CLOSED WITH EXCEPTIONS —5 Dec calendar end confirmed7 Dec. D1–D6/A1–A7 pre-close dispositions retained; final Day 90 fixed GSC/GA4 coverage DONE7 Dec, qualified-organic target NOT DONE 0. Mature HOLD; remaining cohorts/approval in 017, no blanket programme PASS.
 **Type:** Measurement / Content Optimisation / Decision
 **Priority:** P1
 **Scheduled:** 30 November–6 December 2026; execution Day 90 is Saturday 5 December.
@@ -183,3 +183,12 @@ Latest independent GSC 5 Nov–2 Dec versus 8 Oct–4 Nov:2,532/1,394 impression
 
 
 **4 Dec documentation close validation:** source/date/Day89/fixed-window and UK-query count consistency PASS; 40 new local Markdown targets PASS; privacy/known private-record-ID and email/Sheet-URL scan PASS; task-only14 Markdown paths and git diff --check PASS. Fresh analytics attribution guard+4 cache cases and5 breadcrumb cases PASS. No new full suite or visual/manual result;1 Dec unchanged source evidence remains dated. Existing automation prompt updated and read back ACTIVE with identical Monday/Friday09:00 Europe/London schedule,11 Dec end and target; no duplicate. Commit/push authorised for these documentation paths only,using[skip netlify],expectedorigin/upstream verified/fetched before normal push. Source/deployment unchanged.
+
+
+### 7 December — calendar execution closed, complete Day 90 view captured
+
+Execution Day 90 occurred5 Dec. Codex captured the fixed final **8 Nov–5 Dec vs 11 Oct–7 Nov** GSC and GA4 periods on 7 Dec with full28-date coverage. Source-specific boundaries GSC 5 Dec / GA4 prior complete day 6 Dec remain independent. Full values/page matrix/private reconciliation in [018](018-organic-growth-measurement-ledger.md); current [017](017-organic-growth-data-verification-tail.md) owns final tail work. Earlier4 Dec criteria remain DONE for their explicitly bounded scopes, not a declaration that the business target succeeded.
+
+**Day 90 result:**0 qualified organic / at-least 1 target **NOT DONE**; all five commercial clusters HOLD, no SCALE. GSC domain3,286 impressions/6 clicks vs 1,532/8; GA4 property49 sessions/28 engaged/3 raw generate_lead vs 30/21/3, known27 Nov QA annotated. No site-wide or raw-event inference. Mature UK/parent decision refreshed to same final range, HOLD; no diagnosed source change.
+
+Technical intended10 Nov–7 Dec remains GSC 26/28 andGA4 27/28 PARTIAL; Lumo intended23 Nov–6 Dec GSC 13/14 PARTIAL. Same intended ranges retry 11 Dec, alongside origin 28 and Excel 7. Google post-fix/cost/Lumo cause and authority/profile/client facts NOT VERIFIED with11 Dec disposition. Closed VoiceOver/delivery remain closed. Next-programme draft refreshed, not approved/activated. No new source/deployment/form/request/contact. Fresh16-page HTTP audit and bounded analytics/cache/Breadcrumbs regressions PASS; 1 Dec whole-suite evidence stays dated, not a current whole-HEAD attestation. Spec017 records documentation validation and Git delivery.
