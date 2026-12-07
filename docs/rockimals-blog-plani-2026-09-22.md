@@ -170,6 +170,16 @@ Konu 01, 22 Eylül 2026 Salı günü kullanıcı onayıyla sekiz dilde yayımlan
 
 4., 8. ve 13. haftalarda performans gözden geçirilmeli. Bunlar haftalık yeni yazının yanında mevcut içerik bakım işleri; ayrı yeni yazı sayılmaz. Gerekirse sonraki haftanın konusu değiştirilir. Marka yazıları az trafik getirip daha yüksek mağaza ilgisi üretebilir; salt ziyaret sayısıyla elenmemeli.
 
+### İlk 13 konudan sonraki tarihli yayın kararı
+
+7 Aralık 2026'da ilk 13 konunun tamamı sekiz dilde yayımlandı. Havuz ID'leri yayın sırası değildir. Sonraki aday, mevcut bilim rehberlerindeki ölçüm dizisini tamamlayan **19 — Asteroitler ne kadar hızlı gider?** olarak seçildi. Bloga özgü Search Console görünürlüğü temel bilim içeriklerinde yoğunlaşıyor; tıklama hacmi ve hız başlığına doğrudan talep, kesin bir kazanan seçmeye yetmiyor. Bu sınırlı kanıta dayanan editoryal devam kararıdır; trafik garantisi değildir. Özel ölçüm verileri makale kaynaklarına veya kamuya açık kayda taşınmaz.
+
+| Sonraki pencere | Konu | Hazırlık kapsamı | Gerekçe |
+| --- | --- | --- | --- |
+| 14 Aralık 2026 Pazartesi 10.00 Europe/London, koşullu | 19 — Asteroitler ne kadar hızlı gider? | Sekiz taslak, kaynaklı birim örneği, özgün kapak ve dil/görünüm incelemesi | Boyut (17) ve mesafe (18) rehberlerinin yanına hız ve referans cismi ayrımını ekler |
+
+Bu satır, aynı kaynak plandaki ilk 13 haftalık sıranın devamıdır; ayrı bir bağımsız kuyruk değildir. [Konu 19 brief'i](../content/rockimals-blog/_editorial/asteroid-speed-for-kids-brief.md) kapsamı ve kanıt sınırlarını taşır. İlk 13 konuluk değerlendirmede sonraki haftaların sırası ayrıca kararlaştırılır; havuzun kalanını ID'ye göre otomatik sıralama. 7 Aralık haftasında ikinci yeni konu yayımlanmaz.
+
 ## 6. Sekiz dilde yayın düzeni
 
 Ortak kaynak brief'i İngilizce hazırlanabilir; yayımlanan sekiz dil sürümü aynı konuyu yerel okurun kullandığı kelimelerle anlatmalı. Her dil için H1, açıklama, görsel alt metni, CTA ve ilgili yazılar yerelleştirilmeli. Özel karakter adları ve oyun isimleri uygulamanın o dildeki kaynaklarıyla eşleşmeli.

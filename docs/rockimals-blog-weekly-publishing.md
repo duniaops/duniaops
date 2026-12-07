@@ -8,7 +8,7 @@
 
 ## Kuyruk ve tempo
 
-Konu sırası için tek kaynak [13 haftalık tablo](rockimals-blog-plani-2026-09-22.md#5-ilk-13-haftanın-yayın-sırası) ve sonraki haftalar için aynı plandaki 52 konu havuzudur. Bu dosya ikinci bir bağımsız konu sırası oluşturmaz.
+Konu sırası için tek kaynak [13 haftalık tablo](rockimals-blog-plani-2026-09-22.md#5-ilk-13-haftanın-yayın-sırası), aynı plandaki tarihli devam kararları ve 52 konu havuzudur. Havuz ID'si tek başına sonraki yayın sırası değildir; ilk 13 konu tamamlanınca kaynak plandaki en eski açık devam kararı uygulanır. Bu dosya ikinci bir bağımsız konu sırası oluşturmaz.
 
 | Yayın penceresi | Hedef konu | Durum (22 Eylül 2026) |
 | --- | --- | --- |

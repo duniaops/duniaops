@@ -1,0 +1,167 @@
+{
+  "topicId": "19",
+  "translationKey": "asteroid-speed-for-kids",
+  "reviewDate": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+      "claim": "Asteroids orbit the Sun; no universal speed is inferred"
+    },
+    {
+      "url": "https://cneos.jpl.nasa.gov/ca/",
+      "claim": "Earth-relative encounter speed in km/s; not all velocity fields are interchangeable"
+    },
+    {
+      "url": "https://ssd-api.jpl.nasa.gov/doc/cad.html",
+      "claim": "v_rel: velocity relative to the approach body at close approach (km/s)"
+    },
+    {
+      "url": "https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608",
+      "claim": "Public iOS 1.5.8; product description reviewed independently of current development source"
+    }
+  ],
+  "output": {
+    "path": "assets/rockimals-blog/asteroid-speed-for-kids/cover.jpg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 181915,
+    "sha256": "37ab544183a781d7e6fb1f87281546ce336e37320f214e8e4384bdf2cff408d9"
+  },
+  "generation": {
+    "mode": "Built-in image_gen with style/composition reference; JPEG export quality 92 at 1200 × 630",
+    "referenceImage": "assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg",
+    "referenceSha256": "3900951a8feb3903ac640401e03e586e4af5e239e3d3ef2c05ca15941d095d55",
+    "originalResultSha256": "5f0124f889d809b8eada82f71cf120a7761c9bc6ad95021c4e154587b47b3db8",
+    "prompt": "Use the supplied cover as a STYLE AND COMPOSITION REFERENCE to create a NEW topic-specific premium children’s astronomy editorial cover about DISTANCE, TIME and SPEED. Preserve tactile layered-paper-cut execution, deep midnight navy-to-teal starry background, THREE horizontal warm cream rounded cards, restrained teal/gold palette and gentle shadows. Replace current subjects: LEFT two golden stars connected by a measured path with ruler tick marks; MIDDLE a teal-and-gold hourglass with visible sand; RIGHT an irregular golden-brown rocky asteroid with one clean curved teal directional arrow. These are symbols, not app UI or scientific scales. Main icons upper/middle; LOWER THIRD of every card completely empty clean cream texture for localized HTML labels. No bottom decorative lines. Crisp detailed paper textures, child-friendly, legible on mobile. Same wide 1200:630 aspect ratio. No words, letters, numbers, text-like marks, logos, badges, characters, faces, app screens, fire/flames, meteor/comet tails, impact/explosion imagery or watermarks. Do not reproduce the old planet/book/checklist subjects. Not a photoreal astronomy image."
+  },
+  "composition": "Symbolic distance/time/speed paper-cut cards. Not a real asteroid photo, scientific scale, asteroid speed measurement, app screenshot or character artwork.",
+  "localizedAlt": {
+    "en": "Three paper-cut cards showing a star-to-star measuring path, an hourglass and a rocky asteroid with an arrow; symbolic distance, time and speed, not a scientific scale",
+    "tr": "Yıldızlar arasında ölçüm yolu, kum saati ve okla gösterilen kayalık asteroit içeren üç kâğıt kesme kart; mesafe, süre ve hız için simgeler, bilimsel ölçek değil",
+    "ja": "星の間の測定用の道、砂時計、矢印付きの岩の小惑星を描いた3枚の切り絵風カード。距離・時間・速さの象徴で、科学的な縮尺ではありません",
+    "ko": "별 사이의 측정 경로, 모래시계, 화살표가 붙은 바위 소행성을 담은 종이 공예풍 카드 세 장. 거리·시간·속도의 상징이며 과학적 축척이 아닙니다",
+    "zh-Hans": "三张剪纸风卡片分别画着星星之间的测量路径、沙漏，以及带箭头的岩石小行星；象征距离、时间和速度，并非科学比例图",
+    "fr": "Trois cartes en papier découpé avec un trajet mesuré entre étoiles, un sablier et un astéroïde rocheux accompagné d’une flèche ; symboles de distance, durée et vitesse, sans échelle scientifique",
+    "de": "Drei Karten in Papierkunst mit einer Messstrecke zwischen Sternen, einer Sanduhr und einem felsigen Asteroiden mit Pfeil; Symbole für Strecke, Zeit und Tempo, kein wissenschaftlicher Maßstab",
+    "es": "Tres tarjetas de papel recortado con una distancia medida entre estrellas, un reloj de arena y un asteroide rocoso con una flecha; símbolos de distancia, tiempo y velocidad, sin escala científica"
+  },
+  "localizedLabels": {
+    "en": [
+      "Distance",
+      "Time",
+      "Speed"
+    ],
+    "tr": [
+      "Mesafe",
+      "Süre",
+      "Hız"
+    ],
+    "ja": [
+      "距離",
+      "時間",
+      "速さ"
+    ],
+    "ko": [
+      "거리",
+      "시간",
+      "속도"
+    ],
+    "zh-Hans": [
+      "距离",
+      "时间",
+      "速度"
+    ],
+    "fr": [
+      "Distance",
+      "Durée",
+      "Vitesse"
+    ],
+    "de": [
+      "Strecke",
+      "Zeit",
+      "Tempo"
+    ],
+    "es": [
+      "Distancia",
+      "Tiempo",
+      "Velocidad"
+    ]
+  },
+  "articles": [
+    {
+      "locale": "en",
+      "path": "content/rockimals-blog/asteroid-speed-for-kids/en.md",
+      "sha256": "390376098da628714c33c6de9ab94fc0f2cc5d4925622d432cde508d2f8d4b2e",
+      "slug": "how-fast-do-asteroids-travel",
+      "draft": true
+    },
+    {
+      "locale": "tr",
+      "path": "content/rockimals-blog/asteroid-speed-for-kids/tr.md",
+      "sha256": "c8a1b2cc2025003f0cb2a3c35040ca5a2458f48e1b1c0cecea61c5a3fc609df2",
+      "slug": "asteroitler-ne-kadar-hizli-gider",
+      "draft": true
+    },
+    {
+      "locale": "ja",
+      "path": "content/rockimals-blog/asteroid-speed-for-kids/ja.md",
+      "sha256": "8ab2c59c6c6e2379590287da415219afa2ccb1ad23a5c6316322e2a88660f6a6",
+      "slug": "shouwakusei-hayasa-tani",
+      "draft": true
+    },
+    {
+      "locale": "ko",
+      "path": "content/rockimals-blog/asteroid-speed-for-kids/ko.md",
+      "sha256": "1f7355c6e16f0b17d2776425019d064e0bd0cb13529a3502f6bfde68f0fbe19d",
+      "slug": "sohaengseong-sokdo-danwi",
+      "draft": true
+    },
+    {
+      "locale": "zh-Hans",
+      "path": "content/rockimals-blog/asteroid-speed-for-kids/zh-Hans.md",
+      "sha256": "08cbe8b8672e01b2a7e353d72a4c1b99a206913aee6de88e0bee765c90768183",
+      "slug": "xiao-xing-xing-su-du-dan-wei",
+      "draft": true
+    },
+    {
+      "locale": "fr",
+      "path": "content/rockimals-blog/asteroid-speed-for-kids/fr.md",
+      "sha256": "621fe8a71942f3ce0e00785afbfbc78e6c09f2da20156e33f0666ca10e344f3c",
+      "slug": "vitesse-asteroides-enfants",
+      "draft": true
+    },
+    {
+      "locale": "de",
+      "path": "content/rockimals-blog/asteroid-speed-for-kids/de.md",
+      "sha256": "8445967b25cc60cf856a3bb76ec05b50213e4597f5e6ff85462949669ae7d638",
+      "slug": "wie-schnell-sind-asteroiden",
+      "draft": true
+    },
+    {
+      "locale": "es",
+      "path": "content/rockimals-blog/asteroid-speed-for-kids/es.md",
+      "sha256": "cfa18e73236fd00bc1218437fb6955bf4b075bf549392b1b3be8f6a980c9a9c2",
+      "slug": "a-que-velocidad-viajan-asteroides",
+      "draft": true
+    }
+  ],
+  "numericalExamples": {
+    "measured": false,
+    "kmPerSecond": [
+      1,
+      2
+    ],
+    "kmPerHour": [
+      3600,
+      7200
+    ],
+    "conversion": 3600,
+    "claim": "Invented unit examples; not typical speeds or constant-speed journey predictions"
+  },
+  "reviewStatus": {
+    "editorialLanguageReview": "Author review in all eight locales; no independent native-speaker sign-off",
+    "physicalDeviceAcceptance": "not performed",
+    "browserReview": "PASS: 8 draft locales at 320/390/430 CSS px with touch, localized labels, table arithmetic and keyboard/touch language navigation; visual cover/table review in all 8 locales. Combined with 16 maintenance pages: 72 cases, 112 links HTTP 200. Phone emulation only.",
+    "reviewRecord": "content/rockimals-blog/_editorial/asteroid-speed-for-kids-review-2026-12-07.md"
+  }
+}

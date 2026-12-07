@@ -45,3 +45,9 @@ GA4 event/property kurulumu, yeni çerez/analitik servisi, çocuk/kişi bazlı a
 CTA çözümleme/config yolları, mağaza doğrulama tarihi, ölçüm kaydı ve inceleme şablonları, dış erişim/kampanya durumu.
 
 Kapanışta değişen dosyaları, kanıtları ve açık maddeleri kaydet. Uygulama tamamlanmadıysa kabul kutularını işaretleme. Bu spec'i yazmak commit, push veya yayın işleminin gerçekleştiği anlamına gelmez.
+
+## 7 December 2026 - bounded first-thirteen-topic review
+
+A blog-only Search Console export compared complete 28-day windows, 8 November-5 December and 11 October-7 November, joined to the published article catalog. A historical non-catalog URL was excluded; query/page totals and changing publication cohorts were not treated as the same denominator. Raw exports and the numeric private review remain local and ignored in `.rockimals-blog-preview/programme-review-2026-12-07/review.md`, outside public build and commit inputs. The separately read store report is all-source acquisition evidence, not blog-attributed acquisition. Blog-specific store clicks, installs and usage conversion were not verified in this review and were not filled with zero. No campaign/account setting changed.
+
+The [next-topic brief](../content/rockimals-blog/_editorial/asteroid-speed-for-kids-brief.md) records evidence limits and measurement follow-up; the [canonical plan](../docs/rockimals-blog-plani-2026-09-22.md) owns publication order. At the next programme review, the editorial publication owner should repeat comparable complete windows/catalog filters and separately verify actual campaign measures where accessible. This bounded review does not complete all measurement-infrastructure acceptance criteria; the checkboxes above remain unchanged.
