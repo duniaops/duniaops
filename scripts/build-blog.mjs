@@ -391,7 +391,7 @@ function blogCard(post, heading = 'h2', extraClass = '') {
     <div class="article-meta"><span>${escapeHtml(category.label)}</span><span aria-hidden="true">·</span><time datetime="${post.published}">${displayDate(post.published)}</time><span aria-hidden="true">·</span><span>${post.readingMinutes} min read</span></div>
     <${heading}><a href="/blog/${post.slug}">${escapeHtml(post.title)}</a></${heading}>
     <p>${escapeHtml(post.description)}</p>
-    <a class="more" href="/blog/${post.slug}" aria-label="Read ${escapeHtml(post.title)}">Read article</a>
+    <a class="more" href="/blog/${post.slug}" aria-label="Read article: ${escapeHtml(post.title)}">Read article</a>
   </div>
 </article>`;
 }
@@ -595,8 +595,8 @@ ${updated}      </div>
       <div class="article-layout">
         <div class="article-main">
 ${toc}          <div class="article-content prose">${post.bodyHtml}</div>
-          <div class="article-tags" aria-label="Article topics">${tags}</div>
-          <div class="article-share" aria-labelledby="share-title">
+          <div class="article-tags" role="group" aria-label="Article topics">${tags}</div>
+          <div class="article-share" role="group" aria-labelledby="share-title">
             <strong id="share-title">Share this article</strong>
             <div>
               <a href="https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}">LinkedIn</a>

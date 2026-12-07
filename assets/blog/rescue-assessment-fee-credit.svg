@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 640 350" role="img" aria-labelledby="title desc">
+<title id="title">How an assessment credit changes the balance</title><desc id="desc">Illustrative amounts excluding VAT. On a five thousand pound first recovery phase, a one thousand pound assessment payment leaves four thousand pounds to pay. Total five thousand pounds, not six thousand.</desc>
+<rect width="640" height="350" rx="22" fill="#f5f7fa"/><g font-family="Arial,sans-serif">
+<text x="30" y="44" font-size="24" font-weight="700" fill="#0f3d63">EXAMPLE · ALL AMOUNTS EXCLUDE VAT</text>
+<text x="30" y="105" font-size="42" font-weight="700" fill="#0e1726">£5,000 total</text>
+<rect x="30" y="132" width="116" height="48" rx="5" fill="#1173c9"/><rect x="146" y="132" width="464" height="48" rx="5" fill="#0b1424"/>
+<rect x="30" y="213" width="18" height="18" rx="4" fill="#1173c9"/><text x="62" y="231" font-size="28" fill="#0e1726">£1,000 assessment credit</text>
+<rect x="30" y="257" width="18" height="18" rx="4" fill="#0b1424"/><text x="62" y="275" font-size="28" fill="#0e1726">£4,000 recovery balance</text>
+<text x="30" y="320" font-size="22" fill="#3d4757">First recovery phase: £5,000 before credit.</text>
+</g></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="414" viewBox="0 0 640 414" role="img" aria-labelledby="title desc">
+<title id="title">A focused assessment in three steps</title><desc id="desc">Review the code and critical journey, report the evidence and risks, then discuss the next step. Estimated two to three working days in total.</desc>
+<rect width="640" height="414" rx="22" fill="#f5f7fa"/>
+<text x="30" y="44" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#0f3d63">ESTIMATED 2–3 WORKING DAYS</text>
+<g font-family="Arial,sans-serif">
+<rect x="26" y="68" width="588" height="96" rx="14" fill="#fff" stroke="#dce5ee"/><circle cx="73" cy="116" r="25" fill="#eaf3fb"/><text x="73" y="126" text-anchor="middle" font-size="28" font-weight="700" fill="#0f3d63">1</text><text x="118" y="111" font-size="32" font-weight="700" fill="#0e1726">Review</text><text x="118" y="143" font-size="25" fill="#3d4757">Agreed code + critical journey</text>
+<rect x="26" y="178" width="588" height="96" rx="14" fill="#fff" stroke="#dce5ee"/><circle cx="73" cy="226" r="25" fill="#eaf3fb"/><text x="73" y="236" text-anchor="middle" font-size="28" font-weight="700" fill="#0f3d63">2</text><text x="118" y="221" font-size="32" font-weight="700" fill="#0e1726">Report</text><text x="118" y="253" font-size="25" fill="#3d4757">Evidence, risks + unknowns</text>
+<rect x="26" y="288" width="588" height="96" rx="14" fill="#0b1424"/><circle cx="73" cy="336" r="25" fill="#9fd0f2"/><text x="73" y="346" text-anchor="middle" font-size="28" font-weight="700" fill="#0b1424">3</text><text x="118" y="331" font-size="32" font-weight="700" fill="#fff">Decide</text><text x="118" y="363" font-size="25" fill="#c9d1dc">Discuss a focused next phase</text>
+</g></svg>

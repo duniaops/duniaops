@@ -131,6 +131,7 @@ https://duniaops.com/* https://www.duniaops.com/:splat 301!
 /thank-you.html /thank-you 301!
 # blog:start
 /blog.html /blog 301!
+/blog/software-project-rescue-assessment-cost-uk.html /blog/software-project-rescue-assessment-cost-uk 301!
 /blog/outgrowing-excel-when-to-build-a-custom-business-app-and-when-not-to.html /blog/outgrowing-excel-when-to-build-a-custom-business-app-and-when-not-to 301!
 /blog/building-a-privacy-first-ios-app-lessons-from-lumo.html /blog/building-a-privacy-first-ios-app-lessons-from-lumo 301!
 /blog/ai-consultant-vs-ai-development-company.html /blog/ai-consultant-vs-ai-development-company 301!

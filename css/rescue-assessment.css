@@ -1,0 +1,18 @@
+/* Scoped offer layout for the Project Rescue service. */
+.rescue-price-summary{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0}
+.rescue-price-summary span{padding:7px 12px;border:1px solid var(--line-dark);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font-size:14px;font-weight:600}
+.rescue-assessment-price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;margin:30px 0;padding:32px;border:1px solid rgba(159,208,242,.35);border-radius:var(--radius);background:rgba(255,255,255,.055)}
+.rescue-assessment-price h3{font-size:22px;color:#fff;margin-bottom:12px;text-wrap:balance}
+.rescue-assessment-price p{color:#c9d1dc;font-size:15px;margin-top:10px}
+.rescue-assessment-price .rescue-price{color:#fff;font-size:20px;line-height:1.2;font-variant-numeric:tabular-nums}
+.rescue-price strong{font-size:clamp(36px,5vw,52px);font-weight:800;letter-spacing:-.04em}
+.rescue-assessment-price .btn{margin-top:20px;max-width:100%;white-space:normal;text-align:center}
+.rescue-assessment-credit{padding:20px 24px;margin-top:24px;border-left:3px solid var(--sky);border-radius:0 var(--radius-sm) var(--radius-sm) 0;background:rgba(255,255,255,.045);color:#c9d1dc;font-size:15px}
+.rescue-assessment-credit strong{color:#fff}
+.rescue-assessment-guide{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;color:var(--sky);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.rescue-assessment-guide:hover{color:#fff}
+@media(max-width:700px){.rescue-assessment-price{grid-template-columns:1fr;gap:20px;padding:24px}.rescue-assessment-price .btn{width:100%;justify-content:center}.rescue-assessment-credit{padding:18px}.rescue-price-summary{gap:8px}}
+
+/* Keep inherited proof and footer content legible in the updated service. */
+.proof-disclosure{color:var(--soft)}
+.foot h2{color:#fff;font:600 12px 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}

@@ -47,3 +47,16 @@ test('unrecognised product metadata cannot supply banner HTML or a destination',
     assert.throws(() => renderProductHero(invalid), /Unsupported heroProduct/);
   }
 });
+
+
+test('article card links retain their visible wording in the accessible name', async () => {
+  // Generated public HTML is the established contract in this suite.
+  for (const filename of ['index.html', 'blog.html', `blog/software-project-rescue-assessment-cost-uk.html`]) {
+    const html = await readFile(path.join(ROOT, filename), 'utf8');
+    const links = [...html.matchAll(/<a class="more"[^>]*aria-label="([^"]+)"[^>]*>(Read article)<\/a>/g)];
+    assert.ok(links.length >= 3, `${filename}: exercise the rendered article cards`);
+    for (const [, accessibleName, visibleText] of links) {
+      assert.ok(accessibleName.startsWith(visibleText), `${filename}: voice-control label must include “${visibleText}”`);
+    }
+  }
+});

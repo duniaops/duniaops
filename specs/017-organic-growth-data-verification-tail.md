@@ -161,3 +161,20 @@ Existing non-test enquiry **CLOSED — owner-confirmed already replied to and de
 
 
 **Assessment validation:** five explicit programme Markdown paths only. Existing local Markdown references (82) resolve; new-text privacy/email/private-Sheet-URL scan, focused Rescue values and owner-reported/verified-attribution distinction PASS. `git diff --check` PASS. Expected origin URL/main upstream fetched and verified,0/0 divergence. Documentation-only work; no full npm/site/manual or production-conversion claim. Explicit task staging and an atomic `[skip netlify]` commit preserve public source and unrelated work; normal push and remote-hash verification follow.
+
+
+### 7 December — authorised Rescue offer and cost-article draft prepared
+
+**DONE, review stage only:** user commissioned a concrete offer and article draft, supplying **£1,000 / 2–3 days** and suggesting no separate assessment charge if DuniaOps wins the implementation. Codex prepared the [offer/editorial review](project-rescue-assessment-offer-review-2026-12-07.md) and [article source](../content/blog/software-project-rescue-assessment-cost-uk.md), `draft: true`. The dated assessment was rechecked/reused before drafting. Scope is one application/selected critical journey, written evidence/unknowns, recovery options and a bounded next step, including the findings discussion.
+
+**REVIEW PENDING, Ibrahim at next draft review:** VAT treatment; proposed upfront assessment payment and one-time same-project first-implementation invoice credit (capped at its fee, no cash refund); final scope/availability wording. Price/duration came from the owner; the payment/credit mechanics and detailed delivery boundary are a reviewable proposal, not independently confirmed current terms. Codex revises after feedback. Unique hero and explicit later publication approval remain prerequisites; no live date or 7/14/28 cohort started. No site source/publication, account write, message, commit, push or deploy in this draft-only task. Existing11 Dec tail/handover and single automation unchanged. Actual draft/native exclusion/record checks are recorded in the offer review after execution.
+
+
+**7 Dec follow-on revision DONE:** owner confirmed **£1,000 + VAT**, closing VAT uncertainty. Article polished to1,134 words/6 H2s/152-character description,5 internal destinations/anchors checked; readable private local preview prepared. Existing offer review holds unsent personal/company LinkedIn copy and a post-publication distribution/UTM plan, with no scheduling or posting. Fresh native isolated builder runs with/without this revised draft both produce13 published posts,18 output files byte-identical; no generated draft page or public-file edits. Publication/hero/final commercial terms still await review. No fresh account/qualified-lead read, commit, push or deploy;11 Dec tail unchanged.
+
+
+### 7 December — explicitly authorised Rescue release candidate
+
+User authorised cover/graphics, article + service publication and commit/push. **Preflight DONE:**£1,000 + VAT/estimated2–3 working days/same-project first-phase credit consistent; concise791-word article, two SVG explanations, unique1200×630 cover, existing brand template and scoped service offer. Fresh full `npm test`66 tests/0fail,491 public-file/link/schema check PASS; XML/JS/diff checks PASS. Desktop/iPhone13 emulation CTA selections and7 Axe states zero violations; gradient/breadcrumb incomplete limits and no real-device/VoiceOver/production-form claim in [release record](project-rescue-assessment-offer-review-2026-12-07.md). Shared card accessible-name defect RED→GREEN; scoped service contrast/footer fixes included.
+
+**Next executor Codex, this authorised run:** atomic release commit/normal verified-origin push, observe new Git-CD deployment, GET/live UI checks and record actual source/deploy/publication time. Publication not declared DONE from local build. Existing11 Dec source-complete cohorts/handovers remain; new post-live windows handed to Ibrahim11 Dec rather than extending automation. Social copy remains unsent.

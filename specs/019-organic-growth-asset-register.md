@@ -698,3 +698,32 @@ Existing non-test enquiry **CLOSED — owner-confirmed already replied to and de
 Fresh exact-page/UK/all-country Rescue read and separate owner-reported assessment-cost interest are recorded in [018](018-organic-growth-measurement-ledger.md); complete pre-writing opportunity/overlap/offer/link/measurement assessment is in the [decision draft](day-90-decision-and-next-programme-draft-2026-11-30.md). Original guide1 Sep/source905abff, revision19 Oct; service8 Sep/11a5ac0 remain distinct. No source edit, publication, revision timestamp reset or new observation cohort.
 
 **Proposed, not commissioned/published:** first refine existing Rescue assessment offer using approved actual scope/price/timing/outputs; then one distinct assessment-cost article if factual pricing evidence supports it. A worked assessment-output resource is conditional on authorised real evidence or an explicitly illustrative template. Existing Rescue guide owns developer disappearance/takeover/repair-versus-rebuild; Support guide owns ongoing inherited maintenance, bespoke-cost guide owns new-build costs. Avoid duplicate articles. Any eventual service/article release uses actual approval/live timestamps, existing CTA/tracking contract and full daily7/14/28 windows. Ceiling two primary public assets/week; no quota. Codex prepares bounded offer/topic facts for11 Dec disposition; Ibrahim owns commercial/publication authority and next-programme capacity. Existing11 Dec tail/beyond-tail handover and closed manual/form tasks unchanged.
+
+
+### 7 December — Rescue assessment-cost candidate commissioned, REVIEW DRAFT
+
+| Field | Current state |
+|---|---|
+| Source | `content/blog/software-project-rescue-assessment-cost-uk.md` |
+| Intended route | `/blog/software-project-rescue-assessment-cost-uk` — **not live** |
+| Draft / metadata | `draft: true`; provisional `published: 2026-12-07`, no `updated`; not actual publication evidence |
+| Commercial parent / distinct intent | Existing Rescue service; £1,000 assessment scope/timing/deliverables and continuation credit, separate from the broad takeover guide and new-build cost guide |
+| Owner / executor | Ibrahim commercial/editorial/publication owner; Codex drafting/checks/revision |
+| Offer input / proposal | Owner £1,000/2–3 days. Proposed upfront fee/one-time same-project first-phase credit, detailed scope and VAT require review; no current live terms changed |
+| Review source | [Offer/editorial assessment](project-rescue-assessment-offer-review-2026-12-07.md) |
+| Hero | Missing; explicit DRAFT-HERO-REQUIRED placeholder, publication blocked until a unique approved1200×630 image exists |
+| Actual first live / revision | None; service HTML and generated public artefacts unchanged |
+| 7/14/28 observations | Not started or date-assigned; derive complete post-live daily windows from actual eventual publication, source boundaries independent |
+| Next action | Ibrahim next draft review: VAT/payment/credit/scope; Codex revise. Publication only after later explicit approval; no new programme/automation extension |
+
+Earlier “not commissioned” statements above are historical. One article plus service-copy proposal prepared, zero new public assets this run; maximum two primary assets/week retained. Existing asset clocks, closed manual/form tasks and11 Dec cohort/handover remain unchanged.
+
+
+**7 Dec follow-on candidate revision:** price now owner-confirmed **£1,000 + VAT**, no remaining VAT clarification task. Same source/slug/category, `draft: true`,1,134-word polished body,6 H2s and152-character description. A local HTML review copy exists outside public output; no actual live/revision timestamp or observation cohort. Personal/company LinkedIn drafts prepared in [offer review](project-rescue-assessment-offer-review-2026-12-07.md), not sent. Latest native isolation check13 published posts/18 identical files confirms exclusion; hero/publication review still open. No new public asset or authority result.
+
+
+### 7 December — Rescue publication authorised, candidate validated
+
+Article `content/blog/software-project-rescue-assessment-cost-uk.md` / intended canonical `/blog/software-project-rescue-assessment-cost-uk` now build-selected (`draft:false`) under explicit user publication authority; **production not yet verified in this entry**. Categoryproject-rescue, provisional/current release date7 Dec, hero `assets/blog/software-project-rescue-assessment-cost-uk-1200x630.jpg`1200×630/113,052bytes; two native explanatory SVGs at `assets/blog/rescue-assessment-process.svg` and `assets/blog/rescue-assessment-fee-credit.svg`. No customer/performance data depicted. Matching service `services/software-project-rescue.html` remains original8 Sep with separate7 Dec commercial revision candidate. CSSscoped/versioned, reciprocal article link and FAQ/schema consistent.
+
+Ibrahim owner/explicit publication authority, Codex execution. Two primary public assets ceiling covers this article plus service revision; no third article. [Release record](project-rescue-assessment-offer-review-2026-12-07.md) has actual66-test/491-file, visual/mobile/keyboard/Axe limits and image prompt provenance. Commit/newdeploy/actualfirstlive/7–14–28 dates remain Codex verification next in this run; after11 Dec Ibrahim owns later observations unless continuation is separately set. No old cohort/reset/manual closure reopened.
