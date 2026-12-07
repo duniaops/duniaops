@@ -149,3 +149,15 @@ Existing non-test enquiry **CLOSED — owner-confirmed already replied to and de
 
 
 **Closure validation:** owner-confirmation/source-time and controlled-status consistency,8 local Markdown targets,privacy/private-ID/email scans and task-path `git diff --check` PASS. Existing automation closure precedence read back ACTIVE with unchanged schedule/end/target. Unrelated user product work preserved;24 sampled existing file fingerprints unchanged at validation. Documentation only,no full-suite/site deployment claim. Expected origin/upstream fetched and verified without divergence before explicit task-only staging and[skip netlify] commit.
+
+
+### 7 December — customer-acquisition strategy assessment completed
+
+**DONE:** Codex reviewed Rescue original/revision dates, existing commercial offer and article overlap; read fresh exact-page global/UK GSC final/previous28-date views; compared public first-step offers and recorded a dated pre-writing assessment in the [next-programme draft](day-90-decision-and-next-programme-draft-2026-11-30.md). [018](018-organic-growth-measurement-ledger.md) holds capture/window/filter/query limitations; [019](019-organic-growth-asset-register.md) retains actual asset clocks. No public source candidate or article draft created.
+
+**Decision:** propose Rescue offer/acquisition preparation as first business priority instead of repeating the completed DevOps investigation. Low search exposure/zero clicks are established; conversion-rate defect, guaranteed demand and competitor-price suitability are not. Owner-reported separate assessment-cost question remains qualification/channel NOT VERIFIED, not “no enquiry” or a verified organic lead; no outstanding reply is assigned without its actual state. Earlier declined enquiry stays closed. Proposed1 service-fit Rescue enquiry/month is an all-channel target, organic separate.
+
+**Next narrow dependency:** owner may supply the existing cost enquiry's approximate date/channel/response/outcome; no personal details required in Git. Codex incorporates available facts and prepares the first offer/topic scope at existing11 Dec disposition; Ibrahim approves actual commercial terms/capacity and any later publication. This assessment does not activate a new programme, extend the automation, send a message, change a Sheet or deploy. All genuinely incomplete technical/Lumo/origin/Excel cohorts and beyond-tail handover stay on their existing dates.
+
+
+**Assessment validation:** five explicit programme Markdown paths only. Existing local Markdown references (82) resolve; new-text privacy/email/private-Sheet-URL scan, focused Rescue values and owner-reported/verified-attribution distinction PASS. `git diff --check` PASS. Expected origin URL/main upstream fetched and verified,0/0 divergence. Documentation-only work; no full npm/site/manual or production-conversion claim. Explicit task staging and an atomic `[skip netlify]` commit preserve public source and unrelated work; normal push and remote-hash verification follow.
