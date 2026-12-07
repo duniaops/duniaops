@@ -60,3 +60,17 @@ test('article card links retain their visible wording in the accessible name', a
     }
   }
 });
+
+
+test('assessment diagrams reserve their intrinsic space before lazy loading', async () => {
+  const html = await readFile(path.join(ROOT, 'blog/software-project-rescue-assessment-cost-uk.html'), 'utf8');
+  for (const [asset, width, height] of [
+    ['rescue-assessment-process.svg', 640, 414],
+    ['rescue-assessment-fee-credit.svg', 640, 350]
+  ]) {
+    const image = html.match(new RegExp(`<img[^>]+src="/assets/blog/${asset}"[^>]*>`))?.[0];
+    assert.ok(image, asset);
+    assert.ok(image.includes(`width="${width}"`) && image.includes(`height="${height}"`), `${asset}: reserve the known aspect ratio`);
+    assert.ok(image.includes('loading="lazy"'), 'keep below-fold delivery lazy');
+  }
+});

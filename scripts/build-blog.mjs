@@ -141,9 +141,10 @@ function headingSlug(value) {
     .replace(/^-+|-+$/g, '') || 'section';
 }
 
-function renderMarkdown(markdown, source) {
+async function renderMarkdown(markdown, source) {
   const toc = [];
   const usedHeadingIds = new Map();
+  const imageSizes = new Map();
   const md = new MarkdownIt({
     html: false,
     linkify: true,
@@ -170,6 +171,11 @@ function renderMarkdown(markdown, source) {
   md.renderer.rules.image = (tokens, index, options, env, renderer) => {
     tokens[index].attrSet('loading', 'lazy');
     tokens[index].attrSet('decoding', 'async');
+    const size = imageSizes.get(tokens[index].attrGet('src'));
+    if (size) {
+      tokens[index].attrSet('width', String(size.width));
+      tokens[index].attrSet('height', String(size.height));
+    }
     return defaultImage(tokens, index, options, env, renderer);
   };
 
@@ -180,6 +186,22 @@ function renderMarkdown(markdown, source) {
     const target = match[2];
     if (!/^https?:\/\//i.test(target) && !target.startsWith('/assets/')) {
       throw new Error(`${source}: local Markdown images must use a root-relative /assets/ path.`);
+    }
+
+    if (target.startsWith('/assets/') && /\.svg(?:[?#]|$)/i.test(target)) {
+      const assetPath = path.resolve(ROOT, `.${target.split(/[?#]/, 1)[0]}`);
+      if (!assetPath.startsWith(path.join(ROOT, 'assets') + path.sep)) {
+        throw new Error(`${source}: unsafe image path ${target}.`);
+      }
+      const svg = (await readFile(assetPath, 'utf8')).match(/<svg\b[^>]*>/i)?.[0] ?? '';
+      const viewBox = svg.match(/\bviewBox\s*=\s*["']([^"']+)["']/i)?.[1]
+        .trim().split(/[\s,]+/).map(Number);
+      const width = Number(svg.match(/\bwidth\s*=\s*["'](\d+(?:\.\d+)?)(?:px)?["']/i)?.[1]) || viewBox?.[2];
+      const height = Number(svg.match(/\bheight\s*=\s*["'](\d+(?:\.\d+)?)(?:px)?["']/i)?.[1]) || viewBox?.[3];
+      if (!(Number.isFinite(width) && width > 0 && Number.isFinite(height) && height > 0)) {
+        throw new Error(`${source}: SVG ${target} needs intrinsic dimensions or a viewBox.`);
+      }
+      imageSizes.set(target, { width, height });
     }
   }
 
@@ -294,7 +316,7 @@ async function loadPosts() {
       productHeroStylesheet = `/css/blog-product-hero.css?v=${createHash('sha256').update(styles).digest('hex').slice(0, 12)}`;
     }
 
-    const rendered = renderMarkdown(parsed.content, source);
+    const rendered = await renderMarkdown(parsed.content, source);
     posts.push({
       slug,
       source,
