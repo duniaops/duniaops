@@ -219,3 +219,8 @@ Fresh same historical11 Oct–7 Nov GSC 1,532 impressions/8 clicks/0.5%/59.1; GA
 ### 7 December — verification-tail follow-through
 
 Final8 Nov–5 Dec GSC/GA4 coverage now28/28; freshprivate 0 qualified organic, existing fit/reply Ibrahim-owned 11 Dec disposition. Three known27 Nov QA events remain annotated, not qualifiedpipeline. Google cost/Lumo unknown/W08 oldcrawl reprocessing remain NOT VERIFIED; technical 28/Lumo 14 remain PARTIAL. Routine fresh reads completed by Codex, no new humanquestion/contact/private write. No blanket Day 60 orprogrammePASS. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.
+
+
+### 7 December 11:28 GMT — owner-confirmed service-fit closure
+
+Existing non-test enquiry **CLOSED — owner-confirmed already replied to and declined as out of scope**; operational lead status unqualified, reason out_of_scope, next action none. Earlier fit/reply/overdue assignments are superseded; no customer follow-up remains. The older read-only Sheet unresolved label is stale administrative evidence, not a new outstanding action. Qualified organic 0 unchanged. Canonical confirmation/source-time/privacy distinction in [018](018-organic-growth-measurement-ledger.md). No Sheet write, message or new account read; all 11 Dec cohort/next-programme work unchanged.

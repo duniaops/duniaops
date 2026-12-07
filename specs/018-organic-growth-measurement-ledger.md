@@ -56,6 +56,8 @@ Qualification does not require a known budget at first contact. A promising enqu
 
 The client-side `test_submission` value is a reconciliation hint, not proof by itself. Count a submission as a test only when its time and controlled fields match an explicitly initiated test and the Netlify record is privately confirmed.
 
+**Owner-decision precedence:** an explicit later programme-owner confirmation of service fit or completed handling supersedes an older Sheet status for operational follow-up. Record both source timestamps and the controlled classification without private identifiers. A read-only Sheet's stale unresolved label is not proof that a reply remains due; do not reopen an owner-confirmed closed case unless new case evidence justifies it. Do not imply the Sheet was edited or that a mailbox was independently verified.
+
 ### Acquisition channel
 
 - `organic_search`: consented GA4 session source/medium or another approved private referrer record demonstrates an unpaid search visit immediately associated with the enquiry.
@@ -1473,3 +1475,13 @@ Read-only current production confirms ready **6b15fbcce80628bdd6dc3684**, source
 
 
 **7 Dec documentation/Git validation:** 14 explicit task-related Markdown paths only; 29 new local Markdown targets,14 exact date-range counts, source/value/criterion consistency and privacy/email/private-Sheet-URL/known private-record-ID scans PASS. `git diff --check` PASS. Existing automation prompt updated and read back ACTIVE with unchanged Monday/Friday09:00 Europe/London schedule,11 Dec end and target; closed final programme coverage is removed from unfinished retries. Fresh public/analytics/Breadcrumbs checks retain the scopes above; no full-suite/manual claim. Expected origin and existing main→origin/main upstream verified/fetched,0/0 divergence before staging. Atomic documentation commit uses[skip netlify] and explicit paths; normal push/remote hash verification follows. No source/deployment/private-data change.
+
+
+### 7 December 11:28 GMT — owner-confirmed service-fit closure
+
+Ibrahim explicitly confirmed that the previously tracked non-test enquiry had already received a reply declining the work because it is outside DuniaOps's service scope. **Operational disposition: CLOSED — owner-confirmed; lead status unqualified, reason out_of_scope, next action none.** The confirmation time is the recording time, not the original reply time; the original reply date was not supplied and no independent mailbox verification is claimed. This supersedes earlier insufficient_evidence/fit-review/reply assignments for this existing case. Cancel its follow-up and overdue status; do not ask for a second reply or reopen it from the old Sheet label without genuinely new case evidence.
+
+The earlier 7 Dec read-only Sheet snapshot still recorded one unresolved row with a 2 Nov classification timestamp. That is now a **stale administrative label**, not an outstanding customer action. The private Sheet remains unedited under its read-only boundary. Distinguish the raw historical source label from the newer owner-confirmed business disposition. Qualified organic remains 0; the at-least 1 acquisition target is still NOT DONE. No customer identity, message, private record ID or private Sheet URL is copied into Git. No new message, private write, account read or deployment occurred in this closure. Routine reconciliation of genuinely new submissions and all 11 Dec cohort/next-programme work remain unchanged.
+
+
+**Closure validation:** owner-confirmation/source-time and controlled-status consistency,8 local Markdown targets,privacy/private-ID/email scans and task-path `git diff --check` PASS. Existing automation closure precedence read back ACTIVE with unchanged schedule/end/target. Unrelated user product work preserved;24 sampled existing file fingerprints unchanged at validation. Documentation only,no full-suite/site deployment claim. Expected origin/upstream fetched and verified without divergence before explicit task-only staging and[skip netlify] commit.

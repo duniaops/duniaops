@@ -1,6 +1,6 @@
 # Organic Growth Week 11 — Conversion and Qualified-Lead Optimisation
 
-**Status:** Scoped delivery/cache 14 DONE.7 Dec private result0 qualified organic/targetNOT DONE; final GA4raw3 QAannotated. Technical 28 propertycontext27/28 PARTIAL; cache 28 handover11 Dec, privatefit Ibrahim-owned.
+**Status:** Scoped delivery/cache14 DONE; qualified-organic target0 NOT DONE. Existing non-test enquiry CLOSED/out_of_scope by owner confirmation 7 Dec; no fit/reply action remains. Technical/cohort/handover work11 Dec unchanged.
 **Type:** Conversion / Measurement
 **Priority:** P1
 **Scheduled:** 16–22 November 2026
@@ -192,3 +192,8 @@ Fixed cache 17–30 Nov now GSC 14/14: proof 0, checklist 4/0/40.8, Custom 47/0/
 ### 7 December — verification-tail follow-through
 
 Fresh private5 tests/1 unresolved/0 qualified organic excluding template; Netlify 9 retained/8 known initiatedtests, no new submission. Knownjoins/missinglookup-ID andunedited Sheet limitations retained. FinalGA4 8 Nov–5 Dec 49 sessions/28 engaged/3 raw generate_lead; google / organic 3/3/0, notpageconversion. Raw3 annotate27 Novtests, no manualsubtraction or conversionrate. Actual delivery/owner-confirmednotifications remainDONE, no repeatedtest/accessquestion. Existingfit/reply Ibrahim-owned 11 Dec disposition; routine Codex sourcechecks11 Dec. No private write/contact. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.
+
+
+### 7 December 11:28 GMT — owner-confirmed service-fit closure
+
+Existing non-test enquiry **CLOSED — owner-confirmed already replied to and declined as out of scope**; operational lead status unqualified, reason out_of_scope, next action none. Earlier fit/reply/overdue assignments are superseded; no customer follow-up remains. The older read-only Sheet unresolved label is stale administrative evidence, not a new outstanding action. Qualified organic 0 unchanged. Canonical confirmation/source-time/privacy distinction in [018](018-organic-growth-measurement-ledger.md). No Sheet write, message or new account read; all 11 Dec cohort/next-programme work unchanged.
