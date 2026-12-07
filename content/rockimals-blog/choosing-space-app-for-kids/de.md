@@ -5,9 +5,9 @@ slug: "weltraum-app-fuer-kinder-auswaehlen"
 title: "Eine Weltraum-App fürs Kind auswählen: Worauf kommt es an?"
 description: "Sieben praktische Kriterien für Weltraum-Apps: Interesse, Lesen, Audio, Kosten, Daten, Offline-Nutzung und wissenschaftliche Quellen. Gemeinsam ausprobieren."
 category: "family-guide"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-07T10:09:52.355Z"
+updated: "2026-12-07T10:09:52.355Z"
+draft: false
 image: "/assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg"
 imageAlt: "Drei Karten mit einem Planeten, einem offenen Buch und einer Checkliste; eine eigene redaktionelle Grafik zur Auswahl einer Weltraum-App"
 imageLabels: ["Entdecken", "Lesen", "Wählen"]

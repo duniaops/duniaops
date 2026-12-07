@@ -5,9 +5,9 @@ slug: "choisir-application-espace-enfant"
 title: "Comment choisir une application sur l’espace pour son enfant ?"
 description: "Sept vérifications concrètes : intérêt, lecture, audio, achats, données, utilisation hors ligne et sources scientifiques. Un guide à essayer en famille."
 category: "family-guide"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-07T10:09:52.355Z"
+updated: "2026-12-07T10:09:52.355Z"
+draft: false
 image: "/assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg"
 imageAlt: "Trois cartes avec une planète, un livre ouvert et une liste à cocher ; schéma éditorial original pour choisir une application sur l’espace"
 imageLabels: ["Explorer", "Lire", "Choisir"]

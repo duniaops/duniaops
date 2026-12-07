@@ -5,9 +5,9 @@ slug: "ru-he-xuan-ze-er-tong-tai-kong-ying-yong"
 title: "给孩子选太空应用，应该看什么？"
 description: "从兴趣、阅读、语音、付费、隐私、离线使用和科学来源七个方面比较太空应用，用一次亲子试用判断是否适合。"
 category: "family-guide"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-07T10:09:52.355Z"
+updated: "2026-12-07T10:09:52.355Z"
+draft: false
 image: "/assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg"
 imageAlt: "三张卡片分别画着行星、打开的书和核对清单，是选择太空应用的原创编辑示意图"
 imageLabels: ["探索", "阅读", "选择"]

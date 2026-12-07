@@ -5,9 +5,9 @@ slug: "elegir-app-espacio-para-ninos"
 title: "Cómo elegir una app del espacio para tu hijo"
 description: "Siete comprobaciones prácticas para elegir una app del espacio: intereses, lectura, audio, compras, datos, uso sin conexión y fuentes científicas."
 category: "family-guide"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-07T10:09:52.355Z"
+updated: "2026-12-07T10:09:52.355Z"
+draft: false
 image: "/assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg"
 imageAlt: "Tres tarjetas con un planeta, un libro abierto y una lista de comprobación; diagrama editorial original para elegir una app del espacio"
 imageLabels: ["Explorar", "Leer", "Elegir"]

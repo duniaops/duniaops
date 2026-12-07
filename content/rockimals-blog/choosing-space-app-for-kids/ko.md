@@ -5,9 +5,9 @@ slug: "ai-ujoo-aep-goreugi"
 title: "아이를 위한 우주 앱, 무엇을 확인하고 고를까요?"
 description: "관심사, 읽기, 음성, 결제, 개인정보, 오프라인 사용, 과학 출처를 살펴보세요. 가족이 함께 시험할 수 있는 일곱 가지 기준입니다."
 category: "family-guide"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-07T10:09:52.355Z"
+updated: "2026-12-07T10:09:52.355Z"
+draft: false
 image: "/assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg"
 imageAlt: "행성, 펼친 책, 확인 목록이 담긴 카드 세 장. 우주 앱 선택을 위한 독창적인 편집용 도해"
 imageLabels: ["탐험", "독서", "선택"]

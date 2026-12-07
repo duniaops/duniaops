@@ -5,9 +5,9 @@ slug: "choosing-space-app-for-kids"
 title: "How to Choose a Space App for Your Child"
 description: "Use seven practical checks to compare space apps for your child: interests, reading, audio, purchases, privacy, offline use and science sources."
 category: "family-guide"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-07T10:09:52.355Z"
+updated: "2026-12-07T10:09:52.355Z"
+draft: false
 image: "/assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg"
 imageAlt: "Three cards with a planet, an open book and a checklist; an original editorial diagram for choosing a space app"
 imageLabels: ["Explore", "Read", "Choose"]

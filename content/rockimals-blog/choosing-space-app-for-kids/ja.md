@@ -5,9 +5,9 @@ slug: "kodomo-uchu-app-erabikata"
 title: "子どもの宇宙アプリ、何を確かめて選ぶ？"
 description: "興味、読みやすさ、音声、料金、プライバシー、オフライン利用、科学の出典。親子で試せる7つの確認項目を紹介します。"
 category: "family-guide"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-07T10:09:52.355Z"
+updated: "2026-12-07T10:09:52.355Z"
+draft: false
 image: "/assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg"
 imageAlt: "惑星、開いた本、チェックリストを描いた3枚のカード。宇宙アプリ選びのためのオリジナル図解"
 imageLabels: ["探検", "読書", "選択"]

@@ -5,9 +5,9 @@ slug: "cocuklar-icin-uzay-uygulamasi-secme"
 title: "Çocuğunuz için uzay uygulaması seçerken nelere bakmalısınız?"
 description: "İlgi alanı, okuma, seslendirme, ödeme, gizlilik, çevrimdışı kullanım ve bilim kaynakları: uzay uygulaması seçmek için yedi pratik kontrol."
 category: "family-guide"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-07T10:09:52.355Z"
+updated: "2026-12-07T10:09:52.355Z"
+draft: false
 image: "/assets/rockimals-blog/choosing-space-app-for-kids/cover-cards.jpg"
 imageAlt: "Gezegen, açık kitap ve kontrol listesi içeren üç kart; uzay uygulaması seçimi için özgün editoryal çizim"
 imageLabels: ["Keşfet", "Oku", "Seç"]
