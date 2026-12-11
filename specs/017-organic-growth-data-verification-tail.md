@@ -1,6 +1,6 @@
 # Organic Growth — Day-90 Complete-Data Verification
 
-**Status:** FINAL SCHEDULED VERIFICATION/HANDOVER DONE11 Dec; programme approval disposition still IN PROGRESS. D1–D4/A1–A5 DONE within stated scope; D5/A6 NOT DONE end to end pending Ibrahim decision. Technical28/Lumo14/Excel7 coverage DONE; origin28 GSC27/28 PARTIAL handed over. Qualified-organic target0 NOT DONE.
+**Status:** CLOSED WITH EXCEPTIONS11 Dec. Final scheduled verification/handover DONE; D1–D5/A1–A6 DONE for scoped evidence/disposition/approved successor. Original business target0 NOT DONE, origin28 GSC27/28 PARTIAL carried into020. No missing data or external-execution exception marked successful.
 **Type:** Measurement / Programme Close
 **Priority:** P1
 **Scheduled:** 7–11 December 2026
@@ -17,7 +17,7 @@ Close the programme with the latest complete evidence rather than using prelimin
 - [x] Refresh Day-90 GSC, GA4, Netlify lead, indexing, review and authority values.
 - [x] Reconcile final qualified organic enquiries privately.
 - [x] Finalise scale/revise/hold/stop decisions for every cluster.
-- [ ] Finalise unfinished-work disposition and the next 90-day programme/spec.
+- [x] Finalise unfinished-work disposition and the next 90-day programme/spec.
 
 ## Working Schedule
 
@@ -53,7 +53,7 @@ Close the programme with the latest complete evidence rather than using prelimin
 - [x] Qualified pipeline result is reconciled without exposing PII.
 - [x] Every cluster has a scale, revise, hold or stop decision with rationale.
 - [x] Every unfinished item is carried, deferred or cancelled with owner/date/rationale.
-- [ ] The next programme has an approved first spec, capacity and measurement schedule.
+- [x] The next programme has an approved first spec, capacity and measurement schedule.
 
 
 ## Completion Record
@@ -239,3 +239,11 @@ Fresh11 Dec09:42:01 GMT17-page GET/canonical/noindex/robots/53-URLmap PASS; anal
 Final scheduled account reads and explicit owner/date handover are complete. The existing automation `duniaops-seo-60-30-takip` was **deleted through the app tool**, response `deleteStatus: deleted`. Its returned snapshot confirms the same Monday/Friday09:00 schedule and11 Dec end; no extension, replacement or duplicate. This ends only the old scheduled mandate, not an invented next-programme approval/explicit deferral.017D5/A6 remain NOT DONE pending Ibrahim's decision on020. All beyond-tail reads remain handover, not automatically executed. The app deletion response establishes the actual result; no schedule extension or settings workaround was used.
 
 Documentation checks PASS:16 explicit task-related Markdown paths,53 new local Markdown targets,14 exact inclusive range counts,all11 tail D/A classifications,closed-case/current-state/source-grain/privacy consistency,17 known private-token checks with0matches,new-line email/private-Sheet-URL/secret-marker scan and `git diff --check`. Only programme documentation changed. Fresh expected credential-free origin and existing main→origin/main verified,fetched,remote main hash42a1251b2c2bc8f5052054d03e74aaf372383d32 equals base,0/0 divergence. Authorised atomic `[skip netlify]` documentation commit/normalpush follows these checks; resulting hash and verified delivery are reported in the chat. No full-suite/site/manual check is claimed beyond the dated and fresh bounded scopes above.
+
+## 11 December — owner approval closes D5/A6
+
+Ibrahim replied **“onayliyorum”** to the linked14 December start proposal, approving [020](020-rescue-acquisition-follow-up-proposal.md), its capacity and14 December2026–13 March2027 dates. **D5 and A6 now DONE** for final disposition/approved successor. This supersedes earlier pending-approval classifications as a later actual decision; no historical capture is relabelled.
+
+003/017 are **CLOSED WITH EXCEPTIONS**:0 qualified organic/targetNOTDONE, origin28 GSC27/28 and all stated Google/profile/historical limitations remain honest carry-ins. Codex continues routine observations under020 from14 December; Ibrahim remains owner. No new account read or customer action in this activation task.
+
+Single successor heartbeat `01d3e98a-cc90-423b-92d4-c64d7571e7b5` ACTIVE/current-chat target verified by app view/persisted configuration. Monday/Thursday09:00 Europe/London through13 March;18 December replaces17 December and8 January replaces7 January. Old automation remains deleted. Capacity, permissions, exact cohort calendar and final pre-close/lag handover are authoritative in020; this approval does not authorise publication, outreach, forms, requests or account changes.

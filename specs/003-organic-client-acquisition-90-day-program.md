@@ -1,6 +1,6 @@
 # DuniaOps 90 Günlük Organik Müşteri Kazanım Programı
 
-**Status:** Execution ended5 Dec; final scheduled verification/handover performed11 Dec. Technical28/Lumo14/Excel7 coverage DONE; origin28 GSC27/28 PARTIAL handed over. Verified qualified organic0 / target NOT DONE. Spec017 remains IN PROGRESS only for next-programme approval disposition;020 reviewable, no new programme activated or blanket PASS.
+**Status:** CLOSED WITH EXCEPTIONS11 Dec after final verification, handover and owner approval of successor020. Original qualified-organic target0 / NOT DONE; origin28 GSC27/28 and other beyond-tail observations carried explicitly. No programme-wide business PASS. Approved successor starts14 Dec; its evidence and calendar belong to020.
 **Type:** Programme
 **Priority:** P1
 **Period:** 7 September–5 December 2026 (90 execution days); complete-data verification 11 December 2026.
@@ -118,7 +118,7 @@ If approval or factual evidence is missing, Thursday produces a review-ready dra
 | 11 | 16–22 Nov | [014](014-organic-growth-week-11-conversion-and-lead-quality.md) | Conversion-path and qualified-lead optimisation | Optimisation | Cache14/delivery DONE; qualified-organic target0 NOT DONE. OldcaseCLOSED/next action none; new8 Decnon-buyer solicitationunqualified. Origin28GSC27/28/cache28 handed over017, no automatic continuation. |
 | 12 | 23–29 Nov | [015](015-organic-growth-week-12-authority-and-second-proof.md) | Second proof asset, relevant citations and review system | Optimisation | Lumo production/first7+14 GSCcoverage DONE;11 Decstored INDEXEDfrom8 Deccrawl/validBreadcrumbs1. D3/D5/A4external executionNOTVERIFIED. Lumo28 handed over017. |
 | 13 | 30 Nov–6 Dec | [016](016-organic-growth-week-13-day-90-review.md) | Day-90 evidence review and conditional mature-page revision/HOLD decision | Decision | Execution CLOSED with exceptions. Final programme comparison complete7 Dec;11 DecExcel7DONE2/0/71, qualifiedtarget0NOTDONE. FiveclustersHOLD; remaining approval/handover017. |
-| Tail | 7–11 Dec | [017](017-organic-growth-data-verification-tail.md) | Complete-data confirmation and next-programme approval | Verification | Final scheduled source reads/handover DONE11 Dec; technical28/Lumo14/Excel7 closed, origin28GSC27/28PARTIAL. IN PROGRESS for owner next-programme decision only;020 draft ready, no approval/explicitdeferral invented. |
+| Tail | 7–11 Dec | [017](017-organic-growth-data-verification-tail.md) | Complete-data confirmation and next-programme approval | Verification | CLOSED WITH EXCEPTIONS11 Dec: final source reads/handover DONE, successor020 first spec/capacity/dates explicitly approved. Origin28 GSC27/28 carried, qualifiedtarget0 NOTDONE. Old automation deleted; successor starts14 Dec. |
 
 ## Day-60 Core Production Gate
 
@@ -755,3 +755,9 @@ Birincil hedef **NOT DONE:0 doğrulanmış nitelikli organik talep**. Beş küme
 Yürütme5 Aralıkta bitti.17 kurumsal sayfanın53 URL'lik sitemap ile uygunluk kontrolü PASS; yeni yayın/deployment yok. Gelecek cache28, Lumo28, Excel14/28, eksik origin GSC ve7 Aralık Rescue yazısı/hizmet revizyonu7/14/28 ölçümleri **Ibrahim'e11 Aralık devir**; otomatik görev değil. [020](020-rescue-acquisition-follow-up-proposal.md) teklifin görünürlük, dağıtım ve talep edinimini izleyen somut ilk iş, kapasite ve tarih önerisi; yeni yazı kotası yok. Önerilen14 Aralık–13 Mart90 gün, ilk30 gün14 Aralık–12 Ocak ve haftada iki oturum **onaylanmadı**. Ibrahim sonraki yanıtta onay, revizyon veya açık erteleme kararı verir.017D5/A6 uçtan uca NOT DONE; program bütünü PASS değil. Son11 Aralık otomasyonu uzatılmıyor.
 
 **11 Dec09:49 GMT scheduling disposition:** final scheduled reads and handover complete; existing automation deleted through the app (`deleteStatus: deleted`), no extension/replacement. Next programme remains unapproved,017D5/A6 NOT DONE; [020](020-rescue-acquisition-follow-up-proposal.md) awaits Ibrahim's decision. Later observations are owner handover, not automatic Codex runs. Validation/Git evidence in017/018.
+
+## 11 Aralık — yeni dönem onayı ve eski programın kapanışı
+
+Ibrahim,020 bağlantısıyla sunulan14 Aralık başlangıç önerisini “onayliyorum” diyerek kabul etti. [Onaylı020](020-rescue-acquisition-follow-up-proposal.md)14 Aralık2026–13 Mart2027 tarihlerini, haftada iki oturumu ve ilk Rescue müşteri kazanımı takip işini yönetir. Yeni otomasyon ACTIVE olarak bu sohbete bağlandı; ilk çalışma14 Aralık09:00 Europe/London. Eski otomasyon silinmiş durumda.
+
+017D5/A6 onay bağımlılığı DONE;003/017 **CLOSED WITH EXCEPTIONS**. Önceki0 nitelikli organik talep/NOTDONE hedefi, eksik origin GSC günü ve kanıt sınırlamaları değişmedi. Bu onay kaydı yeni hesap okuması veya ölçüm değil. İleri ölçümlerin sahibi Ibrahim, rutin yürütücüsü onaylı020 altında Codex; tarihler/izin sınırları ve takvim020'de. Önceki onay-bekliyor kayıtları kendi saatlerinin tarihsel durumudur.

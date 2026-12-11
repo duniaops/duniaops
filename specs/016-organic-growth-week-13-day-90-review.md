@@ -1,6 +1,6 @@
 # Organic Growth Week 13 — Day-90 Review and Evidence-Led Revision
 
-**Status:** EXECUTION CLOSED WITH EXCEPTIONS —5 Dec calendar end confirmed7 Dec. D1–D6/A1–A7 pre-close dispositions retained; final Day 90 fixed GSC/GA4 coverage DONE7 Dec, qualified-organic target NOT DONE 0. Mature HOLD; 11 Dec cohort reads/handover performed in017, owner next-programme decision pending; no blanket programme PASS.
+**Status:** EXECUTION CLOSED WITH EXCEPTIONS —5 Dec calendar end confirmed7 Dec. D1–D6/A1–A7 pre-close dispositions retained; final Day 90 fixed GSC/GA4 coverage DONE7 Dec, qualified-organic target NOT DONE 0. Mature HOLD; 11 Dec cohort reads/handover performed in017, successor020 explicitly approved11 Dec for14 Dec start; no blanket programme PASS.
 **Type:** Measurement / Content Optimisation / Decision
 **Priority:** P1
 **Scheduled:** 30 November–6 December 2026; execution Day 90 is Saturday 5 December.
@@ -201,3 +201,8 @@ Existing non-test enquiry **CLOSED — owner-confirmed already replied to and de
 ### 11 December — final verification-tail handover
 
 Execution remainsCLOSEDWITHEXCEPTIONS, not reopened by new measurement. Final8 Nov–5 Deccomparisoncomplete7 Dec retained. Todaytechnical28/Lumo14/Excel7 coverageDONE; origin28GSC27/28PARTIAL missing10 Decwithowner/datehandover, GA4calendar28/28DONE. Lumoindexed8 Deccrawlclosesolddiscoveryblock. W08oldGoogleprocessing/costnonindexingandhistoricalevidencegapsremainNOTVERIFIEDwithinbounded disposition.0qualifiedorganic/targetNOTDONE, five clustersHOLD/no SCALE; old caseCLOSED/new non-buyer solicitationunqualified, no customer action.017hasallD/Astatuses, actualcapturesandfuturecache/Lumo/Excel/Rescuecohortowners. [020](020-rescue-acquisition-follow-up-proposal.md)concretefirst spec/capacity/datesreadybutunapproved;017D5/A6NOTDONEend to end, notinventeddeferral. No automaticextension/new programme. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.
+
+
+### 11 December — successor approval recorded
+
+Ibrahim approved020 first spec/capacity/dates after the final tail handover.017D5/A6 nowDONE; original execution/verification CLOSED WITH EXCEPTIONS,0 qualified organic/targetNOTDONE and source limitations unchanged. [Approved020](020-rescue-acquisition-follow-up-proposal.md) governs routine continuation from14 December; prior approval-pending statements are historical. No new account capture or source release.

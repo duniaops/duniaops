@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** 11 Dec final scheduled capture/disposition complete. Technical28 GSC/GA4, Lumo14 GSC and Excel7 coverage DONE; origin28 GSC PARTIAL27/28 through9 Dec, GA4 calendar28/28 DONE. Qualified organic0 / target NOT DONE. Handover in017; next-programme approval pending, no blanket PASS.
+**Status:** Original verification tail CLOSED WITH EXCEPTIONS11 Dec; successor020 approved for14 Dec–13 Mar. Technical28/Lumo14/Excel7 coverage DONE; origin28 GSC27/28 PARTIAL carried to14 Dec. Latest11 Dec qualified-organic count0/targetNOTDONE unchanged; activation is not a new account read.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** `003-organic-client-acquisition-90-day-program.md`
@@ -1616,3 +1616,9 @@ Final surviving Google exceptions: cost guide discovered-not-indexed/no crawl, W
 Final scheduled account reads and explicit owner/date handover are complete. The existing automation `duniaops-seo-60-30-takip` was **deleted through the app tool**, response `deleteStatus: deleted`. Its returned snapshot confirms the same Monday/Friday09:00 schedule and11 Dec end; no extension, replacement or duplicate. This ends only the old scheduled mandate, not an invented next-programme approval/explicit deferral.017D5/A6 remain NOT DONE pending Ibrahim's decision on020. All beyond-tail reads remain handover, not automatically executed. The app deletion response establishes the actual result; no schedule extension or settings workaround was used.
 
 Documentation checks PASS:16 explicit task-related Markdown paths,53 new local Markdown targets,14 exact inclusive range counts,all11 tail D/A classifications,closed-case/current-state/source-grain/privacy consistency,17 known private-token checks with0matches,new-line email/private-Sheet-URL/secret-marker scan and `git diff --check`. Only programme documentation changed. Fresh expected credential-free origin and existing main→origin/main verified,fetched,remote main hash42a1251b2c2bc8f5052054d03e74aaf372383d32 equals base,0/0 divergence. Authorised atomic `[skip netlify]` documentation commit/normalpush follows these checks; resulting hash and verified delivery are reported in the chat. No full-suite/site/manual check is claimed beyond the dated and fresh bounded scopes above.
+
+## 11 December — approved routine continuation, no new measurement capture
+
+Ibrahim's **“onayliyorum”** approves [020 first spec/capacity/calendar](020-rescue-acquisition-follow-up-proposal.md),14 December2026–13 March2027.017D5/A6 are DONE; original tail CLOSED WITH EXCEPTIONS. New single ACTIVE heartbeat verified, first14 December09:00 Europe/London; old automation remains deleted. Dates/slot substitutions are recorded once in020.
+
+Approval is **not a new source read**: all preceding11 December boundaries, counts, freshness and filters remain their actual capture evidence.0 qualified organic/oldtargetNOTDONE unchanged; origin28 GSC27/28 staysPARTIAL until the approved14 December retry. Other beyond-tail exact intended ranges move from conditional owner handover into Codex's approved020 routine execution; Ibrahim remains owner. No private write, identity/message copy, new customer action or external execution. Earlier pending-approval states are historical, superseded by this actual owner decision.
