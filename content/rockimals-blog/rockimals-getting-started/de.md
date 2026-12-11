@@ -6,7 +6,7 @@ title: "So spielst du Rockimals: Triff deinen ersten Weltraumbesucher"
 description: "Öffne den Radar, triff ein echtes erdnahes Objekt, sieh dir seine Daten an und beginne deine erste Geschichte in Rockimals."
 category: "discover-game"
 published: "2026-09-22T19:39:00Z"
-updated: "2026-12-07T10:54:57Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-getting-started/cover.jpg"
 imageAlt: "Niko und Enoli kreisen in einer Rockimals-Weltraumszene um schlichte Radar-Ringe"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Rockimals kostenlos im App Store laden"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 Rockimals beginnt auf dem **Radar**. Tippe auf einen der Besucher rund um die Erde, lies seine Infokarte und öffne anschließend die verfügbare Geschichte. Dieser kurze Weg zeigt die Grundidee der App: Echte Daten zu erdnahen Objekten werden zu einer freundlichen Tierbegegnung. Die Figur und ihre Geschichte bleiben dabei fantasievolle Fiktion.
@@ -45,17 +45,17 @@ Stelle vor dem nächsten Schritt nur eine Frage: „Ist dieser Besucher kleiner,
 
 Wenn ein neues Kapitel verfügbar ist, öffne vom Besucher aus die Bilderbuchgeschichte. In Rockimals gibt es acht wiederkehrende Helden, jeweils mit einem Abenteuer in fünf Kapiteln. Ein freigeschaltetes Kapitel bleibt in der **Geschichtenbibliothek**, damit du es später erneut lesen kannst.
 
-Wähle insgesamt 10 kostenlose Kapitel, höchstens 3 neue pro Tag. Diese kostenlosen Kapitel bleiben zum Wiederlesen verfügbar. Für alle Zugänge, auch Plus, gilt höchstens ein neues Kapitel pro Tier und Tag: Lies das aktuelle Kapitel zu Ende und triff den Freund an einem späteren Tag erneut auf dem Radar.
+Radar, Tierwissen und das Folgen von Tieren sind kostenlos. Öffne bis zu drei Kapitel kostenlos und lies sie jederzeit erneut. Ab deinem ersten Spiel kannst du drei Tage kostenlos spielen.
 
-Solange Rockimals Plus aktiv ist, umfasst es die veröffentlichte Geschichtenbibliothek und verfügbare Erzählungen in den sechs unterstützten Sprachen, Erdschild ohne Zeitlimit, alle 12 Entdeckungsmissionen, vier weitere Spiele und Tagebuchdekorationen. Die tägliche Kapitelregel gilt weiterhin.
+Das monatliche oder jährliche Plus-Abo umfasst während der Laufzeit die ersten 40 Kapitel, die verfügbaren Hörfassungen, die Spiele und Entdeckungsmissionen des Startkatalogs sowie Extras für das Logbuch. Mit einem einmaligen Kauf erhältst du Vollzugang zu allen aktuellen und künftigen Rockimals-Inhalte, auch auf separat verkaufte Pakete ab ihrer Veröffentlichung. In jedem Tarif entdeckst du das nächste Kapitel, wenn du das aktuelle beendet hast und das Tier an einem späteren Tag auf dem Radar wiedertriffst.
 
-Bei einer neuen Installation lässt sich **insgesamt ein kostenloses Hörkapitel über alle Erzählsprachen hinweg** wählen, nicht eines pro Sprache. Erzählstimmen gibt es **auf Englisch, Türkisch, Deutsch, Französisch, Spanisch und Japanisch**. Für Koreanisch und vereinfachtes Chinesisch steht eine englische Höroption bereit; Erzählstimmen in diesen beiden Sprachen gibt es nicht. Dieses Kontingent ist von den 10 kostenlosen Lesekapiteln getrennt und erneuert sich nicht täglich. Weitere Hörkapitel erfordern Rockimals Plus. Lade die Erzählung mit Internetverbindung herunter. Gespeicherte Audiodateien lassen sich bei bestehender Berechtigung offline anhören.
+Pro Installation kannst du eines der kostenlos geöffneten Kapitel in den verfügbaren Sprachen anhören. Geschichten gibt es in acht Textsprachen. Die Erzählungen sind auf Deutsch, Englisch, Türkisch, Französisch, Spanisch und Japanisch verfügbar. Für Koreanisch und vereinfachtes Chinesisch gibt es eine englische Höroption, aber keine Erzählung in der jeweiligen Sprache. Lade die Audiodateien vor dem Offline-Hören herunter. Das ist ein ausgewähltes kostenloses Kapitel über alle Hörsprachen hinweg, kein zusätzliches Kapitel pro Sprache.
 
 Wenn derselbe Held wieder auftaucht, zeigt die Geschichtenbibliothek, welche Kapitel bereits geöffnet wurden. So können Erwachsene und Kinder am einfachsten dort weiterlesen, wo sie aufgehört haben.
 
 ## 4. Wähle einen kleinen nächsten Schritt
 
-Halte die erste Runde kurz: Probiere Erdschild mit täglich 3 kostenlosen Minuten oder vergleiche zwei Besucher auf dem Radar. Aktives Plus bietet Erdschild ohne Zeitlimit.
+Kostenloses Spielen gilt drei Tage ab deinem ersten Spiel. Es sind keine täglich neuen drei Minuten und es entsteht nicht automatisch ein kostenpflichtiges Abo. Danach brauchst du den passenden kostenpflichtigen Spielzugang.
 
 Versuche diesen Vergleich:
 
@@ -68,7 +68,7 @@ So bleibt die wissenschaftliche Frage mit etwas verbunden, das direkt in der App
 
 ## Ein Hinweis für Erwachsene
 
-Rockimals kann über den geprüften britischen App-Store-Eintrag kostenlos geladen werden. Das optionale Plus-Angebot erscheint nur hinter der Erwachsenenabfrage. Laut Store-Beschreibung gibt es keine Werbung und keine Kinderkonten. Für die Bereitstellung und den Schutz des Dienstes werden dennoch begrenzte technische Daten verarbeitet. „Kein Konto“ bedeutet deshalb nicht, dass überhaupt keine Daten verarbeitet werden. Die aktuelle [Rockimals-Datenschutzerklärung](https://rockimals.duniaops.com/privacy-policy) beschreibt diese Kategorien.
+Käufe sind hinter der Elternsperre für Erwachsene vorgesehen. Das monatliche oder jährliche Plus-Abo verlängert sich automatisch; verwalte oder kündige es im Store-Konto. Vollzugang ist ein einmaliger Kauf ohne Abo-Verlängerung. Prüfe die Bedingungen und nutze bei fehlendem Zugang die Kaufwiederherstellung deiner App mit dem betreffenden Store-Konto. Das Löschen der App kündigt kein Abo.
 
 Im App Store ist Rockimals mit **4+** eingestuft. Dieser Leitfaden richtet sich vor allem an Erwachsene, die gemeinsam mit Kindern zwischen 3 und 10 Jahren entdecken. Diese redaktionelle Zielgruppe ersetzt weder die Store-Einstufung noch verspricht sie, dass jedes Kind die App auf dieselbe Weise nutzt. Jüngere Kinder können gemeinsam mit einem Elternteil entdecken.
 
@@ -76,12 +76,12 @@ Rockimals nutzt NASA/JPL-Daten zu erdnahen Objekten, ist aber eine unabhängige 
 
 ## Wenn dein Bildschirm anders aussieht
 
-Am 17. Oktober 2026 mit dem öffentlichen iOS-1.5.0-Storeeintrag und den Veröffentlichungsquellen geprüft. Die Android-Version kann abweichen. Beachte den Storeeintrag und die Bezeichnungen deiner installierten App.
+Zugang und Hörfassungen wurden am 11. Dezember 2026 mit dem öffentlichen iOS 1.5.9 vom 8. Dezember und der aktuellen Google-Play-Beschreibung verglichen. Die installierte Android-Version wurde nicht unabhängig festgestellt; prüfe deine App und dein Store-Angebot. Frühere Ablaufprüfungen bleiben historische Aufzeichnungen, kein neuer Test an einem echten Gerät.
 
-Die Audioangaben wurden am 7. Dezember 2026 anhand des öffentlichen iOS-1.5.8-Eintrags und der aktuellen Google-Play-Beschreibung aktualisiert. Die ursprüngliche Prüfung des Bildschirmablaufs oben stammt vom 17. Oktober; beachte die Bezeichnungen deiner App. Das kostenlose Hörkapitel gilt insgesamt einmal über alle Erzählsprachen hinweg.
+Die ersten Abenteuer unserer acht Weltraumfreunde sind jetzt animiert! Du kannst jedes erste Kapitel, das du anhören kannst, auch ansehen oder selbst umblättern. Gespeicherte Bilder oder Hörfassungen bedeuten nicht, dass die Animation des ersten Kapitels offline läuft. Prüfe Kapitel und Wiedergabemodus vor der Reise auf deinem Gerät.
 
 ## Quellen
 
-- [Rockimals im britischen App Store](https://apps.apple.com/gb/app/rockimals/id6792505608) — Produkt und Version am 17. Oktober 2026 geprüft.
-- [NASA/JPL Center for Near-Earth Object Studies: nahe Vorbeiflüge](https://cneos.jpl.nasa.gov/ca/) — Objektbezeichnungen und Messwerte beim Vorbeiflug; geprüft am 22. September 2026.
-- [Rockimals-Datenschutzerklärung](https://rockimals.duniaops.com/privacy-policy) — Produkt und Version am 17. Oktober 2026 geprüft.
+- [Rockimals im britischen App Store](https://apps.apple.com/gb/app/rockimals/id6792505608)
+- [NASA/JPL Center for Near-Earth Object Studies: nahe Vorbeiflüge](https://cneos.jpl.nasa.gov/ca/)
+- [Rockimals-Datenschutzerklärung](https://rockimals.duniaops.com/privacy-policy)

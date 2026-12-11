@@ -3,10 +3,10 @@ translationKey: "rockimals-earth-shield"
 locale: "zh-Hans"
 slug: "rockimals-diqiu-hudun-wanfa"
 title: "Rockimals 地球护盾怎么玩？"
-description: "了解如何在地球护盾中从太空岩石中救出动物、查看结算，以及每天可使用的免费游戏时间。"
+description: "和家人一起了解地球护盾的操作、免费游玩期限和付费访问选项。"
 category: "discover-game"
 published: "2026-11-02T10:29:13Z"
-updated: "2026-11-02T10:29:13Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-earth-shield/cover-v2.jpg"
 imageAlt: "Rockimals 游戏角色大象 Bobo 和恐龙 Ciko 出现在绘制的地球及发光护盾旁；并非游戏截图"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "在 Rockimals 里试试地球护盾"
 productGuide: true
-reviewedAppVersion: "1.5.6"
+reviewedAppVersion: "1.5.9"
 ---
 
 **地球护盾是一款轻松的小游戏：在地球附近救出太空动物。** 当太空岩石靠近发光的护盾时，及时点按岩石。岩石碎开后，动物朋友获救并安全到达地球。护盾是*游戏故事*，并不表示现实中有小行星正要撞向地球。
@@ -34,14 +34,16 @@ reviewedAppVersion: "1.5.6"
 
 ## 每天免费玩多久？
 
-地球护盾每天提供**3 分钟免费实际游戏时间**。暂停和观看教程时不会消耗这段时间。当天的时间用完后会显示结算，到了下一个本地日历日又会有新的免费时间。有效的 **Rockimals Plus** 订阅可不限时玩地球护盾。购买选项只会在家长确认步骤之后显示；决定前请查看自己应用商店中的条款。
+游戏从首次游玩起免费三天，不是每天重新获得三分钟，也不会自动转成付费订阅。期限结束后，游戏需要相应的付费访问权限。
+
+Plus 提供月度或年度订阅。订阅有效期间，可访问最初的 40 章故事、已提供的有声朗读、首发目录中的游戏和发现任务，以及日志附加内容。 只需购买一次完整使用权，即可使用现有及今后推出的所有 Rockimals 内容，包括单独出售的内容包。无论选择哪种方案，读完当前章节后，请在之后的一天到雷达上再次遇见同一只动物，发现下一章。
 
 Rockimals 的太空动物以真实近地天体数据为基础，离线时也会使用示例数据。点击、护盾能量、能力和“救援”属于虚构玩法，不代表某颗小行星的真实轨道，也不是科学家保护地球的方法模拟。Rockimals 是独立应用，与 NASA 没有隶属或认可关系。
 
-**版本说明：** 2026 年 11 月 2 日，我们对照 1.5.6 发布源码检查了游戏入口、玩法、首次练习与免费时间。当日英国 App Store 显示 1.5.6；Google Play 公开页面无法独立核实 Android 的准确版本号。如果你安装的界面不同，请以应用内显示的提示为准。
+访问权限和朗读信息于2026年12月11日按12月8日发布的iOS 1.5.9及当前Google Play说明核对。未独立确认已安装的Android版本，请查看实际应用和商店条件。先前的界面流程检查属于历史记录，并非新的真机测试。
 
 ## 资料来源
 
-- [App Store 上的 Rockimals](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — iOS 版本与游戏简介。
-- [Google Play 上的 Rockimals](https://play.google.com/store/apps/details?id=com.duniaops.rockimals) — Android 公开页面。
-- [Rockimals 帮助](https://rockimals.duniaops.com/support?lang=zh-Hans) — 帮助和使用说明。
+- [App Store 上的 Rockimals](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
+- [Google Play 上的 Rockimals](https://play.google.com/store/apps/details?id=com.duniaops.rockimals)
+- [Rockimals 帮助](https://rockimals.duniaops.com/support?lang=zh-Hans)

@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Rockimals im App Store entdecken"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 Es gibt nicht die eine Geschwindigkeit für alle Asteroiden. Fragt vor einem Vergleich: **Welche Strecke, in welcher Zeit und im Verhältnis wozu?** Eine große Zahl ohne Einheit sagt nicht, welcher Besucher schneller ist.
@@ -57,7 +57,7 @@ Tier und Geschichte sind erfunden und stehen neben ausgewählten echten Besucher
 
 Behaltet Strecke, Zeit und Bezug zusammen. Eine Zahl hilft mehr, wenn ihr wisst, was sie beschreibt.
 
-**Produktprüfung:** Öffentlicher iOS-Eintrag 1.5.8 und Store-Beschreibungen am 7. Dezember 2026 geprüft. Die installierte Android-Version wurde nicht festgestellt. Pfeil und Sanduhr sind redaktionelle Symbole, keine App-Bedienelemente oder gemessenen Geschwindigkeiten.
+Produktzugang geprüft am 11. Dezember 2026 mit öffentlichem iOS 1.5.9 und aktueller Google-Play-Beschreibung. Installierte Android-Version nicht verifiziert. Titelbildsymbole und Animation sind kein wissenschaftlicher Geschwindigkeitsmaßstab.
 
 ## Quellen für Erwachsene
 

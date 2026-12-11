@@ -6,7 +6,7 @@ title: "Rockimals : publicité, compte enfant et contrôle parental"
 description: "Rockimals affiche-t-il des publicités ? Découvrez les actions réservées aux adultes, l'abonnement Plus facultatif et les données décrites dans sa politique."
 category: "family-guide"
 published: "2026-10-05T13:58:49Z"
-updated: "2026-10-17T19:19:52Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-parent-controls/cover.jpg"
 imageAlt: "Barney le renard et Pofi l’ours près d’un bouclier et d’un cadenas dessinés ; ce n’est pas une capture des réglages"
@@ -18,18 +18,18 @@ cta:
   id: "app-store"
   label: "Voir Rockimals et les conditions actuelles de Plus sur l’App Store"
 productGuide: true
-reviewedAppVersion: "1.5.0"
+reviewedAppVersion: "1.5.9"
 ---
 
 Rockimals ne comporte **ni publicité ni compte enfant**. Un enfant peut explorer les visiteurs de l’espace sans créer de profil. Les achats, les liens externes, les cartes postales d’animaux et les rappels d’histoires passent par une étape réservée aux adultes. Cette étape concerne certaines actions dans l’application : elle ne contrôle pas l’ensemble du téléphone ou de la tablette. Le téléchargement est gratuit ; Rockimals Plus est facultatif.
 
 ## Que peut-on faire sans compte ?
 
-Le Radar, les informations sur les animaux et le suivi sont gratuits, avec 3 minutes de Bouclier terrestre et une mission par thème chaque jour. Choisissez 10 chapitres gratuits au total, avec au maximum 3 nouveaux chapitres par jour. Ces chapitres gratuits restent disponibles pour être relus. Tous les accès, y compris Plus, permettent de découvrir au plus un nouveau chapitre par animal et par jour : terminez le chapitre actuel, puis retrouvez cet ami sur le Radar un autre jour.
+Le radar, les fiches des animaux et leur suivi sont gratuits. Vous pouvez ouvrir jusqu’à trois chapitres gratuitement et les relire quand vous voulez. Le jeu est gratuit pendant trois jours à partir de votre première partie.
 
-Pendant sa période de validité, Rockimals Plus comprend la bibliothèque publiée et les narrations disponibles en anglais et en turc, Bouclier terrestre sans limite de temps, les 12 missions de découverte, quatre jeux supplémentaires et les décorations du carnet. La progression quotidienne reste applicable.
+L’abonnement Plus mensuel ou annuel donne accès, pendant sa durée, aux 40 premiers chapitres, aux narrations disponibles, aux jeux et missions de découverte du catalogue de lancement et aux bonus du journal. L’Accès intégral, un achat unique, donne accès à tous les contenus Rockimals actuels et à venir, y compris les packs vendus séparément dès leur sortie. Avec chaque formule, terminez votre chapitre et retrouvez le même animal sur le radar un autre jour pour découvrir la suite.
 
-Écoutez les aventures en anglais ou en turc. Chaque nouvelle installation permet de choisir un chapitre audio gratuit, indépendamment des 10 chapitres gratuits à lire. Téléchargez la narration avec une connexion, puis écoutez les fichiers téléchargés hors ligne lorsque vos droits le permettent.
+Pour chaque installation, tu peux écouter la narration de l’un des chapitres ouverts gratuitement, dans les langues disponibles. Les histoires se lisent en huit langues. La narration est disponible en français, anglais, turc, allemand, espagnol et japonais. Pour le coréen et le chinois simplifié, une option d’écoute en anglais est proposée ; il n’y a pas de narration dans ces deux langues. Télécharge les fichiers audio avant de les écouter hors ligne. Il s’agit d’un seul chapitre gratuit choisi, toutes langues confondues, et non d’un chapitre supplémentaire par langue.
 
 Avant de choisir Plus, ouvrez le Radar avec l’enfant et lisez la fiche d’un visiteur. Les mesures de l’objet céleste reposent sur des données spatiales ; l’animal et son histoire sont imaginaires. Notre [guide de démarrage](/fr/blog/comment-jouer-a-rockimals) présente les premiers gestes.
 
@@ -37,16 +37,16 @@ Avant de choisir Plus, ouvrez le Radar avec l’enfant et lisez la fiche d’un 
 
 L’étape **« Demande à un adulte »** sépare les achats et les liens externes. Selon la fiche actuelle de l’App Store, elle s’applique aussi aux cartes postales d’animaux et aux rappels d’histoires facultatifs. Un adulte peut activer ces rappels, puis les désactiver dans l’application ou les réglages de l’appareil. Cette étape ne remplace pas les restrictions d’achat de l’appareil ni l’accompagnement d’un adulte.
 
-Rockimals Plus est un abonnement facultatif à renouvellement automatique. Vérifiez le prix et les conditions à jour sur l’App Store avant tout achat. Si un accès acheté manque, essayez la restauration des achats sur l’écran Plus avec le même compte Apple. La gestion et la résiliation se font dans les réglages du compte Apple ; supprimer l’application ne résilie pas l’abonnement. La page [Assistance](https://rockimals.duniaops.com/support?lang=fr) détaille ces démarches.
+Les achats sont réservés aux adultes derrière le contrôle parental. Plus mensuel ou annuel se renouvelle automatiquement et se gère ou s’annule dans le compte du magasin. L’Accès intégral est un achat unique sans renouvellement d’abonnement. Vérifiez les conditions et, si un droit manque, utilisez la restauration des achats de l’application avec le compte concerné. Supprimer l’application ne résilie pas un abonnement.
 
 ## Pas de compte signifie-t-il aucune donnée ?
 
-Sur iOS 1.5.0, StoreKit vérifie les achats sur l’appareil. La livraison des histoires et narrations protégées transmet aussi une preuve d’achat à notre service pour une vérification indépendante auprès d’Apple. Le service traite les identifiants d’installation, le chapitre et la langue demandés, ainsi que les choix gratuits de lecture ou d’audio. Les rappels iOS restent locaux. Consultez la politique pour les différences entre plateformes, la conservation et la suppression. [Confidentialité](https://rockimals.duniaops.com/privacy-policy?lang=fr).
+Sur iOS 1.5.0, StoreKit vérifie les achats sur l’appareil. La livraison des histoires et narrations protégées transmet aussi une preuve d’achat à notre service pour une vérification indépendante auprès d’Apple. Le service traite les identifiants d’installation, le chapitre et la langue demandés, ainsi que les choix gratuits de lecture ou d’audio. Les rappels iOS restent locaux. Consultez la politique pour les différences entre plateformes, la conservation et la suppression. [Confidentialité](https://rockimals.duniaops.com/privacy-policy?lang=fr). L’étiquette de confidentialité App Store actuelle indique aussi des diagnostics liés à l’utilisateur. C’est une déclaration du développeur, pas un audit indépendant d’Apple.
 
-Vérifié le 17 octobre 2026 avec la fiche publique iOS 1.5.0 et les sources de cette version. La version Android peut différer : consultez sa fiche et les libellés de l’application installée.
+Accès et narration vérifiés le 11 décembre 2026 avec iOS 1.5.9 public, paru le 8 décembre, et la description Google Play actuelle. La version Android installée n’a pas été vérifiée indépendamment : consultez votre application et votre offre en magasin. Les anciens contrôles du parcours restent historiques ; ce n’est pas un nouveau test sur appareil physique.
 
 ## Sources
 
-- [Rockimals sur l’App Store britannique](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — Produit et version vérifiés le 17 octobre 2026.
-- [Politique de confidentialité Rockimals](https://rockimals.duniaops.com/privacy-policy?lang=fr) — Produit et version vérifiés le 17 octobre 2026.
-- [Assistance Rockimals](https://rockimals.duniaops.com/support?lang=fr) — Produit et version vérifiés le 17 octobre 2026.
+- [Rockimals sur l’App Store britannique](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
+- [Politique de confidentialité Rockimals](https://rockimals.duniaops.com/privacy-policy?lang=fr)
+- [Assistance Rockimals](https://rockimals.duniaops.com/support?lang=fr)

@@ -3,10 +3,10 @@ translationKey: "rockimals-unlock-stories"
 locale: "de"
 slug: "rockimals-geschichten-freischalten"
 title: "Wie schaltet man Rockimals-Geschichten frei? Kapitel und Fortschritt"
-description: "Öffne Kapitel auf dem Radar und lies sie in der Bibliothek erneut. Erfahre mehr über 10 kostenlose Kapitel, den täglichen Fortschritt und Erzählungen."
+description: "Öffne Kapitel auf dem Radar und lies sie in der Bibliothek erneut. Erfahre mehr über 3 kostenlose Kapitel, den täglichen Fortschritt und Erzählungen."
 category: "stories-activities"
 published: "2026-10-09T13:45:42Z"
-updated: "2026-10-17T19:19:52Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-unlock-stories/cover.jpg"
 imageAlt: "Gezeichnetes offenes Buch zwischen Maus Niko und Hase Tavi; kein echter App-Bildschirm"
@@ -18,10 +18,10 @@ cta:
   id: "app-store"
   label: "Rockimals im App-Store ansehen"
 productGuide: true
-reviewedAppVersion: "1.5.0"
+reviewedAppVersion: "1.5.9"
 ---
 
-Um eine Rockimals-Geschichte freizuschalten, öffne den **Radar**, tippe auf einen Tierfreund, der gerade zu Besuch ist, und gehe zu seinem verfügbaren Kapitel. Wähle insgesamt 10 kostenlose Kapitel, höchstens 3 neue pro Tag. Diese kostenlosen Kapitel bleiben zum Wiederlesen verfügbar. Für alle Zugänge, auch Plus, gilt höchstens ein neues Kapitel pro Tier und Tag: Lies das aktuelle Kapitel zu Ende und triff den Freund an einem späteren Tag erneut auf dem Radar.
+Um eine Rockimals-Geschichte freizuschalten, öffne den **Radar**, tippe auf einen Tierfreund, der gerade zu Besuch ist, und gehe zu seinem verfügbaren Kapitel. Radar, Tierwissen und das Folgen von Tieren sind kostenlos. Öffne bis zu drei Kapitel kostenlos und lies sie jederzeit erneut. Ab deinem ersten Spiel kannst du drei Tage kostenlos spielen.
 
 ## 1. Einen Freund auf dem Radar treffen
 
@@ -37,19 +37,19 @@ Das erste Kapitel jedes Helden und heruntergeladene Kapitel lassen sich bei best
 
 ## 3. In der Geschichtenbibliothek weiterlesen
 
-In der **Geschichtenbibliothek** findest du bereits geöffnete Kapitel. Ein gesperrtes nächstes Kapitel bedeutet nicht automatisch, dass ein Kauf nötig ist: Prüfe zuerst, ob du den passenden Freund wieder auf dem Radar treffen musst. Auch wenn das kostenlose neue Kapitel für heute schon geöffnet wurde, kannst du bestehende Kapitel erneut lesen.
+Kehre in der Geschichtenbibliothek zu geöffneten Kapiteln zurück. Für das nächste Kapitel brauchst du weiterhin den passenden Zugang, musst das aktuelle beenden und das Tier an einem späteren geeigneten Tag auf dem Radar treffen.
 
 Eine kleine Familienidee: Lest ein Kapitel, überlegt gemeinsam, was als Nächstes passieren könnte, und sucht die Geschichte später in der Bibliothek wieder.
 
-## Kostenloser Zugang und Rockimals Plus
+## Plus und Vollzugang
 
-Solange Rockimals Plus aktiv ist, umfasst es die veröffentlichte Geschichtenbibliothek und verfügbare englische/türkische Erzählungen, Erdschild ohne Zeitlimit, alle 12 Entdeckungsmissionen, vier weitere Spiele und Tagebuchdekorationen. Die tägliche Kapitelregel gilt weiterhin.
+Das monatliche oder jährliche Plus-Abo umfasst während der Laufzeit die ersten 40 Kapitel, die verfügbaren Hörfassungen, die Spiele und Entdeckungsmissionen des Startkatalogs sowie Extras für das Logbuch. Mit einem einmaligen Kauf erhältst du Vollzugang zu allen aktuellen und künftigen Rockimals-Inhalte, auch auf separat verkaufte Pakete ab ihrer Veröffentlichung. In jedem Tarif entdeckst du das nächste Kapitel, wenn du das aktuelle beendet hast und das Tier an einem späteren Tag auf dem Radar wiedertriffst.
 
-Höre die Abenteuer auf Englisch oder Türkisch. Jede neue Installation darf ein kostenloses Hörkapitel wählen; das ist unabhängig von den 10 kostenlosen Lesekapiteln. Lade die Erzählung mit Internetverbindung herunter. Gespeicherte Audiodateien lassen sich bei bestehender Berechtigung offline anhören.
+Pro Installation kannst du eines der kostenlos geöffneten Kapitel in den verfügbaren Sprachen anhören. Geschichten gibt es in acht Textsprachen. Die Erzählungen sind auf Deutsch, Englisch, Türkisch, Französisch, Spanisch und Japanisch verfügbar. Für Koreanisch und vereinfachtes Chinesisch gibt es eine englische Höroption, aber keine Erzählung in der jeweiligen Sprache. Lade die Audiodateien vor dem Offline-Hören herunter. Das ist ein ausgewähltes kostenloses Kapitel über alle Hörsprachen hinweg, kein zusätzliches Kapitel pro Sprache.
 
-Am 17. Oktober 2026 mit dem öffentlichen iOS-1.5.0-Storeeintrag und den Veröffentlichungsquellen geprüft. Die Android-Version kann abweichen. Beachte den Storeeintrag und die Bezeichnungen deiner installierten App.
+Zugang und Hörfassungen wurden am 11. Dezember 2026 mit dem öffentlichen iOS 1.5.9 vom 8. Dezember und der aktuellen Google-Play-Beschreibung verglichen. Die installierte Android-Version wurde nicht unabhängig festgestellt; prüfe deine App und dein Store-Angebot. Frühere Ablaufprüfungen bleiben historische Aufzeichnungen, kein neuer Test an einem echten Gerät.
 
 ## Quellen
 
-- [Rockimals im britischen App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — Produkt und Version am 17. Oktober 2026 geprüft.
+- [Rockimals im britischen App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
 - [Hilfe](https://rockimals.duniaops.com/support?lang=de)

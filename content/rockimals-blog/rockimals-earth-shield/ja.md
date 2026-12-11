@@ -3,10 +3,10 @@ translationKey: "rockimals-earth-shield"
 locale: "ja"
 slug: "rockimals-chikyu-shield-asobikata"
 title: "Rockimalsの地球シールドの遊び方"
-description: "地球シールドで宇宙の岩から動物を助ける方法、結果画面の見方、毎日使える無料プレイ時間を家族向けに紹介します。"
+description: "地球シールドの操作、無料で遊べる期間、有料の利用権を親子向けに説明します。"
 category: "discover-game"
 published: "2026-11-02T10:29:13Z"
-updated: "2026-11-02T10:29:13Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-earth-shield/cover-v2.jpg"
 imageAlt: "RockimalsのゾウBoboと恐竜Cikoが、描かれた地球と光るシールドのそばにいるイラスト。ゲーム画面ではありません"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Rockimalsで地球シールドを遊ぶ"
 productGuide: true
-reviewedAppVersion: "1.5.6"
+reviewedAppVersion: "1.5.9"
 ---
 
 **地球シールドは、地球の近くで宇宙の動物を助けるゲームです。** 近づいてくる宇宙の岩が光るシールドに届く前にタップしましょう。岩がこわれると動物が助かり、地球に安全に到着します。これは*ゲームの物語*であり、実際の小惑星が地球に衝突するという警報ではありません。
@@ -34,14 +34,16 @@ reviewedAppVersion: "1.5.6"
 
 ## 無料で遊べる時間
 
-地球シールドには、**毎日3分間の無料の実プレイ時間**があります。一時停止中やチュートリアル中は、その時間を消費しません。その日の時間を使い切ると結果画面が表示され、次の現地暦日に新しい無料時間が使えます。有効な**Rockimals Plus**では地球シールドを時間制限なく遊べます。購入画面は保護者向けのゲートの先にあります。契約前に、ご利用のストアで条件を確認してください。
+ゲームの無料期間は初めて遊んだ時点から3日間です。毎日3分の枠が更新される仕組みではなく、自動で有料契約に切り替わることもありません。その後のゲーム利用には、適切な有料の利用権が必要です。
+
+月額または年額のPlusでは、有効期間中、最初の40話、対応言語の朗読、初期カタログのゲームと発見ミッション、日記の追加アイテムが楽しめます。 フルアクセスは一度の購入で、別売りパックも含め、現在と今後公開されるすべてのRockimalsのコンテンツを楽しめます。どのプランでも、次のお話を見つけるには、今のお話を読み終えてから別の日にレーダーで同じ動物に会ってください。
 
 Rockimalsの宇宙の動物には実際の地球近傍天体のデータを使い、オフラインではサンプルデータも使います。タップ、シールドのエネルギーや救出は創作上の遊びです。特定の小惑星の進路や現実の地球防衛を再現していません。RockimalsはNASAとは無関係の独立したアプリです。
 
-**バージョンについて：** 2026年11月2日に1.5.6の公開用ソースでゲームへの入口、操作、初回練習、無料時間を確認しました。同日、英国App Storeでは1.5.6を確認できましたが、Google Playの公開ページではAndroid版の正確な番号を独立して確認できませんでした。画面が違う場合は、お手元のアプリの表示に従ってください。
+利用権と音声は2026年12月11日に、12月8日公開のiOS 1.5.9と現在のGoogle Play説明で確認しました。インストール済みAndroidのバージョンは独立して確認していません。実際のアプリとストアの条件を確認してください。以前の画面手順の確認は過去の記録で、新しい実機テストではありません。
 
 ## 参考情報
 
-- [App StoreのRockimals](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — iOS版とゲームの説明。
-- [Google PlayのRockimals](https://play.google.com/store/apps/details?id=com.duniaops.rockimals) — Android版の公開ページ。
-- [Rockimalsサポート](https://rockimals.duniaops.com/support?lang=ja) — ヘルプと利用条件。
+- [App StoreのRockimals](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
+- [Google PlayのRockimals](https://play.google.com/store/apps/details?id=com.duniaops.rockimals)
+- [Rockimalsサポート](https://rockimals.duniaops.com/support?lang=ja)

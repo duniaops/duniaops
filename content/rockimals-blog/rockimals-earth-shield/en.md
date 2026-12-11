@@ -3,10 +3,10 @@ translationKey: "rockimals-earth-shield"
 locale: "en"
 slug: "how-to-play-rockimals-earth-shield"
 title: "How to Play Earth Shield in Rockimals"
-description: "Find Earth Shield, rescue space animals from incoming rocks, understand the score and use the daily free play time in this gentle family guide."
+description: "Learn the Earth Shield controls, free-play period and paid access options in this family guide."
 category: "discover-game"
 published: "2026-11-02T10:29:13Z"
-updated: "2026-11-02T10:29:13Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-earth-shield/cover-v2.jpg"
 imageAlt: "Rockimals game characters Bobo the elephant and Ciko the dinosaur beside an illustrated Earth and glowing shield; not a game screenshot"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Try Earth Shield in Rockimals"
 productGuide: true
-reviewedAppVersion: "1.5.6"
+reviewedAppVersion: "1.5.9"
 ---
 
 **Earth Shield is a quick, gentle game about rescuing space animals near Earth.** Tap an incoming space rock before it reaches the glowing shield. Breaking the rock frees its animal friend, who arrives safely on Earth. The shield is a *game story*, not a warning that a real asteroid is heading for Earth.
@@ -34,14 +34,16 @@ As you guide more visitors clear, levels and helper powers appear. **Freeze** is
 
 ## How much can you play for free?
 
-Earth Shield includes **3 minutes of free active play each day**. Pausing or viewing the tutorial does not use that active-play counter. When today's allowance is used, the game shows a summary; a fresh daily allowance is available on the next local day. An active **Rockimals Plus** subscription includes unlimited Earth Shield play. Purchase options are shown to adults behind the parent gate; check the terms in your own app store before choosing a plan.
+Free play lasts three days from your first game; this is not a new three-minute allowance each day. It does not turn into a paid subscription automatically. After the free period, playing requires the applicable paid access.
+
+A monthly or annual Plus subscription includes the original 40 chapters, available narration, the launch games and Discovery missions, and journal extras while active. Full Access is a one-time purchase that includes all current and future Rockimals content, including separately sold packs as they are released. With any plan, finish a chapter and meet that animal again on Radar on a later day to discover the next one.
 
 Rockimals uses real near-Earth visitor data for its space animals, with sample data when offline. The tapping, shield energy, powers and rescues are playful fiction, not a simulation of a particular asteroid's real path or of how scientists defend Earth. Rockimals is independent and is not affiliated with or endorsed by NASA.
 
-**Version note:** The Games entry, gameplay, first-play tutorial and daily allowance were checked against Rockimals 1.5.6 release source on 2 November 2026. The UK App Store listed 1.5.6 that day; the public Google Play listing did not expose an independently verifiable Android version. If your installed screen differs, follow the labels shown in your app.
+Access and narration checked on 11 December 2026 against public iOS 1.5.9 (released 8 December) and the current Google Play description. The installed Android version was not independently established; check your app and store offer. Earlier screen-flow reviews are historical, not a new physical-device test.
 
 ## Sources
 
-- [Rockimals on the App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — public iOS version and game description.
-- [Rockimals on Google Play](https://play.google.com/store/apps/details?id=com.duniaops.rockimals) — public Android listing.
-- [Rockimals support](https://rockimals.duniaops.com/support?lang=en) — current help and access information.
+- [Rockimals on the App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
+- [Rockimals on Google Play](https://play.google.com/store/apps/details?id=com.duniaops.rockimals)
+- [Rockimals support](https://rockimals.duniaops.com/support?lang=en)

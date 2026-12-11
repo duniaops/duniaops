@@ -1,5 +1,7 @@
 # Seslendirme dilleri — 7 Aralık 2026 bakım incelemesi
 
+**11 December update:** This is a historical preparation record. [The 1.5.9 maintenance review](product-access-maintenance-2026-12-11.md) and [topic 19 revalidation](asteroid-speed-for-kids-review-2026-12-11.md) now govern current product access.
+
 ## Kapsam ve kanıt
 
 `rockimals-free-vs-plus` ve `rockimals-getting-started` rehberlerinin EN/TR/JA/KO/zh-Hans/FR/DE/ES sürümleri: toplam 16 mevcut yazı. Bu bir içerik bakım çalışmasıdır; yeni haftalık konu veya yeni yayın değildir. Değişiklikler yereldir; bu kayıt commit, push veya deploy gerçekleştiğini söylemez.

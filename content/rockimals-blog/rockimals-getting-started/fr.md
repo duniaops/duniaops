@@ -6,7 +6,7 @@ title: "Comment jouer à Rockimals : rencontrez votre premier visiteur spatial"
 description: "Ouvrez le Radar, rencontrez un véritable objet proche de la Terre, consultez ses informations et commencez votre première histoire dans Rockimals."
 category: "discover-game"
 published: "2026-09-22T19:39:00Z"
-updated: "2026-12-07T10:54:57Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-getting-started/cover.jpg"
 imageAlt: "Niko et Enoli autour des cercles d’un Radar simplifié dans l’espace de Rockimals"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Télécharger gratuitement Rockimals sur l’App Store"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 Pour jouer à Rockimals, commencez sur le **Radar**. Touchez l’un des visiteurs qui entourent la Terre, lisez sa fiche, puis ouvrez l’histoire disponible. Ce parcours très court présente l’idée centrale de l’application : de véritables données sur les objets géocroiseurs deviennent une rencontre avec un animal sympathique, tandis que le personnage et son histoire restent imaginaires.
@@ -45,17 +45,17 @@ Avant de continuer, posez une seule question : « Ce visiteur est-il plus petit,
 
 Lorsqu’un nouveau chapitre est disponible, poursuivez vers son histoire illustrée depuis la fiche du visiteur. Rockimals compte huit héros récurrents, chacun avec une aventure en cinq chapitres. Un chapitre déverrouillé reste dans la **Bibliothèque d’histoires**, afin de pouvoir le relire plus tard.
 
-Choisissez 10 chapitres gratuits au total, avec au maximum 3 nouveaux chapitres par jour. Ces chapitres gratuits restent disponibles pour être relus. Tous les accès, y compris Plus, permettent de découvrir au plus un nouveau chapitre par animal et par jour : terminez le chapitre actuel, puis retrouvez cet ami sur le Radar un autre jour.
+Le radar, les fiches des animaux et leur suivi sont gratuits. Vous pouvez ouvrir jusqu’à trois chapitres gratuitement et les relire quand vous voulez. Le jeu est gratuit pendant trois jours à partir de votre première partie.
 
-Pendant sa période de validité, Rockimals Plus comprend la bibliothèque publiée et les narrations disponibles dans les six langues prises en charge, Bouclier terrestre sans limite de temps, les 12 missions de découverte, quatre jeux supplémentaires et les décorations du carnet. La progression quotidienne reste applicable.
+L’abonnement Plus mensuel ou annuel donne accès, pendant sa durée, aux 40 premiers chapitres, aux narrations disponibles, aux jeux et missions de découverte du catalogue de lancement et aux bonus du journal. L’Accès intégral, un achat unique, donne accès à tous les contenus Rockimals actuels et à venir, y compris les packs vendus séparément dès leur sortie. Avec chaque formule, terminez votre chapitre et retrouvez le même animal sur le radar un autre jour pour découvrir la suite.
 
-Pour chaque nouvelle installation, choisir **un seul chapitre audio gratuit au total, toutes langues de narration confondues**, et non un par langue. La narration est proposée **en anglais, turc, allemand, français, espagnol et japonais**. Le coréen et le chinois simplifié disposent d’une option d’écoute en anglais, sans narration dans ces deux langues. Ce droit est distinct des 10 chapitres gratuits à lire et ne se renouvelle pas chaque jour. Les autres chapitres audio nécessitent Rockimals Plus. Téléchargez la narration avec une connexion, puis écoutez les fichiers téléchargés hors ligne lorsque vos droits le permettent.
+Pour chaque installation, tu peux écouter la narration de l’un des chapitres ouverts gratuitement, dans les langues disponibles. Les histoires se lisent en huit langues. La narration est disponible en français, anglais, turc, allemand, espagnol et japonais. Pour le coréen et le chinois simplifié, une option d’écoute en anglais est proposée ; il n’y a pas de narration dans ces deux langues. Télécharge les fichiers audio avant de les écouter hors ligne. Il s’agit d’un seul chapitre gratuit choisi, toutes langues confondues, et non d’un chapitre supplémentaire par langue.
 
 Si vous retrouvez le même héros, consultez la Bibliothèque d’histoires pour voir les chapitres déjà ouverts. C’est le moyen le plus simple pour un adulte et un enfant de reprendre là où ils s’étaient arrêtés.
 
 ## 4. Choisissez une seule activité pour continuer
 
-Gardez la première séance courte : essayez Bouclier terrestre, gratuit 3 minutes par jour, ou comparez deux visiteurs sur le Radar. Plus actif inclut Bouclier terrestre sans limite de temps.
+Le jeu est gratuit pendant trois jours à partir de votre première partie. Il ne s’agit pas de trois minutes renouvelées chaque jour et aucune conversion automatique en abonnement payant n’a lieu. Ensuite, il faut disposer de l’accès payant adapté pour jouer.
 
 Essayez cette comparaison :
 
@@ -68,7 +68,7 @@ La question scientifique reste ainsi liée à un élément visible dans l’appl
 
 ## Une note pour les adultes
 
-Rockimals est téléchargeable gratuitement sur la fiche britannique vérifiée de l’App Store. L’option Plus n’est proposée qu’après le contrôle destiné aux adultes. La fiche indique que l’application ne contient ni publicité ni compte enfant. Elle traite néanmoins certaines données techniques limitées pour fournir et protéger le service : « sans compte » ne veut donc pas dire qu’aucune donnée n’est jamais traitée. La [politique de confidentialité de Rockimals](https://rockimals.duniaops.com/privacy-policy) détaille les catégories actuelles.
+Les achats sont réservés aux adultes derrière le contrôle parental. Plus mensuel ou annuel se renouvelle automatiquement et se gère ou s’annule dans le compte du magasin. L’Accès intégral est un achat unique sans renouvellement d’abonnement. Vérifiez les conditions et, si un droit manque, utilisez la restauration des achats de l’application avec le compte concerné. Supprimer l’application ne résilie pas un abonnement.
 
 Rockimals est classé **4+** sur l’App Store. Ce guide s’adresse surtout aux adultes qui explorent avec des enfants de 3 à 10 ans. Ce choix éditorial ne remplace pas la classification du magasin et ne promet pas que tous les enfants utiliseront l’application de la même manière. Les plus jeunes peuvent explorer avec un parent.
 
@@ -76,12 +76,12 @@ Rockimals utilise des données NASA/JPL sur les objets proches de la Terre, mais
 
 ## Si votre écran est différent
 
-Vérifié le 17 octobre 2026 avec la fiche publique iOS 1.5.0 et les sources de cette version. La version Android peut différer : consultez sa fiche et les libellés de l’application installée.
+Accès et narration vérifiés le 11 décembre 2026 avec iOS 1.5.9 public, paru le 8 décembre, et la description Google Play actuelle. La version Android installée n’a pas été vérifiée indépendamment : consultez votre application et votre offre en magasin. Les anciens contrôles du parcours restent historiques ; ce n’est pas un nouveau test sur appareil physique.
 
-Les informations audio ont été actualisées le 7 décembre 2026 avec la fiche publique iOS 1.5.8 et la description Google Play actuelle. Le contrôle initial du parcours ci-dessus date du 17 octobre ; suivez les libellés de votre application. Le chapitre audio gratuit est unique, toutes langues confondues.
+La première aventure de chacun de nos huit amis de l’espace prend vie ! Regarde les premiers chapitres auxquels tu as accès en audio ou tourne les pages à ton rythme. Ne supposez pas que l’animation du premier chapitre fonctionnera hors ligne parce que ses images ou sa narration sont téléchargées. Testez le chapitre et son mode de lecture sur votre appareil avant le départ.
 
 ## Sources
 
-- [Rockimals sur l’App Store britannique](https://apps.apple.com/gb/app/rockimals/id6792505608) — Produit et version vérifiés le 17 octobre 2026.
-- [Centre NASA/JPL d’étude des objets proches de la Terre : passages rapprochés](https://cneos.jpl.nasa.gov/ca/) — désignations et mesures de passage ; consulté le 22 septembre 2026.
-- [Politique de confidentialité de Rockimals](https://rockimals.duniaops.com/privacy-policy) — Produit et version vérifiés le 17 octobre 2026.
+- [Rockimals sur l’App Store britannique](https://apps.apple.com/gb/app/rockimals/id6792505608)
+- [Centre NASA/JPL d’étude des objets proches de la Terre : passages rapprochés](https://cneos.jpl.nasa.gov/ca/)
+- [Politique de confidentialité de Rockimals](https://rockimals.duniaops.com/privacy-policy)

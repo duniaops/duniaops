@@ -1,5 +1,7 @@
 # Topic 19 — how fast do asteroids travel?
 
+**11 December 2026 access maintenance:** [Current product evidence](product-reference-2026-12-11.json) and [maintenance review](product-access-maintenance-2026-12-11.md) supersede older access/narration claims below. Historical screen and publication records remain historical. Topic 19 stays draft for the conditional 14 December window; no deployment is authorized now.
+
 **Decision: NEW, 7 December 2026, Europe/London.** Prepare one eight-language draft package for the 14 December conditional publication window. Topic 34 already used this week's new-topic slot. The user authorized fixing old narration information, reviewing available measurement evidence and preparing the next topic; this work does not publish a second topic this week. Keep all new sources draft with 2099 placeholder dates.
 
 ## Selection and overlap
@@ -38,3 +40,11 @@ Use specs 033/034 and the existing weekly automation. At later programme reviews
 ## Preparation outcome, 7 December
 
 Eight source drafts, the topic-owned cover and localized overlay labels are complete. The [dated review](asteroid-speed-for-kids-review-2026-12-07.md) records 65 passing tests, 72 phone-emulation checks, 112 successful link requests and the isolated future-publication simulation. Actual production remains 13 topics / 104 articles; all eight sources remain draft. At preparation sign-off, Git delivery, deployment and the later Monday gates had not been carried out. The subsequent owner instruction authorizes commit/push with `[skip netlify]`; it preserves all eight drafts and does not authorize deployment now. No independent native-speaker, physical-device or owner-cover approval is implied.
+
+## Product gate resolution,11 December
+
+The [updated review](asteroid-speed-for-kids-review-2026-12-11.md) records public iOS 1.5.9 / current Play evidence, six maintained existing guides and the repaired linked support/landing copy. The earlier1.5.8 access blocker is resolved locally. 67 tests, 216 phone-width cases and 189 link checks pass. All eight new articles remain draft, with the original cover/units/science content retained. Authorized commit/push and the actual Monday gates remain outstanding; no deploy now.
+
+## Later Git/maintenance release authorization,11 December
+
+The owner subsequently approved commit/push and deployment of the existing-site corrections. [The release decision](product-access-maintenance-release-2026-12-11.md) governs that delivery. It does not authorize publishing topic19 now: the eight2099 drafts and the14 December conditional target remain unchanged.

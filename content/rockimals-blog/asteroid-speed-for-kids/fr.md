@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Découvrir Rockimals sur l’App Store"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 Il n’existe pas une vitesse commune à tous les astéroïdes. Avant de comparer deux nombres, demandez : **quelle distance, pendant quelle durée et par rapport à quoi ?** Un grand nombre sans unité ne permet pas de savoir quel visiteur est le plus rapide.
@@ -57,7 +57,7 @@ L’animal et l’histoire sont fictifs, à côté d’informations réelles sé
 
 Gardez ensemble distance, durée et référence : un nombre devient plus utile quand on sait ce qu’il décrit.
 
-**Vérification produit :** fiche publique iOS 1.5.8 et descriptions des boutiques consultées le 7 décembre 2026. La version Android installée n’a pas été établie. Flèche et sablier sont des symboles éditoriaux, pas des commandes de l’application ni des vitesses mesurées.
+Accès au produit vérifié le 11 décembre 2026 avec iOS 1.5.9 public et la description Google Play actuelle. Version Android installée non vérifiée. Les symboles de couverture et l’animation ne sont pas une échelle scientifique de vitesse.
 
 ## Sources pour les adultes
 

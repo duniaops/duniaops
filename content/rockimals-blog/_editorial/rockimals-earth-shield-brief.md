@@ -1,5 +1,7 @@
 # Topic 06 editorial brief — Earth Shield
 
+**11 December 2026 access maintenance:** [Current product evidence](product-reference-2026-12-11.json) and [maintenance review](product-access-maintenance-2026-12-11.md) supersede older access/narration claims below. Historical screen and publication records remain historical. Topic 19 stays draft for the conditional 14 December window; no deployment is authorized now.
+
 - **Prepared:** 26 October 2026, Europe/London.
 - **Queue:** week 8 in `docs/rockimals-blog-plani-2026-09-22.md`; next intended Monday window is 2 November 2026 at 10:00 Europe/London. Topic 17 was published on 26 October, so this topic stays private this week.
 - **Package:** `rockimals-earth-shield`, eight complete locale sources (`en`, `tr`, `ja`, `ko`, `zh-Hans`, `fr`, `de`, `es`), `category: discover-game`, `productGuide: true`, `reviewedAppVersion: 1.5.4`. All eight sources are `draft: true` with a 2099 placeholder publication time. The placeholder must be replaced with one real time on publication day.

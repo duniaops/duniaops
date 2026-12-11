@@ -3,10 +3,10 @@ translationKey: "rockimals-earth-shield"
 locale: "tr"
 slug: "rockimals-dunya-kalkani-nasil-oynanir"
 title: "Rockimals Dünya Kalkanı Nasıl Oynanır?"
-description: "Dünya Kalkanı'nı bulun, uzay hayvanlarını gelen taşlardan kurtarın, oyun özetini okuyun ve günlük ücretsiz süreyi öğrenin."
+description: "Dünya Kalkanı’nın oyun adımlarını, ücretsiz oyun süresini ve ücretli erişim seçeneklerini ailece öğrenin."
 category: "discover-game"
 published: "2026-11-02T10:29:13Z"
-updated: "2026-11-02T10:29:13Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-earth-shield/cover-v2.jpg"
 imageAlt: "Rockimals oyunundaki fil Bobo ve dinozor Ciko, çizilmiş Dünya ve ışıklı kalkanın yanında; oyun ekranı değil"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Rockimals'ta Dünya Kalkanı'nı dene"
 productGuide: true
-reviewedAppVersion: "1.5.6"
+reviewedAppVersion: "1.5.9"
 ---
 
 **Dünya Kalkanı, uzay hayvanlarını Dünya yakınında kurtardığınız kısa ve sakin bir oyundur.** Gelen uzay taşına, ışıklı kalkana ulaşmadan önce dokunun. Taş parçalanınca içindeki hayvan kurtulur ve Dünya'ya güvenle ulaşır. Kalkan bir *oyun kurgusudur*; gerçek bir asteroitin Dünya'ya çarpacağına dair uyarı değildir.
@@ -34,14 +34,16 @@ Daha fazla ziyaretçiye yardım ettikçe seviyeler ve yardımcı güçler açıl
 
 ## Ücretsiz ne kadar oynanabilir?
 
-Dünya Kalkanı'nda **her gün 3 dakika ücretsiz aktif oyun süresi** vardır. Oyunu duraklatmak veya eğitimi izlemek aktif oyun sayacını kullanmaz. Günlük süre bitince oyun bir özet gösterir; sonraki yerel takvim gününde yeni ücretsiz süre açılır. Etkin **Rockimals Plus** aboneliği sınırsız Dünya Kalkanı oyunu sağlar. Satın alma seçenekleri yetişkinlere ebeveyn kapısının arkasında gösterilir; planı seçmeden önce kendi mağazanızdaki koşulları inceleyin.
+Ücretsiz oyun süresi ilk oyununuzdan itibaren üç gündür; her gün yenilenen üç dakikalık bir hak değildir. Kendiliğinden ücretli aboneliğe dönüşmez. Bu dönemden sonra oyun için uygun ücretli erişim gerekir.
+
+Aylık veya yıllık Plus aboneliği, geçerli olduğu sürece ilk 40 bölümü, mevcut sesli anlatımları, başlangıç kataloğundaki oyunları ve Keşif görevlerini, ayrıca günlük süslemelerini kapsar. Tam Erişim, tek ödemeyle mevcut ve gelecekteki tüm Rockimals içeriklerini kapsar. Ayrı satılan paketler de yayımlandıkça dahil olur. Her planda sonraki bölümü keşfetmek için mevcut bölümü bitirin ve başka bir gün aynı hayvanla Radar’da buluşun.
 
 Rockimals uzay hayvanları için Dünya'ya yakın gerçek ziyaretçi verilerinden, çevrimdışıyken de örnek verilerden yararlanır. Dokunma, kalkan enerjisi, güçler ve kurtarmalar oyunun kurgusudur; belirli bir asteroitin gerçek rotasını veya bilim insanlarının Dünya'yı koruma yöntemini canlandırmaz. Rockimals bağımsızdır; NASA ile bağlantılı değildir ve NASA tarafından onaylanmamıştır.
 
-**Sürüm notu:** Oyunlar girişi, oynanış, ilk oyun eğitimi ve günlük süre 2 Kasım 2026’da Rockimals 1.5.6 yayın kaynağıyla karşılaştırıldı. O gün Birleşik Krallık App Store’da 1.5.6 görünüyordu; Google Play’in herkese açık sayfasından Android sürümü bağımsız olarak doğrulanamadı. Yüklü uygulamanızdaki ekran farklıysa orada gördüğünüz etiketleri izleyin.
+Erişim ve ses bilgisi 11 Aralık 2026’da, 8 Aralık’ta yayımlanan herkese açık iOS 1.5.9 ve güncel Google Play açıklamasıyla kontrol edildi. Kurulu Android sürümü bağımsız doğrulanmadı; uygulamanızdaki ve mağazanızdaki teklifi kontrol edin. Önceki ekran akışı incelemeleri tarihsel kayıttır; yeni fiziksel cihaz testi değildir.
 
 ## Kaynaklar
 
-- [App Store'da Rockimals](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — iOS sürümü ve oyun açıklaması.
-- [Google Play'de Rockimals](https://play.google.com/store/apps/details?id=com.duniaops.rockimals) — Android mağaza sayfası.
-- [Rockimals destek](https://rockimals.duniaops.com/support?lang=tr) — güncel yardım ve erişim bilgileri.
+- [App Store'da Rockimals](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
+- [Google Play'de Rockimals](https://play.google.com/store/apps/details?id=com.duniaops.rockimals)
+- [Rockimals destek](https://rockimals.duniaops.com/support?lang=tr)

@@ -1,7 +1,7 @@
 {
   "topicId": "19",
   "translationKey": "asteroid-speed-for-kids",
-  "reviewDate": "2026-12-07",
+  "reviewDate": "2026-12-11",
   "sources": [
     {
       "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
@@ -17,7 +17,11 @@
     },
     {
       "url": "https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608",
-      "claim": "Public iOS 1.5.8; product description reviewed independently of current development source"
+      "claim": "Public iOS 1.5.9 released 8 December; access re-reviewed on 11 December, independently of development source."
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.duniaops.rockimals&hl=en_GB&gl=GB",
+      "claim": "Current text describes the same three chapters, three-day free game period and Plus/Full Access model. Installed Android version unverified."
     }
   ],
   "output": {
@@ -91,56 +95,56 @@
     {
       "locale": "en",
       "path": "content/rockimals-blog/asteroid-speed-for-kids/en.md",
-      "sha256": "390376098da628714c33c6de9ab94fc0f2cc5d4925622d432cde508d2f8d4b2e",
+      "sha256": "ff6828173e1d2dbf2dc067a69e1971ea668172dd2546078a1a1302df8de4cd56",
       "slug": "how-fast-do-asteroids-travel",
       "draft": true
     },
     {
       "locale": "tr",
       "path": "content/rockimals-blog/asteroid-speed-for-kids/tr.md",
-      "sha256": "c8a1b2cc2025003f0cb2a3c35040ca5a2458f48e1b1c0cecea61c5a3fc609df2",
+      "sha256": "9712bb575e80af90ac78780a73b6a0dc286167581953eea20f0955a736d6e557",
       "slug": "asteroitler-ne-kadar-hizli-gider",
       "draft": true
     },
     {
       "locale": "ja",
       "path": "content/rockimals-blog/asteroid-speed-for-kids/ja.md",
-      "sha256": "8ab2c59c6c6e2379590287da415219afa2ccb1ad23a5c6316322e2a88660f6a6",
+      "sha256": "0c82d7ee951c9f4d1cb1ca397446f1cf79161d473ac5894bf708af5fe4dbddd0",
       "slug": "shouwakusei-hayasa-tani",
       "draft": true
     },
     {
       "locale": "ko",
       "path": "content/rockimals-blog/asteroid-speed-for-kids/ko.md",
-      "sha256": "1f7355c6e16f0b17d2776425019d064e0bd0cb13529a3502f6bfde68f0fbe19d",
+      "sha256": "53d3f1b9134879a399b4ecefe7c0712f9108280913ea031ad446acd2ec731b0f",
       "slug": "sohaengseong-sokdo-danwi",
       "draft": true
     },
     {
       "locale": "zh-Hans",
       "path": "content/rockimals-blog/asteroid-speed-for-kids/zh-Hans.md",
-      "sha256": "08cbe8b8672e01b2a7e353d72a4c1b99a206913aee6de88e0bee765c90768183",
+      "sha256": "512b82b36b53dc8bf9b6ac4fbceddbb3917b39dec9bed608855581ea002928b9",
       "slug": "xiao-xing-xing-su-du-dan-wei",
       "draft": true
     },
     {
       "locale": "fr",
       "path": "content/rockimals-blog/asteroid-speed-for-kids/fr.md",
-      "sha256": "621fe8a71942f3ce0e00785afbfbc78e6c09f2da20156e33f0666ca10e344f3c",
+      "sha256": "06200b4c1bf43e6820c666308777bc6d242f36213fd500d88b65194fd8e47f0c",
       "slug": "vitesse-asteroides-enfants",
       "draft": true
     },
     {
       "locale": "de",
       "path": "content/rockimals-blog/asteroid-speed-for-kids/de.md",
-      "sha256": "8445967b25cc60cf856a3bb76ec05b50213e4597f5e6ff85462949669ae7d638",
+      "sha256": "f525dfc8eff1152d57f04300539e0a279b50db71e4f76b8c44d36c1c6ddd9af4",
       "slug": "wie-schnell-sind-asteroiden",
       "draft": true
     },
     {
       "locale": "es",
       "path": "content/rockimals-blog/asteroid-speed-for-kids/es.md",
-      "sha256": "cfa18e73236fd00bc1218437fb6955bf4b075bf549392b1b3be8f6a980c9a9c2",
+      "sha256": "151f9d190c5bfd95c306164e63a7090ecc40385f6d2e8fdd348231bb6179ec6b",
       "slug": "a-que-velocidad-viajan-asteroides",
       "draft": true
     }
@@ -161,7 +165,12 @@
   "reviewStatus": {
     "editorialLanguageReview": "Author review in all eight locales; no independent native-speaker sign-off",
     "physicalDeviceAcceptance": "not performed",
-    "browserReview": "PASS: 8 draft locales at 320/390/430 CSS px with touch, localized labels, table arithmetic and keyboard/touch language navigation; visual cover/table review in all 8 locales. Combined with 16 maintenance pages: 72 cases, 112 links HTTP 200. Phone emulation only.",
-    "reviewRecord": "content/rockimals-blog/_editorial/asteroid-speed-for-kids-review-2026-12-07.md"
+    "browserReview": "PASS 11 December: 8 draft locales × 320/390/430 CSS px, touch, localized labels, loaded cover, table arithmetic and keyboard/touch language menus. Part of 72-page/216-case reviewed flow; 189 links HTTP200. Emulation only.",
+    "reviewRecord": "content/rockimals-blog/_editorial/asteroid-speed-for-kids-review-2026-12-11.md"
+  },
+  "previousPreparation": {
+    "date": "2026-12-07",
+    "commit": "c30dacb",
+    "review": "asteroid-speed-for-kids-review-2026-12-07.md"
   }
 }

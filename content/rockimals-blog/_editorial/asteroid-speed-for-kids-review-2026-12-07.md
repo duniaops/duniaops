@@ -1,5 +1,7 @@
 # Topic 19 — preparation review, 7 December 2026
 
+**11 December update:** This is a historical preparation record. [The 1.5.9 maintenance review](product-access-maintenance-2026-12-11.md) and [topic 19 revalidation](asteroid-speed-for-kids-review-2026-12-11.md) now govern current product access.
+
 **Result: eight reviewed local drafts; not published or deployed.** Proposed window: **14 December 2026, Monday 10:00 Europe/London**, conditional on the weekly gates. Topic 34 is already this week's one new topic. This record does not claim Git synchronization or an unconditional future release.
 
 ## Content and evidence

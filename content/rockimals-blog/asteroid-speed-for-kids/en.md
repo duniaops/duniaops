@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Explore Rockimals on the App Store"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 There is no single speed that fits every asteroid. Before comparing two numbers, ask: **how far, in how much time, and relative to what?** A large number without a unit cannot answer which visitor is faster.
@@ -57,7 +57,7 @@ The animal and story are fiction alongside selected real visitor information. Ou
 
 Keep the three questions together: distance, time and reference. A number becomes more useful when you know what it describes.
 
-**Product check:** Public iOS 1.5.8 and store descriptions reviewed 7 December 2026. Android's installed version was not established. The cover's arrow and hourglass are editorial symbols, not app controls or measured speeds.
+Product access review: 11 December 2026; public iOS 1.5.9 and current Google Play description. Android’s installed version is unverified. The cover symbols and animation are not a scientific speed scale.
 
 ## Sources for grown-ups
 

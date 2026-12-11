@@ -1,5 +1,7 @@
 # Konu 01 brief — Rockimals nasıl oynanır?
 
+**11 December 2026 access maintenance:** [Current product evidence](product-reference-2026-12-11.json) and [maintenance review](product-access-maintenance-2026-12-11.md) supersede older access/narration claims below. Historical screen and publication records remain historical. Topic 19 stays draft for the conditional 14 December window; no deployment is authorized now.
+
 **7 Aralık 2026 ses bilgisi bakımı:** [Güncel altı ses dili, ücretsiz hak sınırı ve doğrulama kaydı](narration-languages-maintenance-2026-12-07.md). Aşağıdaki tarihli EN/TR ve iOS 1.5.0 açıklamaları tarihsel snapshot kapsamındadır; güncel ses bilgisi için yeni kayıt önceliklidir. 16 dil kaynağında orijinal yayın tarihleri ve kapaklar korundu; bütün ekran akışının yeniden doğrulandığı iddia edilmez.
 
 **17 Ekim 2026 güncellemesi:** Etkin ürün kaynağı `product-reference.json` içindeki iOS 1.5.0 kaydıdır. Ücretsiz okuma: toplam 10 bölüm, günde en fazla 3 yeni bölüm; her planda hayvan başına günde en fazla 1 yeni bölüm. Dünya Kalkanı günde 3 dakika; sesli anlatım EN/TR. 1.3.0/1.4.0 ve eski günlük haklara ilişkin aşağıdaki inceleme notları tarihsel kayıttır. Güncel görsel kökenleri `asset-manifest.json` ve `../../rockimals-landing/screenshots.json` içindedir.

@@ -3,10 +3,10 @@ translationKey: "rockimals-unlock-stories"
 locale: "tr"
 slug: "rockimals-hikayeleri-nasil-acilir"
 title: "Rockimals Hikâyeleri Nasıl Açılır? Günlük Bölüm ve İlerleme"
-description: "Radar’da bölüm açmayı, Hikâye kitaplığında yeniden okumayı, 10 ücretsiz bölüm hakkını, günlük ilerlemeyi ve sesli anlatımı öğrenin."
+description: "Radar’da bölüm açmayı, Hikâye kitaplığında yeniden okumayı, 3 ücretsiz bölüm hakkını, günlük ilerlemeyi ve sesli anlatımı öğrenin."
 category: "stories-activities"
 published: "2026-10-09T13:45:42Z"
-updated: "2026-10-17T19:19:52Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-unlock-stories/cover.jpg"
 imageAlt: "Fare Niko ile tavşan Tavi arasında açık kitap çizimi; gerçek uygulama ekranı değil"
@@ -18,10 +18,10 @@ cta:
   id: "app-store"
   label: "Rockimals'ı uygulama mağazanızda inceleyin"
 productGuide: true
-reviewedAppVersion: "1.5.0"
+reviewedAppVersion: "1.5.9"
 ---
 
-Rockimals'ta hikâye açmak için **Radar**'a gidin, ziyaret eden bir hayvan arkadaşına dokunun ve açılabilen bölümüne geçin. Toplam 10 ücretsiz hikâye bölümü seçebilirsiniz; günde en fazla 3 yeni bölüm açılır. Bu ücretsiz bölümler tekrar okumak için sizde kalır. Plus dahil bütün planlarda her hayvan için günde en fazla bir yeni bölüm keşfedilir: mevcut bölümü bitirin, ardından o dostla sonraki bir gün Radar’da yeniden tanışın.
+Rockimals'ta hikâye açmak için **Radar**'a gidin, ziyaret eden bir hayvan arkadaşına dokunun ve açılabilen bölümüne geçin. Radar, hayvan bilgileri ve hayvanları takip etmek ücretsizdir. Toplam üç hikâye bölümünü ücretsiz açabilir ve açtığınız bölümleri tekrar okuyabilirsiniz. İlk oyununuzla birlikte üç günlük ücretsiz oyun süreniz başlar.
 
 ## 1. Radar'da bir kahramanla tanışın
 
@@ -37,19 +37,19 @@ Her kahramanın ilk bölümü ve indirilmiş bölümler, erişim hakkınız vars
 
 ## 3. Açtığınız bölümü kitaplıkta bulun
 
-Daha önce açtığınız bölüme dönmek için **Hikâye kitaplığını** kullanın. Kilitli görünen yeni bölüm, tek başına eksik satın alma anlamına gelmez: ilgili kahramanla Radar'da karşılaşmanız gerekir. Günlük ücretsiz yeni bölüm hakkınız dolsa da açılmış bölümü yeniden okuyabilirsiniz.
+Açtığınız bölümlere Hikâye kitaplığından dönün. Sonraki bölümü keşfetmek için uygun erişim, mevcut bölümü bitirmek ve aynı hayvanla sonraki uygun bir gün Radar’da buluşmak gerekir.
 
 Ailece kısa bir ritim deneyin: Bir bölüm okuyun, kahramanın sonra ne yapacağını konuşun, ardından aynı bölümü kitaplıkta bulun. Hayvan ve macerası kurgu; gök cisminin resmî adı ve seçili ölçümleri gerçek uzay verisidir.
 
-## Ücretsiz erişim ve Rockimals Plus
+## Plus ve Tam Erişim
 
-Rockimals Plus, etkin olduğu sürece yayımlanmış hikâye kütüphanesini ve hazır Türkçe/İngilizce sesli anlatımları, sınırsız Dünya Kalkanı’nı, 12 keşif görevinin tamamını, dört ek oyunu ve günlük süslemelerini içerir. Günlük bölüm ilerleme kuralı yine geçerlidir.
+Aylık veya yıllık Plus aboneliği, geçerli olduğu sürece ilk 40 bölümü, mevcut sesli anlatımları, başlangıç kataloğundaki oyunları ve Keşif görevlerini, ayrıca günlük süslemelerini kapsar. Tam Erişim, tek ödemeyle mevcut ve gelecekteki tüm Rockimals içeriklerini kapsar. Ayrı satılan paketler de yayımlandıkça dahil olur. Her planda sonraki bölümü keşfetmek için mevcut bölümü bitirin ve başka bir gün aynı hayvanla Radar’da buluşun.
 
-Maceraları Türkçe veya İngilizce dinleyin. Her yeni kurulum bir sesli bölümü ücretsiz seçebilir; bu hak, 10 ücretsiz okuma bölümünden ayrıdır. Sesli anlatımı bağlantı varken indirin; indirilmiş sesi erişim hakkınız uygunsa çevrimdışı dinleyin.
+Her kurulumda ücretsiz açtığın bölümlerden birinin sesli anlatımını mevcut dillerde dinleyebilirsin. Hikâyeleri sekiz dilde okuyabilirsin. Türkçe, İngilizce, Almanca, Fransızca, İspanyolca ve Japonca sesli anlatım bulunur. Korece ve Basitleştirilmiş Çince için İngilizce dinleme seçeneği vardır; bu iki dilde seslendirme bulunmaz. Çevrimdışı dinlemek için sesleri önceden indir. Ses dilleri arasında seçilen toplam bir ücretsiz bölümdür; her dil için ek bir bölüm hakkı verilmez.
 
-17 Ekim 2026’da herkese açık iOS 1.5.0 mağaza kaydı ve sürüm kaynaklarıyla karşılaştırıldı. Android sürümü farklı olabilir; mağaza kaydını kontrol edin. Kurulu uygulamanızdaki ekran adlarını izleyin.
+Erişim ve ses bilgisi 11 Aralık 2026’da, 8 Aralık’ta yayımlanan herkese açık iOS 1.5.9 ve güncel Google Play açıklamasıyla kontrol edildi. Kurulu Android sürümü bağımsız doğrulanmadı; uygulamanızdaki ve mağazanızdaki teklifi kontrol edin. Önceki ekran akışı incelemeleri tarihsel kayıttır; yeni fiziksel cihaz testi değildir.
 
 ## Kaynaklar
 
-- [Birleşik Krallık App Store'da Rockimals](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — Ürün ve sürüm 17 Ekim 2026’da kontrol edildi.
+- [Birleşik Krallık App Store'da Rockimals](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
 - [Destek](https://rockimals.duniaops.com/support?lang=tr)

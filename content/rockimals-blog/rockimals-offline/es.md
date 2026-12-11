@@ -6,7 +6,7 @@ title: "¿Funciona Rockimals sin Internet? Prepáralo antes de viajar"
 description: "Descubre qué visitantes de muestra e historias guardadas funcionan sin conexión y qué capítulos y narraciones debes preparar antes de salir."
 category: "discover-game"
 published: "2026-11-13T13:19:03Z"
-updated: "2026-11-13T13:19:03Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-offline/cover.jpg"
 imageAlt: "Ilustración editorial inspirada en Barney, el zorro, y Enoli, la ballena, de Rockimals junto a un libro; no es una pantalla de la aplicación"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Explora Rockimals antes del viaje"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 **Sí, algunas partes de Rockimals funcionan sin Internet.** El Radar incluye visitantes de muestra y el primer capítulo de cada protagonista viene con la aplicación. También puedes leer sin conexión los capítulos ya descargados mientras tengas acceso a ellos. El cielo de muestra **no muestra los asteroides reales de hoy**.
@@ -27,7 +27,7 @@ reviewedAppVersion: "1.5.8"
 
 Puedes explorar visitantes de muestra y volver a leer capítulos cuyos archivos ya están en el dispositivo y para los que conservas acceso. Un capítulo gratuito desbloqueado se puede releer. La narración descargada puede escucharse sin conexión si existe para ese capítulo e idioma y tu acceso lo permite. Las imágenes del capítulo y la narración se preparan por separado.
 
-Sin Internet no llegan nuevos visitantes en directo ni se descargan capítulos o narraciones nuevos. Las compras y los cambios de suscripción también requieren conexión. Si un capítulo muestra **Descargar**, todavía no está listo para el trayecto. Los archivos Plus guardados siguen sujetos al derecho de acceso correspondiente.
+Sin Internet no llegan nuevos visitantes en directo ni se descargan capítulos o narraciones nuevos. Las compras y los cambios de suscripción también requieren conexión. Si un capítulo muestra **Descargar**, todavía no está listo para el trayecto. Los archivos Plus / Acceso completo guardados siguen sujetos al derecho de acceso correspondiente.
 
 ## Cuatro pasos antes de salir
 
@@ -40,7 +40,7 @@ Sin Internet no llegan nuevos visitantes en directo ni se descargan capítulos o
 
 *Una escena de cuento para el viaje. Comprueba el capítulo y la narración en tu dispositivo antes de desconectarte.*
 
-No todos los juegos, capítulos aún por descubrir o narraciones en todos los idiomas están disponibles sin conexión. Si cambias de dispositivo o reinstalas la aplicación, repite la comprobación: los archivos descargados pueden no haberse transferido.
+No todos los juegos, capítulos aún por descubrir o narraciones en todos los idiomas están disponibles sin conexión. Si cambias de dispositivo o reinstalas la aplicación, repite la comprobación: los archivos descargados pueden no haberse transferido. No supongas que la animación del primer capítulo funcionará sin conexión porque sus imágenes o narración estén descargadas. Comprueba el capítulo y el modo de reproducción en tu dispositivo antes del viaje.
 
 ## Cielo real e historias imaginarias
 
@@ -50,10 +50,10 @@ Cuando tiene conexión, Rockimals usa datos de objetos reales cercanos a la Tier
 
 *Este cielo de ejemplo es una ilustración; no muestra los visitantes reales de hoy.*
 
-Revisado el 13 de noviembre de 2026 con la ficha pública británica de iOS 1.5.8 y el código del Radar y las descargas. La ficha pública de Google Play confirma la disponibilidad en Android, pero no ofrece un número de versión fiable. Sigue las indicaciones de tu aplicación instalada.
+Acceso y narración revisados el 11 de diciembre de 2026 con iOS 1.5.9 público, publicado el 8 de diciembre, y la descripción actual de Google Play. No se verificó de forma independiente la versión Android instalada; consulta tu app y la oferta de tu tienda. Las revisiones anteriores del recorrido son históricas, no una nueva prueba en un dispositivo físico.
 
 ## Fuentes
 
-- [Rockimals en la App Store británica](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — versión y funciones sin conexión, comprobadas el 13 de noviembre de 2026.
-- [Rockimals en Google Play](https://play.google.com/store/apps/details?id=com.duniaops.rockimals) — ficha de Android, comprobada el 13 de noviembre de 2026.
-- [Ayuda de Rockimals](https://rockimals.duniaops.com/support?lang=es) — si un capítulo descargado no se abre.
+- [Rockimals en la App Store británica](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
+- [Rockimals en Google Play](https://play.google.com/store/apps/details?id=com.duniaops.rockimals)
+- [Ayuda de Rockimals](https://rockimals.duniaops.com/support?lang=es)

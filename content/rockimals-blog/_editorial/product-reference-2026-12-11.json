@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-11",
+  "scope": "Product access and narration; no new full screen-flow, physical-device or native-speaker acceptance.",
+  "ios": {
+    "version": "1.5.9",
+    "releasedAt": "2026-12-08T22:03:27Z",
+    "lookup": "https://itunes.apple.com/lookup?id=6792505608&country=gb",
+    "listing": "https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608?l=en-GB"
+  },
+  "android": {
+    "listing": "https://play.google.com/store/apps/details?id=com.duniaops.rockimals&hl=en_GB&gl=GB",
+    "publicDescription": "Current text describes the same three chapters, three-day free game period and Plus/Full Access model.",
+    "installedVersion": null,
+    "rule": "Do not infer Android installed version or offers from the iOS number; check the actual app/store."
+  },
+  "free": {
+    "readingChaptersTotal": 3,
+    "freeReplay": true,
+    "gamesDaysFromFirstGame": 3,
+    "dailyThreeMinuteAllowance": false,
+    "automaticPaidConversion": false,
+    "narratedFreeChapter": "One of the chosen free chapters per installation, shared across narration languages, not an extra chapter per language.",
+    "preservePreviouslyEarnedRights": "Do not claim that previously earned chapters or purchases disappear."
+  },
+  "plans": {
+    "plus": "Monthly or annual, auto-renewing; original 40 chapters, available narration, launch games/Discovery missions and journal extras while active. Do not promise all future paid packs.",
+    "fullAccess": "One-time purchase, all current and future Rockimals content including separately sold packs as released; no subscription renewal.",
+    "progression": "Complete the current chapter and meet the same animal on Radar on a later eligible day; purchases do not skip progression.",
+    "prices": "Use the actual store; no fixed regional price or introductory trial promise."
+  },
+  "narration": {
+    "native": [
+      "en",
+      "tr",
+      "de",
+      "fr",
+      "es",
+      "ja"
+    ],
+    "englishListeningOption": [
+      "ko",
+      "zh-Hans"
+    ],
+    "offline": "Download narration while connected; valid access is still needed."
+  },
+  "animation": "Eligible first chapters can be watched as animations or read by turning pages. Do not imply all chapters are animated or offline movie playback is guaranteed.",
+  "localization": {
+    "sourceAppCommit": "2a736d9",
+    "sourcePath": "store/app-store/1.5.9/locales/*/description.txt and lib/l10n/app_*.arb; read-only application repository.",
+    "fullAccessNames": {
+      "en": "Full Access",
+      "tr": "Tam Erişim",
+      "ja": "フルアクセス",
+      "ko": "전체 이용권",
+      "zh-Hans": "完整使用权",
+      "fr": "Accès intégral",
+      "de": "Vollzugang",
+      "es": "Acceso completo"
+    },
+    "terminologyCorrections": "Use app terms Vollzugang and 完整使用权 instead of divergent store prose."
+  },
+  "privacy": "App Store developer disclosure includes linked diagnostics; not an independent Apple audit.",
+  "historicalRecord": "product-reference.json remains the 17 October 1.5.0 snapshot; narration-languages-maintenance-2026-12-07.md describes the superseded 1.5.8 access context."
+}

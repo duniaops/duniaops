@@ -6,7 +6,7 @@ title: "How to Play Rockimals: Meet Your First Space Visitor"
 description: "Open Radar, meet a real near-Earth visitor, read its facts and unlock a story in Rockimals with this simple first-session guide for families."
 category: "discover-game"
 published: "2026-09-22T19:39:00Z"
-updated: "2026-12-07T10:54:57Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-getting-started/cover.jpg"
 imageAlt: "Niko and Enoli orbiting a simple Radar graphic in a Rockimals space scene"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Download Rockimals free on the App Store"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 To play Rockimals, start on **Radar**, tap one of the visitors circling Earth, read its information card, then continue to its available story. That short path introduces the central idea of the app: real near-Earth object data becomes a friendly animal encounter, while the character and story remain imaginative fiction.
@@ -45,17 +45,17 @@ Try asking one simple question before moving on: “Is this visitor smaller, lar
 
 When a new chapter is available, continue from the visitor into its picture-book story. Rockimals has eight recurring heroes, and each hero has a five-chapter adventure. A chapter you unlock stays in your **Story library**, so you can read it again without having to find the same screen immediately.
 
-Choose 10 free story chapters in total, with up to 3 new chapters per day. These free chapters stay yours to replay. Every plan, including Plus, discovers at most one new chapter per animal per day: finish the current chapter, then meet that friend on Radar on a later day.
+Radar, animal facts and following animals are free. Open up to three story chapters for free and reread them anytime. Free play lasts three days from your first game.
 
-While active, Rockimals Plus includes the published story library and available narration in the supported six languages, unlimited Earth Shield, all 12 discovery missions, four more games and journal decorations. Daily chapter progression still applies.
+A monthly or annual Plus subscription includes the original 40 chapters, available narration, the launch games and Discovery missions, and journal extras while active. Full Access is a one-time purchase that includes all current and future Rockimals content, including separately sold packs as they are released. With any plan, finish a chapter and meet that animal again on Radar on a later day to discover the next one.
 
-On a fresh installation, choose **one narrated chapter free in total across all narration languages**, not one per language. Narration is available in **English, Turkish, German, French, Spanish and Japanese**. Korean and simplified Chinese offer an English listening option, without native narration in those two languages. This audio allowance is separate from the 10 free reading chapters and does not renew daily. Other narrated chapters require Rockimals Plus. Download narration while connected, then listen to downloaded audio when your access allows it.
+Each installation can play the available narration of one of its free chapters, including across narration languages. Read stories in eight languages. Narration is available in English, Turkish, German, French, Spanish and Japanese. Korean and Simplified Chinese have an English listening option; native narration is not available for those two languages. Download narration before listening offline. This is one selected free chapter across narration languages, not an extra chapter per language.
 
 If you meet the same hero again, check the Story library to see what you have already opened. That is the simplest way for a grown-up and child to pick up where they left off.
 
 ## 4. Choose one small next step
 
-Keep the first session short: try Earth Shield, which includes 3 free minutes per day, or return to Radar and compare two visitors. Unlimited Earth Shield is included with active Plus.
+Free play lasts three days from your first game; this is not a new three-minute allowance each day. It does not turn into a paid subscription automatically. After the free period, playing requires the applicable paid access.
 
 A useful comparison is:
 
@@ -68,7 +68,7 @@ This keeps the science question connected to something visible in the app.
 
 ## A note for grown-ups
 
-Rockimals is free to download on the verified UK App Store listing, with optional Plus access offered behind a parent gate. The listing says there are no ads or child accounts. The app still processes limited technical data needed to provide and protect the service, so “no account” should not be read as “no data is ever processed.” The current [Rockimals privacy policy](https://rockimals.duniaops.com/privacy-policy) explains those categories.
+Purchases are for grown-ups behind the parent gate. Monthly or annual Plus renews automatically; manage or cancel it in your store account. Full Access is a one-time purchase without subscription renewal. Check the current terms and use the purchase-restoration option in your installed app with the relevant store account. Deleting the app does not cancel a subscription.
 
 The App Store rates Rockimals **4+**. This guide is written primarily for adults exploring with children aged 3–10; that editorial audience is not a replacement for the store rating or a promise that every child will use the app in the same way. Younger children can explore with a parent.
 
@@ -76,12 +76,12 @@ Rockimals uses NASA/JPL near-Earth object data, but it is an independent app and
 
 ## If your screen looks different
 
-Reviewed on 17 October 2026 against the public iOS 1.5.0 listing and release sources. Android may have a different version; check its store listing. Follow the labels in your installed app.
+Access and narration checked on 11 December 2026 against public iOS 1.5.9 (released 8 December) and the current Google Play description. The installed Android version was not independently established; check your app and store offer. Earlier screen-flow reviews are historical, not a new physical-device test.
 
-Narration information was updated on 7 December 2026 against the public iOS 1.5.8 listing and current Google Play description. The original screen-flow review above is dated 17 October; follow your installed app’s labels. The free audio chapter is one total across narration languages.
+The first adventure of each of our eight space friends is now animated! Watch any first chapter you can listen to, or turn the pages yourself. Do not assume that a first-chapter animation will play offline because its pictures or narration were downloaded. Check the actual chapter and playback mode on your device before travelling.
 
 ## Sources
 
-- [Rockimals on the UK App Store](https://apps.apple.com/gb/app/rockimals/id6792505608) — Product and version checked 17 October 2026.
-- [NASA/JPL Center for Near-Earth Object Studies: close approaches](https://cneos.jpl.nasa.gov/ca/) — object designations and close-approach measurements; reviewed 22 September 2026.
-- [Rockimals privacy policy](https://rockimals.duniaops.com/privacy-policy) — Product and version checked 17 October 2026.
+- [Rockimals on the UK App Store](https://apps.apple.com/gb/app/rockimals/id6792505608)
+- [NASA/JPL Center for Near-Earth Object Studies: close approaches](https://cneos.jpl.nasa.gov/ca/)
+- [Rockimals privacy policy](https://rockimals.duniaops.com/privacy-policy)

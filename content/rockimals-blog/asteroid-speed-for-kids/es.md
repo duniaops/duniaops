@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Descubre Rockimals en el App Store"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 No hay una velocidad que sirva para todos los asteroides. Antes de comparar dos números, pregunta: **¿qué distancia, en cuánto tiempo y respecto a qué?** Un número grande sin unidad no permite saber qué visitante es más rápido.
@@ -57,7 +57,7 @@ El animal y el cuento son ficción junto a datos reales seleccionados del visita
 
 Mantén juntas distancia, tiempo y referencia: un número resulta más útil cuando sabes qué describe.
 
-**Comprobación del producto:** ficha pública de iOS 1.5.8 y descripciones de las tiendas revisadas el 7 de diciembre de 2026. No se determinó la versión Android instalada. La flecha y el reloj de arena son símbolos editoriales, no controles de la app ni velocidades medidas.
+Acceso al producto revisado el 11 de diciembre de 2026 con iOS 1.5.9 público y la descripción actual de Google Play. No se verificó la versión Android instalada. Los símbolos de portada y la animación no son una escala científica de velocidad.
 
 ## Fuentes para personas adultas
 

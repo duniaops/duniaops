@@ -3,10 +3,10 @@ translationKey: "rockimals-unlock-stories"
 locale: "es"
 slug: "desbloquear-historias-rockimals"
 title: "Cómo desbloquear historias en Rockimals: capítulos y progreso"
-description: "Abre capítulos en Radar, vuelve a leerlos en la biblioteca y conoce los 10 capítulos gratuitos, el progreso diario y la narración."
+description: "Abre capítulos en Radar, vuelve a leerlos en la biblioteca y conoce los 3 capítulos gratuitos, el progreso diario y la narración."
 category: "stories-activities"
 published: "2026-10-09T13:45:42Z"
-updated: "2026-10-17T19:19:52Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-unlock-stories/cover.jpg"
 imageAlt: "Libro abierto ilustrado entre Niko el ratón y Tavi el conejo; no es una captura de la aplicación"
@@ -18,10 +18,10 @@ cta:
   id: "app-store"
   label: "Explora Rockimals en tu tienda de aplicaciones"
 productGuide: true
-reviewedAppVersion: "1.5.0"
+reviewedAppVersion: "1.5.9"
 ---
 
-Para desbloquear una historia de Rockimals, abre **Radar**, toca a un amigo animal que esté de visita y entra en su capítulo disponible. Elige 10 capítulos gratuitos en total, con un máximo de 3 capítulos nuevos al día. Los capítulos gratuitos elegidos se pueden releer. Todos los planes, incluido Plus, permiten descubrir como máximo un capítulo nuevo por animal y día: termina el actual y vuelve a encontrarte con ese amigo en Radar otro día.
+Para desbloquear una historia de Rockimals, abre **Radar**, toca a un amigo animal que esté de visita y entra en su capítulo disponible. El radar, las fichas de animales y la opción de seguirlos son gratuitos. Abre hasta tres capítulos gratis y vuelve a leerlos cuando quieras. Puedes jugar gratis durante tres días desde tu primera partida.
 
 ## 1. Conoce a un héroe en Radar
 
@@ -37,19 +37,19 @@ El primer capítulo de cada héroe y los capítulos descargados se pueden leer s
 
 ## 3. Vuelve a la Biblioteca de historias
 
-En la **Biblioteca de historias** encontrarás los capítulos abiertos. Que el próximo capítulo aparezca bloqueado no significa necesariamente que debas comprarlo: comprueba si primero tienes que volver a ver al héroe correspondiente en Radar. Aunque ya hayas usado el acceso gratuito a un nuevo capítulo hoy, puedes releer los anteriores.
+Vuelve a los capítulos abiertos desde la biblioteca. Para descubrir el siguiente siguen haciendo falta el acceso adecuado, terminar el actual y encontrar a ese animal en el radar otro día en que esté disponible.
 
 Prueba una rutina breve en familia: leed un capítulo, imaginad qué pasará después y buscad la misma historia en la biblioteca más tarde. El animal es imaginario; la designación y ciertas medidas del objeto proceden de datos espaciales reales.
 
-## Acceso gratuito y Rockimals Plus
+## Plus y Acceso completo
 
-Mientras esté activo, Rockimals Plus incluye la biblioteca publicada y las narraciones disponibles en inglés y turco, Escudo terrestre sin límite de tiempo, las 12 misiones, cuatro juegos adicionales y decoraciones del diario. La progresión diaria de capítulos sigue vigente.
+La suscripción mensual o anual a Plus incluye, mientras esté activa, los 40 primeros capítulos, las narraciones disponibles, los juegos y las misiones de descubrimiento del catálogo inicial y extras para el diario. Con un solo pago, el Acceso completo incluye todo el contenido actual y futuro de Rockimals, también los paquetes vendidos por separado conforme se publiquen. En cualquier plan, termina el capítulo y vuelve a encontrar a ese animal en el radar otro día para descubrir el siguiente.
 
-Escucha las aventuras en inglés o turco. Cada instalación nueva permite elegir un capítulo narrado gratuito, aparte de los 10 capítulos gratuitos de lectura. Descarga la narración con conexión y escucha el audio descargado sin conexión cuando tengas derecho de acceso.
+En cada instalación puedes escuchar la narración de uno de los capítulos abiertos gratis en los idiomas disponibles. Lee las historias en ocho idiomas. La narración está disponible en español, inglés, turco, alemán, francés y japonés. Para coreano y chino simplificado hay una opción de escucha en inglés, pero no narración en esos dos idiomas. Descarga el audio antes de escucharlo sin conexión. Es un solo capítulo gratuito elegido entre todos los idiomas de narración, no uno adicional por idioma.
 
-Revisado el 17 de octubre de 2026 con la ficha pública de iOS 1.5.0 y las fuentes de la versión. Android puede tener otra versión; consulta su ficha y las etiquetas de la app instalada.
+Acceso y narración revisados el 11 de diciembre de 2026 con iOS 1.5.9 público, publicado el 8 de diciembre, y la descripción actual de Google Play. No se verificó de forma independiente la versión Android instalada; consulta tu app y la oferta de tu tienda. Las revisiones anteriores del recorrido son históricas, no una nueva prueba en un dispositivo físico.
 
 ## Fuentes
 
-- [Rockimals en la App Store del Reino Unido](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — Producto y versión revisados el 17 de octubre de 2026.
+- [Rockimals en la App Store del Reino Unido](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
 - [Ayuda](https://rockimals.duniaops.com/support?lang=es)

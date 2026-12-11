@@ -1,5 +1,7 @@
 # Topic 30 editorial brief — Rockimals without internet
 
+**11 December 2026 access maintenance:** [Current product evidence](product-reference-2026-12-11.json) and [maintenance review](product-access-maintenance-2026-12-11.md) supersede older access/narration claims below. Historical screen and publication records remain historical. Topic 19 stays draft for the conditional 14 December window; no deployment is authorized now.
+
 - **Decision date:** 13 November 2026, Europe/London. Prepared an eight-language draft for the 16 November Monday window. The user then explicitly approved publishing it on 13 November after reviewing the revised visuals.
 - **Reader and intent:** a parent or carer who wants to use Rockimals during travel without a connection. Answer what will work, what must be downloaded first, and how to test the actual device.
 - **Original angle:** an actionable pre-travel checklist that separates the sample Radar sky, bundled first chapters, downloaded chapters, separately downloaded narration, live data, purchases and access rights. The getting-started article only mentions offline use briefly; the story-unlocking article focuses on progression. Link both as related reading.

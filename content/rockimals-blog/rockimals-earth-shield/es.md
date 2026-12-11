@@ -3,10 +3,10 @@ translationKey: "rockimals-earth-shield"
 locale: "es"
 slug: "como-jugar-escudo-terrestre-rockimals"
 title: "Cómo jugar a Escudo terrestre en Rockimals"
-description: "Rescata animales espaciales de las rocas que se acercan, interpreta el resumen y conoce los minutos de juego gratis de cada día."
+description: "Descubre en familia los controles de Escudo terrestre, el periodo de juego gratuito y los accesos de pago."
 category: "discover-game"
 published: "2026-11-02T10:29:13Z"
-updated: "2026-11-02T10:29:13Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-earth-shield/cover-v2.jpg"
 imageAlt: "Bobo el elefante y Ciko el dinosaurio del juego Rockimals junto a la Tierra ilustrada y su escudo luminoso; no es una captura del juego"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Probar Escudo terrestre en Rockimals"
 productGuide: true
-reviewedAppVersion: "1.5.6"
+reviewedAppVersion: "1.5.9"
 ---
 
 **Escudo terrestre es un juego breve y tranquilo en el que rescatas animales espaciales cerca de la Tierra.** Toca una roca espacial que se acerca antes de que llegue al escudo brillante. Al romperse la roca, el animal queda libre y llega a salvo a la Tierra. El escudo forma parte de la *ficción del juego*; no es una alerta de que un asteroide real vaya a chocar con la Tierra.
@@ -34,14 +34,16 @@ Al ayudar a más visitantes, subes de nivel y aparecen poderes de apoyo. **Conge
 
 ## ¿Cuánto se puede jugar gratis?
 
-Escudo terrestre incluye **3 minutos de juego activo gratis cada día**. La pausa y el tutorial no gastan ese tiempo. Al agotar los minutos del día, aparece un resumen; el siguiente día natural local tendrás una nueva asignación gratuita. Una suscripción activa a **Rockimals Plus** permite jugar a Escudo terrestre sin límite de tiempo. Las compras se muestran a los adultos tras el control parental; consulta las condiciones de tu tienda antes de elegir un plan.
+El juego es gratuito durante tres días desde tu primera partida. No son tres minutos que se renuevan cada día ni se convierte automáticamente en una suscripción de pago. Después hace falta el acceso de pago correspondiente para jugar.
+
+La suscripción mensual o anual a Plus incluye, mientras esté activa, los 40 primeros capítulos, las narraciones disponibles, los juegos y las misiones de descubrimiento del catálogo inicial y extras para el diario. Con un solo pago, el Acceso completo incluye todo el contenido actual y futuro de Rockimals, también los paquetes vendidos por separado conforme se publiquen. En cualquier plan, termina el capítulo y vuelve a encontrar a ese animal en el radar otro día para descubrir el siguiente.
 
 Los animales de Rockimals se basan en datos de objetos reales cercanos a la Tierra, con datos de ejemplo sin conexión. Los toques, la energía del escudo, los poderes y los rescates son ficción. No reproducen la trayectoria real de un asteroide concreto ni la forma en que los científicos protegen la Tierra. Rockimals es independiente y no está afiliado ni avalado por la NASA.
 
-**Nota de versión:** El acceso desde Juegos, el funcionamiento, la práctica inicial y los minutos gratis se contrastaron con el código de publicación 1.5.6 el 2 de noviembre de 2026. Ese día, la App Store británica mostraba 1.5.6; la ficha pública de Google Play no permitía verificar de forma independiente el número exacto de la versión para Android. Si la pantalla instalada es distinta, sigue las indicaciones de tu aplicación.
+Acceso y narración revisados el 11 de diciembre de 2026 con iOS 1.5.9 público, publicado el 8 de diciembre, y la descripción actual de Google Play. No se verificó de forma independiente la versión Android instalada; consulta tu app y la oferta de tu tienda. Las revisiones anteriores del recorrido son históricas, no una nueva prueba en un dispositivo físico.
 
 ## Fuentes
 
-- [Rockimals en la App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — versión de iOS y descripción del juego.
-- [Rockimals en Google Play](https://play.google.com/store/apps/details?id=com.duniaops.rockimals) — ficha pública de Android.
-- [Ayuda de Rockimals](https://rockimals.duniaops.com/support?lang=es) — información de ayuda y acceso.
+- [Rockimals en la App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
+- [Rockimals en Google Play](https://play.google.com/store/apps/details?id=com.duniaops.rockimals)
+- [Ayuda de Rockimals](https://rockimals.duniaops.com/support?lang=es)

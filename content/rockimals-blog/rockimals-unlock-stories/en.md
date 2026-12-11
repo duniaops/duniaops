@@ -3,10 +3,10 @@ translationKey: "rockimals-unlock-stories"
 locale: "en"
 slug: "how-to-unlock-rockimals-stories"
 title: "How to Unlock Rockimals Stories: Daily Chapters and Progress"
-description: "Unlock chapters on Radar, return to them in the Story library, and learn how the 10 free chapters, daily progression and narration work."
+description: "Unlock chapters on Radar, return to them in the Story library, and learn how the 3 free chapters, daily progression and narration work."
 category: "stories-activities"
 published: "2026-10-09T13:45:42Z"
-updated: "2026-10-17T19:19:52Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-unlock-stories/cover.jpg"
 imageAlt: "Illustrated open book between Niko the mouse and Tavi the rabbit; an editorial picture, not an app screen"
@@ -18,10 +18,10 @@ cta:
   id: "app-store"
   label: "Explore Rockimals in your app store"
 productGuide: true
-reviewedAppVersion: "1.5.0"
+reviewedAppVersion: "1.5.9"
 ---
 
-To unlock a Rockimals story, open **Radar**, tap a visiting animal friend and continue into its available chapter. Choose 10 free story chapters in total, with up to 3 new chapters per day. These free chapters stay yours to replay. Every plan, including Plus, discovers at most one new chapter per animal per day: finish the current chapter, then meet that friend on Radar on a later day.
+To unlock a Rockimals story, open **Radar**, tap a visiting animal friend and continue into its available chapter. Radar, animal facts and following animals are free. Open up to three story chapters for free and reread them anytime. Free play lasts three days from your first game.
 
 ## 1. Meet a hero on Radar
 
@@ -37,19 +37,19 @@ Each hero’s first chapter and downloaded chapters can be read offline when you
 
 ## 3. Find chapters you have already opened
 
-Open the **Story library** to return to an unlocked chapter. A library entry marked as locked is not a missing purchase: meet the relevant hero on Radar to open its next available chapter. If you have already used today's free new-story access, an unlocked chapter is still there to read again.
+Return to chapters you have opened in the Story library. Discovering a later chapter still requires the appropriate access, finishing the current chapter and meeting that animal on Radar on a later eligible day.
 
 This makes a good short family routine: read one chapter, ask what the animal might do next, then find the same story in the library later. The animal and its adventure are imaginative; the object's designation and selected measurements come from space data.
 
-## Free access and Rockimals Plus
+## Plus and Full Access
 
-While active, Rockimals Plus includes the published story library and available English/Turkish narration, unlimited Earth Shield, all 12 discovery missions, four more games and journal decorations. Daily chapter progression still applies.
+A monthly or annual Plus subscription includes the original 40 chapters, available narration, the launch games and Discovery missions, and journal extras while active. Full Access is a one-time purchase that includes all current and future Rockimals content, including separately sold packs as they are released. With any plan, finish a chapter and meet that animal again on Radar on a later day to discover the next one.
 
-Hear the adventures in English or Turkish. Each fresh installation can choose one narrated chapter free; this is separate from the 10 free reading chapters. Download narration while connected, then listen to downloaded audio when your access allows it.
+Each installation can play the available narration of one of its free chapters, including across narration languages. Read stories in eight languages. Narration is available in English, Turkish, German, French, Spanish and Japanese. Korean and Simplified Chinese have an English listening option; native narration is not available for those two languages. Download narration before listening offline. This is one selected free chapter across narration languages, not an extra chapter per language.
 
-Reviewed on 17 October 2026 against the public iOS 1.5.0 listing and release sources. Android may have a different version; check its store listing. Follow the labels in your installed app.
+Access and narration checked on 11 December 2026 against public iOS 1.5.9 (released 8 December) and the current Google Play description. The installed Android version was not independently established; check your app and store offer. Earlier screen-flow reviews are historical, not a new physical-device test.
 
 ## Sources
 
-- [Rockimals on the UK App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — Product and version checked 17 October 2026.
+- [Rockimals on the UK App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
 - [Support](https://rockimals.duniaops.com/support?lang=en)

@@ -6,7 +6,7 @@ title: "Rockimals İnternetsiz Çalışır mı? Yolculuk Öncesi Hazırlık"
 description: "Rockimals'ta çevrimdışı örnek Radar ziyaretçilerini ve kayıtlı hikâyeleri kullanın. Yola çıkmadan neyi indireceğinizi ve neyin internet gerektirdiğini öğrenin."
 category: "discover-game"
 published: "2026-11-13T13:19:03Z"
-updated: "2026-11-13T13:19:03Z"
+updated: "2026-12-11T10:15:10Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-offline/cover.jpg"
 imageAlt: "Rockimals karakterleri tilki Barney ve balina Enoli’den esinlenen, hikâye kitabı çevresinde hazırlanmış editoryal çizim; uygulama ekranı değildir"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Yolculuktan önce Rockimals'ı keşfet"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 **Evet, Rockimals'ın bazı bölümlerini internetsiz kullanabilirsiniz.** Radar için örnek ziyaretçiler ve her kahramanın ilk hikâye bölümü uygulamada bulunur. Cihazınıza önceden indirilmiş bölümleri de erişim hakkınız sürdüğü sürece çevrimdışı okuyabilirsiniz. Örnek gökyüzü **bugünün canlı asteroit verisi değildir**.
@@ -27,7 +27,7 @@ reviewedAppVersion: "1.5.8"
 
 Örnek ziyaretçileri inceleyebilir, içeriği cihazınızda hazır olan ve erişebildiğiniz hikâye bölümlerini yeniden okuyabilirsiniz. Ücretsiz olarak açtığınız bir bölüm tekrar okunabilir. İndirilmiş sesli anlatım, ilgili dil ve bölümde sunuluyorsa ve erişiminiz uygunsa çevrimdışı dinlenebilir. Hikâye görselleriyle sesli anlatım ayrı ayrı hazırlanır.
 
-Çevrimdışıyken yeni canlı ziyaretçi verisi, yeni bölüm veya yeni ses dosyası indirilemez. Satın alma ve abonelik değişiklikleri de bağlantı gerektirir. Bir bölümde **İndir** görüyorsanız o bölüm henüz internetsiz yolculuk için hazır değildir; bağlantı uyarısı alırsanız yeniden bağlanın. Daha önce kaydedilmiş olsa bile Plus içeriği geçerli erişim hakkına bağlıdır.
+Çevrimdışıyken yeni canlı ziyaretçi verisi, yeni bölüm veya yeni ses dosyası indirilemez. Satın alma ve abonelik değişiklikleri de bağlantı gerektirir. Bir bölümde **İndir** görüyorsanız o bölüm henüz internetsiz yolculuk için hazır değildir; bağlantı uyarısı alırsanız yeniden bağlanın. Daha önce kaydedilmiş olsa bile Plus / Tam Erişim içeriği geçerli erişim hakkına bağlıdır.
 
 ## Yola çıkmadan dört adım
 
@@ -40,7 +40,7 @@ reviewedAppVersion: "1.5.8"
 
 *Yolculuk için bir hikâye sahnesi. Çevrimdışı kalmadan önce bölüm ve sesin kendi cihazınızda hazır olduğunu kontrol edin.*
 
-Bütün oyunların, yeni açılacak bölümlerin veya her dildeki sesli anlatımın çevrimdışı çalışacağı söylenemez. Cihaz değiştirir veya uygulamayı yeniden kurarsanız indirilmiş dosyaların taşındığını varsaymayın; kontrolü tekrarlayın.
+Bütün oyunların, yeni açılacak bölümlerin veya her dildeki sesli anlatımın çevrimdışı çalışacağı söylenemez. Cihaz değiştirir veya uygulamayı yeniden kurarsanız indirilmiş dosyaların taşındığını varsaymayın; kontrolü tekrarlayın. Bölümün resimleri veya sesi indirilmiş olsa da ilk bölüm animasyonunun çevrimdışı oynayacağını varsaymayın. Yolculuk öncesi gerçek bölümü ve oynatma biçimini kendi cihazınızda kontrol edin.
 
 ## Gerçek gökyüzü ve hikâye dünyası
 
@@ -50,10 +50,10 @@ Rockimals bağlantı varken güncel ziyaretçiler için gerçek Dünya'ya yakın
 
 *Bu örnek gökyüzü bir çizimdir; bugünün gerçek ziyaretçilerini göstermez.*
 
-Bu rehber 13 Kasım 2026'da herkese açık Birleşik Krallık iOS 1.5.8 kaydı ile oyunun bölüm indirme ve Radar kaynaklarına göre kontrol edildi. Google Play sayfası Android erişimini doğruluyor ancak kurulu sürüm numarasını güvenilir biçimde göstermiyor. Cihazınızdaki uygulama etiketlerini esas alın.
+Erişim ve ses bilgisi 11 Aralık 2026’da, 8 Aralık’ta yayımlanan herkese açık iOS 1.5.9 ve güncel Google Play açıklamasıyla kontrol edildi. Kurulu Android sürümü bağımsız doğrulanmadı; uygulamanızdaki ve mağazanızdaki teklifi kontrol edin. Önceki ekran akışı incelemeleri tarihsel kayıttır; yeni fiziksel cihaz testi değildir.
 
 ## Kaynaklar
 
-- [Rockimals — Birleşik Krallık App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608) — sürüm ve çevrimdışı özellikler, 13 Kasım 2026'da kontrol edildi.
-- [Rockimals — Google Play](https://play.google.com/store/apps/details?id=com.duniaops.rockimals) — Android kaydı ve çevrimdışı özellikler, 13 Kasım 2026'da kontrol edildi.
-- [Rockimals destek](https://rockimals.duniaops.com/support?lang=tr) — indirilen bir bölüm açılmıyorsa yardım.
+- [Rockimals — Birleşik Krallık App Store](https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608)
+- [Rockimals — Google Play](https://play.google.com/store/apps/details?id=com.duniaops.rockimals)
+- [Rockimals destek](https://rockimals.duniaops.com/support?lang=tr)

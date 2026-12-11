@@ -180,6 +180,8 @@ Konu 01, 22 Eylül 2026 Salı günü kullanıcı onayıyla sekiz dilde yayımlan
 
 Bu satır, aynı kaynak plandaki ilk 13 haftalık sıranın devamıdır; ayrı bir bağımsız kuyruk değildir. [Konu 19 brief'i](../content/rockimals-blog/_editorial/asteroid-speed-for-kids-brief.md) kapsamı ve kanıt sınırlarını taşır. İlk 13 konuluk değerlendirmede sonraki haftaların sırası ayrıca kararlaştırılır; havuzun kalanını ID'ye göre otomatik sıralama. 7 Aralık haftasında ikinci yeni konu yayımlanmaz.
 
+**11 Aralık hazırlık bakımı:** [iOS 1.5.9 ürün uyumu ve ilgili rehber düzeltmeleri](../content/rockimals-blog/_editorial/asteroid-speed-for-kids-review-2026-12-11.md) yerelde tamamlandı. Konu 19 sekiz dilde taslak ve 14 Aralık hedefi koşullu kalır. Kullanıcı daha sonra bu bakımın commit/push ve deploy işlemini onayladı; [bakım yayın kararı](../content/rockimals-blog/_editorial/product-access-maintenance-release-2026-12-11.md) bu teslimi kapsar. Konu19 için pazartesi temiz/eşit depo kapısı ayrıca gerekir; bu hazırlık notu yeni konunun canlı yayın kaydı değildir.
+
 ## 6. Sekiz dilde yayın düzeni
 
 Ortak kaynak brief'i İngilizce hazırlanabilir; yayımlanan sekiz dil sürümü aynı konuyu yerel okurun kullandığı kelimelerle anlatmalı. Her dil için H1, açıklama, görsel alt metni, CTA ve ilgili yazılar yerelleştirilmeli. Özel karakter adları ve oyun isimleri uygulamanın o dildeki kaynaklarıyla eşleşmeli.

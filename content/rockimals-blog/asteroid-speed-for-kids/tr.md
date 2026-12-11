@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Rockimals’ı App Store’da keşfedin"
 productGuide: true
-reviewedAppVersion: "1.5.8"
+reviewedAppVersion: "1.5.9"
 ---
 
 Bütün asteroitler için geçerli tek bir hız yok. İki sayıyı karşılaştırmadan önce üç soru sorun: **Ne kadar yol, ne kadar sürede ve neye göre?** Yanında birim olmayan büyük bir sayı, hangi ziyaretçinin daha hızlı olduğunu söylemez.
@@ -57,7 +57,7 @@ Hayvan ve hikâye kurmacadır; seçilmiş gerçek ziyaretçi bilgileriyle birlik
 
 Üç soruyu birlikte tutun: mesafe, süre ve referans. Bir sayı, neyi anlattığını bildiğinizde daha yararlı olur.
 
-**Ürün kontrolü:** Herkese açık iOS 1.5.8 ve mağaza açıklamaları 7 Aralık 2026’da incelendi. Kurulu Android sürümü saptanmadı. Kapaktaki ok ve kum saati editoryal simgelerdir; uygulama düğmesi veya ölçülmüş hız değildir.
+Ürün erişimi incelemesi: 11 Aralık 2026; herkese açık iOS 1.5.9 ve güncel Google Play açıklaması. Kurulu Android sürümü doğrulanmadı. Kapak simgeleri ve animasyon bilimsel hız ölçeği değildir.
 
 ## Yetişkinler için kaynaklar
 
