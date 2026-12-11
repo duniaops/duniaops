@@ -1,6 +1,6 @@
 # Organic Growth Week 11 — Conversion and Qualified-Lead Optimisation
 
-**Status:** Scoped delivery/cache14 DONE; qualified-organic target0 NOT DONE. Existing non-test enquiry CLOSED/out_of_scope by owner confirmation 7 Dec; no fit/reply action remains. Technical/cohort/handover work11 Dec unchanged.
+**Status:** Scoped delivery/cache14 DONE; origin28GA4calendar28/28/GSC27/28PARTIAL final11 Dec. Qualified-organic target0 NOTDONE; old caseCLOSED/next action none, new non-buyer solicitationunqualified. Cache28 andmissingoriginGSC handedover017.
 **Type:** Conversion / Measurement
 **Priority:** P1
 **Scheduled:** 16–22 November 2026
@@ -197,3 +197,9 @@ Fresh private5 tests/1 unresolved/0 qualified organic excluding template; Netlif
 ### 7 December 11:28 GMT — owner-confirmed service-fit closure
 
 Existing non-test enquiry **CLOSED — owner-confirmed already replied to and declined as out of scope**; operational lead status unqualified, reason out_of_scope, next action none. Earlier fit/reply/overdue assignments are superseded; no customer follow-up remains. The older read-only Sheet unresolved label is stale administrative evidence, not a new outstanding action. Qualified organic 0 unchanged. Canonical confirmation/source-time/privacy distinction in [018](018-organic-growth-measurement-ledger.md). No Sheet write, message or new account read; all 11 Dec cohort/next-programme work unchanged.
+
+### 11 December — final conversion-source disposition
+
+Origin28 intended **13 Nov–10 Dec**: GSCactual13 Nov–9 Dec27/28PARTIAL, proof0/checklist8impressions/0clicks/checklist34.3; missing10 Decnotzero. GA4independentcalendar28/28DONE53sessions/30engaged/234events/3rawgenerate_lead, googleorganic4/4/0. No page filter/safeidentityQAjoin; known27 Novtests annotated, no aggregate manual subtraction into conversionrate. Technical28nowDONE, cache14alreadyDONE. Cache28 intended17 Nov–14 Dec **not yet mature**, handed to Ibrahim18 Dec/retry21 Dec; originmissingdate Ibrahim14 Dec/retry18 Dec.16 Novcache10:50:50.905 GMT/6708100clockretained.
+
+Freshread-onlysources10retained=8knowninitiatedtests+ownerclosedout of scope+new8 Decnon-buyer solicitation,0qualifiedorganic. RawSheet6rows/5tests+staleunresolved unchanged; owner7 Decclosureoverridesoperationalcase, next action none. Newsolicitationunqualified/non_buyer_solicitation, next action none, authenticityunverified; notnewRescuelead. Separateowner-reportedcostinterestsource/qualificationunverified, notassignedanotherreply. Closedthree-route delivery/notifications andVoiceOverstayDONE. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.

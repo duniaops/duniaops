@@ -1,6 +1,6 @@
 # Organic Growth Week 10 — Indexation and Search-Result Optimisation
 
-**Status:** Approved delivery/technical 7+14 DONE; technical 28 intended10 Nov–7 Dec PARTIAL at 7 Dec, GSC 26/28/GA4 27/28, retry 11 Dec. Mature change HOLD, Google reprocessing notverified.
+**Status:** Approved9 Novdelivery and technical7/14/28 coverage DONE11 Dec. Technical28 GSC/GA4 complete28/28; no ranking/lead effect inferred. W08Google reprocessingNOTVERIFIED, costdiscovered-not-indexed, Lumonowindexed. Mature changeHOLD.
 **Type:** Technical SEO / Content Optimisation
 **Priority:** P1
 **Scheduled:** 9–15 November 2026
@@ -221,3 +221,7 @@ Four-page cache 17–30 Nov fixed coverage DONE4 Dec; technical 10 Nov–7 Dec 2
 ### 7 December — verification-tail follow-through
 
 Exact four-page technical GSCactual10 Nov–5 Dec 26/28: proof 0, checklist 8/0/34.3, Custom 95/0/45.8, cost0 impressions; all 0clicks. GA4context10 Nov–6 Dec 27/28. Retry unchanged intended10 Nov–7 Dec 11 Dec, not shortenedrange. Finalprogramme28-day coverage is separatelyDONE. Submittedsitemap Success/read 3 Dec/52; W08 per-URL recrawl notverified despiteaggregate22valid/0invalid. Approved9 Nov release remainscomplete, no index/validation request or forcedtitlechange. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.
+
+### 11 December — technical28 coverage CLOSED
+
+Unchanged intended **10 Nov–7 Dec** captured full28dates independently inGSC/GA4. Exactproof0/checklist8/Custom99/cost0impressions, all0clicks; checklist34.3/Custom47.2position, zeroimpressionpagesno meaningful rank. GA4calendar49sessions/28engaged/206events/3rawlead, googleorganic3/3/0, no page filter/safeQAjoin. Prior26/28GSC/27/28GA4 states historical. This closes observation coverage, not measured impact of9 Novschema/linkfix. StoredW08still2 Novinvalid/no new crawl, processingcauseNOTVERIFIED; costdiscovered-not-indexed; Lumostored indexDONE8 Deccrawl. No speculative source candidate, requestor deployment. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.

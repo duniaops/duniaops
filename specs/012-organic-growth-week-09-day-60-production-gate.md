@@ -1,6 +1,6 @@
 # Organic Growth Week 09 — Day-60 Production Gate
 
-**Status:** Production/late Day60 gate dispositions retained; Day 90 final window complete7 Dec, qualified-organic target0 NOT DONE. Closed manual/delivery checks stay closed; Google/cohort exceptions Codex 11 Dec, no blanketgatePASS.
+**Status:** Production/lateDay60 dispositions retained;11 Dec final verification/handover captured. Technical28/Lumo14/Excel7 coverage DONE, originGSC27/28 handed over. Qualified-organic target0 NOTDONE; manual/delivery closed, Google exceptionsNOTVERIFIED. No blanketgatePASS.
 **Type:** Programme Gate / Measurement / Recovery
 **Priority:** P1
 **Scheduled:** 2–8 November 2026; execution Day 60 is 5 November.
@@ -224,3 +224,7 @@ Final8 Nov–5 Dec GSC/GA4 coverage now28/28; freshprivate 0 qualified organic, 
 ### 7 December 11:28 GMT — owner-confirmed service-fit closure
 
 Existing non-test enquiry **CLOSED — owner-confirmed already replied to and declined as out of scope**; operational lead status unqualified, reason out_of_scope, next action none. Earlier fit/reply/overdue assignments are superseded; no customer follow-up remains. The older read-only Sheet unresolved label is stale administrative evidence, not a new outstanding action. Qualified organic 0 unchanged. Canonical confirmation/source-time/privacy distinction in [018](018-organic-growth-measurement-ledger.md). No Sheet write, message or new account read; all 11 Dec cohort/next-programme work unchanged.
+
+### 11 December — final gate-exception disposition
+
+Original production/lateDay60 and owner-confirmedVoiceOver/actualthree-route delivery stay closed in their dated scope. Technical28/Lumo14/Excel7 missing source coverage nowDONE; origin28GSCmissing10 Dec remainsPARTIAL with Ibrahim14 Dec/retry18 Dec handover. W08old2 NovinvalidBreadcrumbs/newprocessing remainsNOTVERIFIED; costdiscovered-not-indexed; Lumoindexblock nowCLOSED/8 Deccrawl.17livepageseligible, not Google reprocessing proof. Private fresh0qualifiedorganic/targetNOTDONE; owner-declinedold caseCLOSED, newsupported-serviceenquirynotfound, new non-buyer solicitationunqualified/next action none. RawSheetstaleunresolveddoesnotreopenit. Next programme capacity/first spec decision pending [020](020-rescue-acquisition-follow-up-proposal.md); no blanket gate or business PASS. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.

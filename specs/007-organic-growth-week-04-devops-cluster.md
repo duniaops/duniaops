@@ -1,6 +1,6 @@
 # Organic Growth Week 04 — DevOps Cluster
 
-**Status:** Production/historical cohort dispositions retained.7 Dec final-range UK article/parent evidence supports HOLD; no diagnosed title/intent defect. Historical first 7/14/country-card cause NOT VERIFIED, final disposition11 Dec.
+**Status:** Production/historicalcohort dispositions retained; final11 Dec carry-forwardHOLD.7 Deccompleteprogramme UK article/parent evidence does not diagnose title/intent defect. Historicalfirst7/14/country-cardcauseNOTVERIFIED, bounded investigationDONE; no repeatedunchangedtest.
 **Type:** Commercial Optimisation / Blog Article
 **Priority:** P1
 **Scheduled:** 28 September–4 October 2026
@@ -124,3 +124,7 @@ Fresh5 Nov–2 Dec vs 8 Oct–4 Nov exact-page UK GSC: Kubernetes54/60 impressio
 ### 7 December — verification-tail follow-through
 
 Final fixed8 Nov–5 Dec vs 11 Oct–7 Nov UK/Web/Daily/Exact page: Kubernetes53/66 impressions,0/0 clicks,18.4/22.5; DevOps parent 100/134,1/0,55.6/63.7. Global article1,112/146,50.8/29.8 is different grain, not UK ranking decline. Distinct reciprocal buyer/service paths retained, one early service-queryclick not SCALE/qualifiedpipeline. **HOLD title/meta/body**, no candidate. No repeated historical discrepancy retry or false repair of missing first 7/14. Codex 11 Dec final limitation disposition. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.
+
+### 11 December — final historical limitation disposition
+
+No new UK/parent/source read was necessary after the completed7 Dec investigation: matched-country evidence supports **HOLD**, no diagnosed harmful title/intent defect or cannibalisation. Historical first7/14/cohort and country/card discrepancy cause stayNOTVERIFIED; bounded investigationDONE, no fabricatedbackfill or repeatedunchangedtask. Five-clusterfinalportfolioHOLD/no SCALE and0qualifiedorganicretained. Nextfirstbusinesspriorityisalready-published Rescueofferacquisitionfollow-up, not another unexecutedDevOps investigation; [020](020-rescue-acquisition-follow-up-proposal.md)needsapproval. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.

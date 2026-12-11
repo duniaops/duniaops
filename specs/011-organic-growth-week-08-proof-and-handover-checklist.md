@@ -1,6 +1,6 @@
 # Organic Growth Week 08 — First Proof and Handover Checklist
 
-**Status:** Production/original 28/origin 14/cache 14/manual delivery DONE.7 Dec technical 28 GSC 26/28/GA4 27/28 PARTIAL, retry 11 Dec. W08 invalid Breadcrumbs still2 Nov crawls; checklist sitemap field now actualURL, not newer crawl.
+**Status:** Production/original28/origin14/cache14/manual delivery DONE.11 Dec technical28 DONE GSC/GA4; origin28 GSC27/28PARTIAL through9 Dec, GA4calendar28/28. Stored2 Novinvalid Breadcrumbs/new crawlNOTVERIFIED; bothsitemapprocessingflags. Owner handover017.
 **Type:** Proof Page / Linkable Resource
 **Priority:** P1
 **Scheduled:** 26 October–1 November 2026
@@ -250,3 +250,9 @@ Cache intended17–30 Nov now GSC 14/14, DONE: proof 0 impressions/clicks, check
 ### 7 December — verification-tail follow-through
 
 Technical intended10 Nov–7 Dec actual GSC10 Nov–5 Dec 26/28: proof 0 impressions/clicks/no rank, checklist 8/0/0%/34.3. Independent GA4 actual10 Nov–6 Dec 27/28 is property context, not page conversion. Same ranges retry 11 Dec, origin 28 13 Nov–10 Dec read 11 Dec. Stored proof/checklist stillindexed/one invalid Breadcrumbs each from 2 Nov 20:01:06/19:54:13, successful/allowed/selfcanonical. Proof sitemap processing flag; checklist sitemap/referrer now corporate URL without newcrawl. Post-fix reprocessing NOT VERIFIED, Codex 11 Dec. Original/revision clocks unchanged. Owner-confirmed VoiceOver/delivery remainclosed; no new form/request/deploy. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.
+
+### 11 December — final W08 revision disposition
+
+Technical28 **10 Nov–7 Dec DONE28/28 GSC/GA4**: proof0impressions/clicks; checklist8/0/0%/34.3. Origin28 intended13 Nov–10 Dec remains **PARTIAL GSC27/28** actual13 Nov–9 Dec, proof0/checklist8/0/34.3; missing10 Dec not a measured zero despite requested-range UI placeholder. Independent GA4calendar28/28 is property context53sessions/30engaged/234events/3rawlead, googleorganic4/4/0, not W08conversion. Ibrahim receives unchanged-range GSC retry14 Dec/retry18 Dec; cache28 17 Nov–14 Dec read18 Dec/retry21 Dec.
+
+Stored Google still indexed/invalidBreadcrumbs1 each from2 Nov20:01:06/19:54:13 smartphonecrawls. Allowed/success/selfcanonical, **both sitemap fieldsTemporaryprocessingerror**; checklist7 DecactualURLfield now superseded, discoveryreferrerschangedwithoutnew crawl. Post-fixreprocessing/causeNOTVERIFIED, no Test live/request. Freshpublic eligibility17-pagePASS is separate. Original29 Oct/9 Novtechnical/12 Novorigin/16 Novcache/19 Novcopy clocks distinct. VoiceOver10 Novownerconfirmation and27 Novactualdelivery/notification remainDONE; no retest or follow-up question. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.

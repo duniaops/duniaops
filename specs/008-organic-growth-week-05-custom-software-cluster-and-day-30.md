@@ -1,6 +1,6 @@
 # Organic Growth Week 05 — Custom Software Cluster and Day-30 Check
 
-**Status:** Production/original 28/cache 14 DONE.7 Dec final-range parent 96/0/46; technical 28 intended10 Nov–7 Dec PARTIAL26/28 GSC, parent 95/0/45.8, cost0/0; cost stored URL unknown. Codex 11 Dec.
+**Status:** Production/original28/cache14 and technical28 coverage DONE11 Dec. Technical10 Nov–7 Dec GSC28/28: parent99/0/47.2, cost0/0/no rank. Cost stored discovered-not-indexed/no crawl, causeNOTVERIFIED. Cache28 owner handover017; no source change.
 **Type:** Commercial Service Page / Blog Article / Measurement
 **Priority:** P1
 **Scheduled:** 5–11 October 2026
@@ -185,3 +185,9 @@ Fresh stored cost guide URL unknown, no detected sitemap/referrer/crawl; not a c
 ### 7 December — verification-tail follow-through
 
 Technical 28 intended10 Nov–7 Dec actual10 Nov–5 Dec 26/28 GSC: Custom 95 impressions/0 clicks/45.8, cost0/0/no rank; missing6/7 Dec not zeros, same intended range retry 11 Dec. Final programme8 Nov–5 Dec parent 96/0/46 is separate. Cost stored URL unknown/no detected sitemap/referrer/crawl persists despite public eligibility; cause NOT VERIFIED, no request. Original9 Oct first-live vs 5 Oct metadata unchanged; Excel 4 Dec indexed observation is not cost-guide success. Day 30/late Day60 rereads retain4 Dec dates. See [018](018-organic-growth-measurement-ledger.md) for exact source/capture/filter caveats and [017](017-organic-growth-data-verification-tail.md) for11 Dec execution.
+
+### 11 December — final technical and Excel observations
+
+Technical28 intended=actual10 Nov–7 Dec28/28 DONE: exact Custom99impressions/0clicks/0%/47.2; cost0/0/no meaningful rank. Stored cost now **Discovered–currentlynotindexed**, corporate sitemap/homepage detected, no crawl/N/Acanonical; supersedes7 Decunknown, not first discovery ever. Non-indexing causeNOTVERIFIED, no request. Shared GA4calendar49sessions/28engaged/206events/3rawlead is property context, not these pages'conversion. Cache28 17 Nov–14 Dec handed to Ibrahim18 Dec/retry21 Dec; originals/revision clocks retained.
+
+Separate Excel first7 **2–8 Dec GSC7/7 DONE**,2impressions/0clicks/0%/71. GA4calendar7/7context3sessions/3engaged/18events/0rawlead, no page filter. Original1 Dec00:15:17.115 GMT/8839973 unchanged;4 Decstored-index observation not repeated.14/28dates2–15 Dec/2–29 Dec to Ibrahim18 Dec/4 Jan with21 Dec/8 Jan lag retries. No rewrite from two impressions. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.

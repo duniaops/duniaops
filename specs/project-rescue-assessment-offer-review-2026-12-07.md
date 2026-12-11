@@ -204,3 +204,11 @@ Built-in **image_gen** kullanıldı; CLI/API fallback yok. Üretilen kaynak `exe
 
 
 **Post-live documentation checks:**108 existing local Markdown targets resolve; source/deploy timestamps, distinct original/revision/full-daily cohorts, privacy and whitespace checks PASS. `git diff --check` PASS. Only six explicit programme documents changed after c0ac934; no public bytes altered. Expected origin/main fetched with0/0 divergence before task-only staging; documentation commit uses `[skip netlify]`, normal push and remote verification. Both release commits already remote-verified. No new automation, message, form, index request or private write.
+
+## 11 December — clean sharing link and final handover
+
+`utm_content=ibrahim_launch` in the earlier optional tagged draft is a measurement label distinguishing Ibrahim's personal launch post from a company post. It is not required for the article to work and does not identify the reader. A clean copy/paste article URL is:
+
+https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk
+
+No post was sent by Codex; owner10 Decsaidnotyetshared, subsequentcopy/linkquestionsnotpostingproof. Do not infer qualified leads or platform reach from tagging. Existingrelease7 Dec/sourceed8ba8b/SVGfixc0ac934 is complete; no site or linkredirectchange required. Fresh11 Decpublic eligibilityPASS, storedarticleURLunknown/first7 not mature. Exact8–14 Dec/8–21 Dec/8 Dec–4 Jan article/service-revision observations handedtoIbrahim11 Dec under[017](017-organic-growth-data-verification-tail.md), proposed18 Dec/24 Dec/8 Janreadswith21 Dec/28 Dec/11 Janlagretries. No automatic futureagentreadorscheduleextension. [020](020-rescue-acquisition-follow-up-proposal.md)nextfirst spec remainsunapproved, not another offer/articlecommission.

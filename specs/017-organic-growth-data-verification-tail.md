@@ -1,6 +1,6 @@
 # Organic Growth — Day-90 Complete-Data Verification
 
-**Status:** IN PROGRESS —7 Dec Monday work executed. Final fixed Day 90 GSC/GA4 8 Nov–5 Dec coverage DONE 28/28; qualified-organic target NOT DONE 0. Technical 28/Lumo 14 PARTIAL, origin 28/Excel 7 and next-programme approval/handover due 11 Dec.
+**Status:** FINAL SCHEDULED VERIFICATION/HANDOVER DONE11 Dec; programme approval disposition still IN PROGRESS. D1–D4/A1–A5 DONE within stated scope; D5/A6 NOT DONE end to end pending Ibrahim decision. Technical28/Lumo14/Excel7 coverage DONE; origin28 GSC27/28 PARTIAL handed over. Qualified-organic target0 NOT DONE.
 **Type:** Measurement / Programme Close
 **Priority:** P1
 **Scheduled:** 7–11 December 2026
@@ -185,3 +185,57 @@ User authorised cover/graphics, article + service publication and commit/push. *
 Both explicitly authorised assets live: article original/service commercial revision **18:08:01.411 GMT**,ed8ba8b/deploy6b16f5e3244d3912d1841e20; same-day SVG space-reservation fix **18:12:22.804 GMT**,c0ac934/deploy6b16f6f3a9440fc3ed6e9f28. [Canonical Completion Record](project-rescue-assessment-offer-review-2026-12-07.md) has live URLs, actual source/deploy times, full image prompt/provenance and verification. **DONE:**67-test full suite/491 public files, XML/JS/diff, diagram RED→GREEN and controlled0px image height change, bounded local/emulated UI/7-state Axe evidence with incomplete limits, live10-URL GET/assets/canonical/discovery and production Rescue CTA (no submission). No Google-index/lead result inferred.
 
 **Remaining owned work unchanged:** existing technical/Lumo/origin/Excel reads and next-programme disposition11 Dec. Add **Ibrahim11 Dec handover** for article + service revision full daily8–14 Dec/8–21 Dec/8 Dec–4 Jan; proposed reads18 Dec/24 Dec/8 Jan, lag retries21 Dec/28 Dec/11 Jan. Not automatically scheduled, no extension beyond11 Dec; source-specific completeness required. Social drafts remain unsent. Programme acquisition target not closed by publishing; past closed tasks stay closed. Post-live reconciliation docs only/[skip netlify], public source c0ac934 unchanged.
+
+## Friday final Completion Record —11 December2026
+
+Europe/London final scheduled tail, not another production week. Codex executed authenticated GSC/GA4, fresh private retained-source/Sheet reconciliation, stored Google/Links, bounded public authority and17-page GET audit; source groups saved promptly in [018](018-organic-growth-measurement-ledger.md). Execution Day90 remains5 Dec. Final fixed8 Nov–5 Dec vs11 Oct–7 Nov coverage was closed7 Dec and was not redundantly repeated. No site source, customer message, private write, request, form, setting, publication or deployment in this run.
+
+### Every deliverable and acceptance criterion
+
+| Item | Friday classification | Actual result / limitation |
+|---|---|---|
+| D1 Latest complete GSC boundary covering5 Dec | **DONE** |Fresh standard report through9 Dec,3.5h; final programme range already28/28. |
+| D2 GSC/GA4/lead/index/review/authority refresh | **DONE for bounded capture/disposition** |01811 Dec source groups. Review/admin ownership and external execution remain NOT VERIFIED, not proven absent or completed. |
+| D3 Private qualified-organic reconciliation | **DONE** |0 verified qualified organic, business target NOT DONE.10 retained =8 known tests+owner-closed out-of-scope+new non-buyer solicitation. Raw Sheet6 rows/legacy label unchanged; owner decision overrides stale administration. |
+| D4 Cluster decisions | **DONE** |Five HOLD, no SCALE. No qualified acquisition or causal ranking claim; proposed first business priority Rescue after7 Dec owner direction/approved release. |
+| D5 Unfinished work and next programme | **NOT DONE end to end** |Final handover below DONE; concrete020 first spec/capacity/dates ready, Ibrahim approval/revision/explicit deferral not supplied. No invented decision or automatic continuation. |
+| A1 Exact source end dates and lag | **DONE** |GSC9 Dec vs independent GA4 prior-complete10 Dec. Origin GSC27/28, rendered10 Dec placeholder excluded. |
+| A2 Equivalent final comparisons and cohort limits | **DONE** |7 Dec fixed28/28 comparison retained; frozen45-date baseline/timezone/inventory/consent/QA/page-age limitations unchanged. Technical/original/revision ranges separate. |
+| A3 Qualified pipeline reconciled without PII | **DONE** |Restricted read-only evidence,0 qualified organic; no private identifiers/messages/Sheet URL in Git. No second reply for closed case. |
+| A4 Every cluster decision/rationale | **DONE** |FiveHOLD; early signals insufficient, stop quota/unsupported activity rather than services. New Lumo index state closes one dependency, not a winning cluster. |
+| A5 Every unfinished item disposition/owner/date | **DONE** |Explicit final handover below, unknown causes remain NOT VERIFIED; closed delivery/VoiceOver/tests not reopened. |
+| A6 Approved next first spec/capacity/measurement schedule | **NOT DONE** |[020](020-rescue-acquisition-follow-up-proposal.md) is reviewable, proposed14 Dec–13 Mar90-day frame/first30-day cycle14 Dec–12 Jan. Ibrahim decision pending; dates/capacity not activated. |
+
+### Fixed-cohort final outcomes
+
+- **Technical28 DONE GSC/GA4**, intended=actual10 Nov–7 Dec28/28. Exact proof0/checklist8/Custom99/cost0 impressions, all0 clicks; checklist34.3/Custom47.2 average position, zero-impression pages no meaningful rank. GA4 property context49sessions/28engaged/206events/3rawgenerate_lead, googleorganic3/3/0; not page conversion or qualified leads.
+- **Lumo14 DONE GSC**,23 Nov–6 Dec14/14,0 impressions/clicks/no rank. GA4 same calendar range already complete7 Dec, not repeated or inferred as Lumo conversion. Fresh stored index DONE,8 Dec17:45:01 crawl/valid Breadcrumbs1.
+- **Origin28 PARTIAL overall**, intended13 Nov–10 Dec; actual GSC13 Nov–9 Dec27/28, proof0/checklist8 impressions,0clicks/checklist34.3. Missing10 Dec not zero. GA4 independently28/28,53sessions/30engaged/234events/3rawlead; googleorganic4/4/0. Handover unchanged intended GSC range.
+- **Excel7 DONE GSC/GA4calendar**,2–8 Dec7/7. Exact GSC2impressions/0clicks/71; property context3sessions/3engaged/18events/0rawlead, googleorganic1/1/0. Tiny sample not a rewrite or demand finding.
+
+### Final owner handover — no scheduled continuation
+
+All rows handed to **Ibrahim11 Dec**; later Codex execution requires separately authorised continuation. Dates below are proposed read-after-end/lag retries, not reminders or agent commitments. Live/source/original/revision provenance in019 and listed here; reporting boundaries independent, missing days remain PARTIAL. No calendar or publication clocks reset by product rebuilds.
+
+| Unfinished observation | Exact intended range | Source / live URL and clock | Proposed owner follow-up |
+|---|---|---|---|
+| Origin28 GSC missing10 Dec |13 Nov–10 Dec28dates; actual through9 Dec27/28 |`work/fragmented-application-estate-modernisation.html`/[proof](https://www.duniaops.com/work/fragmented-application-estate-modernisation) and `resources/software-project-handover-checklist.html`/[checklist](https://www.duniaops.com/resources/software-project-handover-checklist). Original29 Oct14:39:59; origin revision12 Nov17:44:51.507 GMT. GA4 already28/28. |Ibrahim,14 Dec if source-complete; otherwise retain exact missing date for18 Dec batch. |
+| CACHE28 |17 Nov–14 Dec |Proof/checklist above, `services/custom-software-development.html`/[Custom](https://www.duniaops.com/services/custom-software-development), `content/blog/bespoke-software-development-cost-uk.md`/[cost](https://www.duniaops.com/blog/bespoke-software-development-cost-uk).16 Nov cache revision distinct from originals/9 Novtechnical/12 Novorigin/19 Novcopy. |Ibrahim,18 Dec; retry21 Dec if delayed. |
+| LUMO28 |23 Nov–20 Dec |`content/blog/building-a-privacy-first-ios-app-lessons-from-lumo.md`/[live](https://www.duniaops.com/blog/building-a-privacy-first-ios-app-lessons-from-lumo). Original22 Nov08:54:06.813 GMT; same-day compact/banner changes annotated in019. Index observation nowDONE, performance28not read. |Ibrahim,21 Dec if complete; retry24 Dec. |
+| EXCEL14 |2–15 Dec |`content/blog/outgrowing-excel-when-to-build-a-custom-business-app-and-when-not-to.md`/[live](https://www.duniaops.com/blog/outgrowing-excel-when-to-build-a-custom-business-app-and-when-not-to). First1 Dec00:15:17.115 GMT,8839973/deploy6b0e118575a16528059e5640; stored index observation4 Dec remains dated. |Ibrahim,18 Dec; retry21 Dec. |
+| EXCEL28 |2–29 Dec |Same original Excel source/URL, not publication-inclusive1 Dec range. |Ibrahim,4 Jan2027; retry8 Jan. |
+| RESCUE newarticle7/14/28 and service commercialrevision |8–14 Dec /8–21 Dec /8 Dec–4 Jan2027 |`content/blog/software-project-rescue-assessment-cost-uk.md`/[article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk), `services/software-project-rescue.html`/[service](https://www.duniaops.com/services/software-project-rescue). Article first/service revision7 Dec18:08:01.411 GMT, ed8ba8b; SVGfix18:12:22.804, c0ac934. Originalservice8 Sep retained. |Ibrahim,18 Dec/24 Dec/8 Jan; lag retries21 Dec/28 Dec/11 Jan. Not mature on11 Dec. |
+| Google residual commercial/indexing/processing evidence |No fabricated performance window |Cost discovered-not-indexed/no crawl; W08 indexed/invalid1 each from2 Nov20:01:06/19:54:13; sitemap processing flags; Rescuearticleunknown. Public17-page eligibility PASS. Lumo index blocker CLOSED. |Ibrahim,18 Dec bounded stored-state review if continued; cause/reprocessingNOTVERIFIED. No request or speculative fix. |
+| Authority/reviews/actual distribution |Not a performance cohort |015D3/D5/A4 external executionNOTVERIFIED; profiles/admin/eligibleclients unestablished, draftsunsent. Owner10 Dec Rescueunposted is dated, current posting unverified. |Ibrahim at next-programme decision; only factual/authority-dependent follow-through, no automated message/review/post. |
+| Historical missing first7/14 and country/card discrepancy |Original historical limitations retained |No fabricated backfill. Bounded investigation DONE, cause NOT VERIFIED; unrelated closed cohorts stay closed. |Final limitation carried11 Dec; no repeated unchanged investigation. |
+| Next programme |[020 proposed spec](020-rescue-acquisition-follow-up-proposal.md) |One active item, two sessionsweekly, maxonecandidate/fortnight, zero defaultarticlequota; first priority Rescue exposure/distribution/measurement of approved offer. |Ibrahim next reply: approve/revise/explicitly defer. Not currently approved or explicitly deferred. |
+
+### Validation and delivery scope
+
+Fresh11 Dec09:42:01 GMT17-page GET/canonical/noindex/robots/53-URLmap PASS; analytics10401 bytes matches ec2b5da81a16 local/live. Parser proof multiple-title flag is its labelled inline SVG, not a duplicate document-head title. Attributionguard+4cache and5breadcrumb native cases PASS. No fresh full npm/build/mobile/desktop/manual/form certificate;7 Dec67-test/491-file evidence remains exact-release dated. Current production ready6b1b41cd42769ba84aa69448/source42a1251 published11 Dec00:20:45.910 scheduledrockimals-today, not a deployment by this run. Node runtime/user/product changes preserved. Documentation-only consistency/privacy/local-links/date/diff and authorised commit/push results are recorded below after execution.
+
+### 11 December09:49 GMT — final automation disposition and documentation validation
+
+Final scheduled account reads and explicit owner/date handover are complete. The existing automation `duniaops-seo-60-30-takip` was **deleted through the app tool**, response `deleteStatus: deleted`. Its returned snapshot confirms the same Monday/Friday09:00 schedule and11 Dec end; no extension, replacement or duplicate. This ends only the old scheduled mandate, not an invented next-programme approval/explicit deferral.017D5/A6 remain NOT DONE pending Ibrahim's decision on020. All beyond-tail reads remain handover, not automatically executed. The app deletion response establishes the actual result; no schedule extension or settings workaround was used.
+
+Documentation checks PASS:16 explicit task-related Markdown paths,53 new local Markdown targets,14 exact inclusive range counts,all11 tail D/A classifications,closed-case/current-state/source-grain/privacy consistency,17 known private-token checks with0matches,new-line email/private-Sheet-URL/secret-marker scan and `git diff --check`. Only programme documentation changed. Fresh expected credential-free origin and existing main→origin/main verified,fetched,remote main hash42a1251b2c2bc8f5052054d03e74aaf372383d32 equals base,0/0 divergence. Authorised atomic `[skip netlify]` documentation commit/normalpush follows these checks; resulting hash and verified delivery are reported in the chat. No full-suite/site/manual check is claimed beyond the dated and fresh bounded scopes above.
