@@ -5,9 +5,9 @@ slug: "shouwakusei-hayasa-tani"
 title: "小惑星はどれくらい速い？数字と単位を一緒に読もう"
 description: "小惑星に共通の速さはありません。km/sとkm/h、紙を使った比較、画面の動きが速さの目盛りではない理由を親子で考えます。"
 category: "learn-space"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-14T10:26:26.014Z"
+updated: "2026-12-14T10:26:26.014Z"
+draft: false
 image: "/assets/rockimals-blog/asteroid-speed-for-kids/cover.jpg"
 imageAlt: "星の間の測定用の道、砂時計、矢印付きの岩の小惑星を描いた3枚の切り絵風カード。距離・時間・速さの象徴で、科学的な縮尺ではありません"
 imageLabels: ["距離", "時間", "速さ"]

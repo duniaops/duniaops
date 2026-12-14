@@ -5,9 +5,9 @@ slug: "wie-schnell-sind-asteroiden"
 title: "Wie schnell sind Asteroiden? Zahl und Einheit gehören zusammen"
 description: "Asteroiden haben keine gemeinsame Geschwindigkeit. Vergleicht km/s und km/h mit einem Papiermodell und erfahrt, warum Bildschirmbewegungen kein Geschwindigkeitsmaßstab sind."
 category: "learn-space"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-14T10:26:26.014Z"
+updated: "2026-12-14T10:26:26.014Z"
+draft: false
 image: "/assets/rockimals-blog/asteroid-speed-for-kids/cover.jpg"
 imageAlt: "Drei Karten in Papierkunst mit einer Messstrecke zwischen Sternen, einer Sanduhr und einem felsigen Asteroiden mit Pfeil; Symbole für Strecke, Zeit und Tempo, kein wissenschaftlicher Maßstab"
 imageLabels: ["Strecke", "Zeit", "Tempo"]

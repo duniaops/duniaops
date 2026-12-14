@@ -5,9 +5,9 @@ slug: "xiao-xing-xing-su-du-dan-wei"
 title: "小行星飞得有多快？把数字和单位一起读"
 description: "小行星没有统一的速度。一起理解km/s与km/h，用纸上模型比较，并看看为什么画面移动不能作为真实速度的刻度。"
 category: "learn-space"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-14T10:26:26.014Z"
+updated: "2026-12-14T10:26:26.014Z"
+draft: false
 image: "/assets/rockimals-blog/asteroid-speed-for-kids/cover.jpg"
 imageAlt: "三张剪纸风卡片分别画着星星之间的测量路径、沙漏，以及带箭头的岩石小行星；象征距离、时间和速度，并非科学比例图"
 imageLabels: ["距离", "时间", "速度"]

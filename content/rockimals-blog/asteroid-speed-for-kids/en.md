@@ -5,9 +5,9 @@ slug: "how-fast-do-asteroids-travel"
 title: "How Fast Do Asteroids Travel? Read the Number and the Unit"
 description: "Asteroids do not share one speed. Explore km/s and km/h, try a paper comparison and learn why a moving picture is not a speed scale."
 category: "learn-space"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-14T10:26:26.014Z"
+updated: "2026-12-14T10:26:26.014Z"
+draft: false
 image: "/assets/rockimals-blog/asteroid-speed-for-kids/cover.jpg"
 imageAlt: "Three paper-cut cards showing a star-to-star measuring path, an hourglass and a rocky asteroid with an arrow; symbolic distance, time and speed, not a scientific scale"
 imageLabels: ["Distance", "Time", "Speed"]

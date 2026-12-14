@@ -5,9 +5,9 @@ slug: "a-que-velocidad-viajan-asteroides"
 title: "¿A qué velocidad viajan los asteroides? Lee el número y la unidad"
 description: "Los asteroides no comparten una sola velocidad. Compara km/s y km/h, prueba un modelo de papel y descubre por qué la animación no es una escala científica."
 category: "learn-space"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-14T10:26:26.014Z"
+updated: "2026-12-14T10:26:26.014Z"
+draft: false
 image: "/assets/rockimals-blog/asteroid-speed-for-kids/cover.jpg"
 imageAlt: "Tres tarjetas de papel recortado con una distancia medida entre estrellas, un reloj de arena y un asteroide rocoso con una flecha; símbolos de distancia, tiempo y velocidad, sin escala científica"
 imageLabels: ["Distancia", "Tiempo", "Velocidad"]

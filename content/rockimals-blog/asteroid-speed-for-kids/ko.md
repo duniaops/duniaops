@@ -5,9 +5,9 @@ slug: "sohaengseong-sokdo-danwi"
 title: "소행성은 얼마나 빠를까요? 숫자와 단위를 함께 읽어요"
 description: "모든 소행성의 속도가 같지는 않아요. km/s와 km/h를 비교하고 종이 모형으로 살펴보며 화면 움직임이 속도 눈금이 아닌 이유를 알아봐요."
 category: "learn-space"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-14T10:26:26.014Z"
+updated: "2026-12-14T10:26:26.014Z"
+draft: false
 image: "/assets/rockimals-blog/asteroid-speed-for-kids/cover.jpg"
 imageAlt: "별 사이의 측정 경로, 모래시계, 화살표가 붙은 바위 소행성을 담은 종이 공예풍 카드 세 장. 거리·시간·속도의 상징이며 과학적 축척이 아닙니다"
 imageLabels: ["거리", "시간", "속도"]

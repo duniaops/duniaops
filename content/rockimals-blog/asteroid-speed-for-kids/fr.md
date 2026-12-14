@@ -5,9 +5,9 @@ slug: "vitesse-asteroides-enfants"
 title: "À quelle vitesse vont les astéroïdes ? Lire le nombre et l’unité"
 description: "Les astéroïdes n’ont pas tous la même vitesse. Comparez km/s et km/h, essayez un modèle en papier et distinguez animation et mesure scientifique."
 category: "learn-space"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-14T10:26:26.014Z"
+updated: "2026-12-14T10:26:26.014Z"
+draft: false
 image: "/assets/rockimals-blog/asteroid-speed-for-kids/cover.jpg"
 imageAlt: "Trois cartes en papier découpé avec un trajet mesuré entre étoiles, un sablier et un astéroïde rocheux accompagné d’une flèche ; symboles de distance, durée et vitesse, sans échelle scientifique"
 imageLabels: ["Distance", "Durée", "Vitesse"]

@@ -5,9 +5,9 @@ slug: "asteroitler-ne-kadar-hizli-gider"
 title: "Asteroitler ne kadar hızlı gider? Sayıya ve birime birlikte bakın"
 description: "Bütün asteroitlerin tek bir hızı yoktur. km/s ve km/sa birimlerini, küçük bir kâğıt modelini ve ekran hareketinin neden hız ölçeği olmadığını keşfedin."
 category: "learn-space"
-published: "2099-01-01T10:00:00Z"
-updated: "2099-01-01T10:00:00Z"
-draft: true
+published: "2026-12-14T10:26:26.014Z"
+updated: "2026-12-14T10:26:26.014Z"
+draft: false
 image: "/assets/rockimals-blog/asteroid-speed-for-kids/cover.jpg"
 imageAlt: "Yıldızlar arasında ölçüm yolu, kum saati ve okla gösterilen kayalık asteroit içeren üç kâğıt kesme kart; mesafe, süre ve hız için simgeler, bilimsel ölçek değil"
 imageLabels: ["Mesafe", "Süre", "Hız"]
