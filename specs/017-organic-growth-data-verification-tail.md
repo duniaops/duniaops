@@ -1,6 +1,6 @@
 # Organic Growth — Day-90 Complete-Data Verification
 
-**Status:** CLOSED WITH EXCEPTIONS11 Dec. Final scheduled verification/handover DONE; D1–D5/A1–A6 DONE for scoped evidence/disposition/approved successor. Original business target0 NOT DONE, origin28 GSC27/28 PARTIAL carried into020. No missing data or external-execution exception marked successful.
+**Status:** CLOSED WITH EXCEPTIONS11 Dec; successor approved and executing020. D1–D5/A1–A6 scoped closure retained. Carried origin28 GSC now28/28 DONE14 Dec; original target0 NOTDONE and other evidence limitations unchanged. No extension of the original tail.
 **Type:** Measurement / Programme Close
 **Priority:** P1
 **Scheduled:** 7–11 December 2026
@@ -247,3 +247,9 @@ Ibrahim replied **“onayliyorum”** to the linked14 December start proposal, a
 003/017 are **CLOSED WITH EXCEPTIONS**:0 qualified organic/targetNOTDONE, origin28 GSC27/28 and all stated Google/profile/historical limitations remain honest carry-ins. Codex continues routine observations under020 from14 December; Ibrahim remains owner. No new account read or customer action in this activation task.
 
 Single successor heartbeat `01d3e98a-cc90-423b-92d4-c64d7571e7b5` ACTIVE/current-chat target verified by app view/persisted configuration. Monday/Thursday09:00 Europe/London through13 March;18 December replaces17 December and8 January replaces7 January. Old automation remains deleted. Capacity, permissions, exact cohort calendar and final pre-close/lag handover are authoritative in020; this approval does not authorise publication, outreach, forms, requests or account changes.
+
+### 14 December — carried origin28 coverage CLOSED under020
+
+Codex's approved020 first session captured unchanged intended **13 November–10 December** GSC **28/28 DONE**, with independently established source boundary12 December/freshness3h. Exact proof0impressions/0clicks/no meaningful rank; checklist8/0/0%/34.3. Fixed chart andDays28 verified,10 December is now inside the complete source boundary. Prior11 December27/28 remains historical, not a measured-zero backfill. GA4 same calendar was already28/28 on11 December and is not reread or converted into page-level leads. **Remove18 December origin retry.** Canonical fresh source and limitations in [018](018-organic-growth-measurement-ledger.md), active execution/calendar in [020](020-rescue-acquisition-follow-up-proposal.md).
+
+Original execution/tail closure and publication/revision clocks stay intact. Other unfinished observations keep their intended ranges; cache28 and new Rescue7/Excel14 are Codex18/retry21 December.0qualifiedorganic and closed-case/no-new-case reconciliation do not imply conversion success or a new reply. No form, manual-screen-reader, production delivery, indexing request or deployment; no closed test reopened.

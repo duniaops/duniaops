@@ -1,6 +1,6 @@
 # Organic Growth Week 08 — First Proof and Handover Checklist
 
-**Status:** Production/original28/origin14/cache14/manual delivery DONE.11 Dec technical28 DONE GSC/GA4; origin28 GSC27/28PARTIAL through9 Dec, GA4calendar28/28. Stored2 Novinvalid Breadcrumbs/new crawlNOTVERIFIED; bothsitemapprocessingflags. Owner handover017.
+**Status:** Production/original28/origin14/cache14/manual delivery/technical28 DONE; carried origin28 nowGSC28/28 DONE14 Dec,GA4 already28/28. CACHE28 due18 Dec under020. Last stored W08 Google read11 Dec retained; no new crawl/manual/delivery claim.
 **Type:** Proof Page / Linkable Resource
 **Priority:** P1
 **Scheduled:** 26 October–1 November 2026
@@ -256,3 +256,9 @@ Technical intended10 Nov–7 Dec actual GSC10 Nov–5 Dec 26/28: proof 0 impress
 Technical28 **10 Nov–7 Dec DONE28/28 GSC/GA4**: proof0impressions/clicks; checklist8/0/0%/34.3. Origin28 intended13 Nov–10 Dec remains **PARTIAL GSC27/28** actual13 Nov–9 Dec, proof0/checklist8/0/34.3; missing10 Dec not a measured zero despite requested-range UI placeholder. Independent GA4calendar28/28 is property context53sessions/30engaged/234events/3rawlead, googleorganic4/4/0, not W08conversion. Ibrahim receives unchanged-range GSC retry14 Dec/retry18 Dec; cache28 17 Nov–14 Dec read18 Dec/retry21 Dec.
 
 Stored Google still indexed/invalidBreadcrumbs1 each from2 Nov20:01:06/19:54:13 smartphonecrawls. Allowed/success/selfcanonical, **both sitemap fieldsTemporaryprocessingerror**; checklist7 DecactualURLfield now superseded, discoveryreferrerschangedwithoutnew crawl. Post-fixreprocessing/causeNOTVERIFIED, no Test live/request. Freshpublic eligibility17-pagePASS is separate. Original29 Oct/9 Novtechnical/12 Novorigin/16 Novcache/19 Novcopy clocks distinct. VoiceOver10 Novownerconfirmation and27 Novactualdelivery/notification remainDONE; no retest or follow-up question. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.
+
+### 14 December — carried origin28 coverage CLOSED under020
+
+Codex's approved020 first session captured unchanged intended **13 November–10 December** GSC **28/28 DONE**, with independently established source boundary12 December/freshness3h. Exact proof0impressions/0clicks/no meaningful rank; checklist8/0/0%/34.3. Fixed chart andDays28 verified,10 December is now inside the complete source boundary. Prior11 December27/28 remains historical, not a measured-zero backfill. GA4 same calendar was already28/28 on11 December and is not reread or converted into page-level leads. **Remove18 December origin retry.** Canonical fresh source and limitations in [018](018-organic-growth-measurement-ledger.md), active execution/calendar in [020](020-rescue-acquisition-follow-up-proposal.md).
+
+Original execution/tail closure and publication/revision clocks stay intact. Other unfinished observations keep their intended ranges; cache28 and new Rescue7/Excel14 are Codex18/retry21 December.0qualifiedorganic and closed-case/no-new-case reconciliation do not imply conversion success or a new reply. No form, manual-screen-reader, production delivery, indexing request or deployment; no closed test reopened.

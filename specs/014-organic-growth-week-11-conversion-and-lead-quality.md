@@ -1,6 +1,6 @@
 # Organic Growth Week 11 — Conversion and Qualified-Lead Optimisation
 
-**Status:** Scoped delivery/cache14 DONE; origin28GA4calendar28/28/GSC27/28PARTIAL final11 Dec. Qualified-organic target0 NOTDONE; old caseCLOSED/next action none, new non-buyer solicitationunqualified. Cache28 andmissingoriginGSC handedover017.
+**Status:** Scoped delivery/cache14 and origin28 coverage DONE after14 Dec GSC28/28 retry; GA4 already28/28. Fresh private0qualifiedorganic/no new retainedcase,oldcaseCLOSED/nextactionnone. CACHE28 next18 Dec under020; no conversion-impact claim.
 **Type:** Conversion / Measurement
 **Priority:** P1
 **Scheduled:** 16–22 November 2026
@@ -203,3 +203,9 @@ Existing non-test enquiry **CLOSED — owner-confirmed already replied to and de
 Origin28 intended **13 Nov–10 Dec**: GSCactual13 Nov–9 Dec27/28PARTIAL, proof0/checklist8impressions/0clicks/checklist34.3; missing10 Decnotzero. GA4independentcalendar28/28DONE53sessions/30engaged/234events/3rawgenerate_lead, googleorganic4/4/0. No page filter/safeidentityQAjoin; known27 Novtests annotated, no aggregate manual subtraction into conversionrate. Technical28nowDONE, cache14alreadyDONE. Cache28 intended17 Nov–14 Dec **not yet mature**, handed to Ibrahim18 Dec/retry21 Dec; originmissingdate Ibrahim14 Dec/retry18 Dec.16 Novcache10:50:50.905 GMT/6708100clockretained.
 
 Freshread-onlysources10retained=8knowninitiatedtests+ownerclosedout of scope+new8 Decnon-buyer solicitation,0qualifiedorganic. RawSheet6rows/5tests+staleunresolved unchanged; owner7 Decclosureoverridesoperationalcase, next action none. Newsolicitationunqualified/non_buyer_solicitation, next action none, authenticityunverified; notnewRescuelead. Separateowner-reportedcostinterestsource/qualificationunverified, notassignedanotherreply. Closedthree-route delivery/notifications andVoiceOverstayDONE. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.
+
+### 14 December — carried origin28 coverage CLOSED under020
+
+Codex's approved020 first session captured unchanged intended **13 November–10 December** GSC **28/28 DONE**, with independently established source boundary12 December/freshness3h. Exact proof0impressions/0clicks/no meaningful rank; checklist8/0/0%/34.3. Fixed chart andDays28 verified,10 December is now inside the complete source boundary. Prior11 December27/28 remains historical, not a measured-zero backfill. GA4 same calendar was already28/28 on11 December and is not reread or converted into page-level leads. **Remove18 December origin retry.** Canonical fresh source and limitations in [018](018-organic-growth-measurement-ledger.md), active execution/calendar in [020](020-rescue-acquisition-follow-up-proposal.md).
+
+Original execution/tail closure and publication/revision clocks stay intact. Other unfinished observations keep their intended ranges; cache28 and new Rescue7/Excel14 are Codex18/retry21 December.0qualifiedorganic and closed-case/no-new-case reconciliation do not imply conversion success or a new reply. No form, manual-screen-reader, production delivery, indexing request or deployment; no closed test reopened.

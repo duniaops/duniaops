@@ -1,6 +1,6 @@
 # Rescue Acquisition Follow-up — Approved Operating Plan
 
-**Status:** APPROVED11 December2026; scheduled start14 December. Future sessions are not completed observations.
+**Status:** IN PROGRESS — first evidence session executed14 December2026, Day1/90. Origin28 coverage DONE; exact Rescue baselines, stored states, offer/buyer paths and privacy-safe report scopes captured. Source/content change HOLD; next review18 December09:00 Europe/London. No new publication or deployment.
 **Owner:** Ibrahim Uylas. **Executor:** Codex for routine evidence, preparation and record maintenance; Ibrahim for commercial facts and separately authorised external activity.
 **Period:**14 December2026–13 March2027,90 calendar days. First30-day cycle14 December–12 January; review14 January after reporting lag.
 **Approval provenance:** Ibrahim replied “onayliyorum” to the11 December request to start this linked plan on14 December. This approves the first spec, dates, capacity and routine continuation. It does not change the recorded scope of external-action permissions.
@@ -42,7 +42,7 @@ Single ACTIVE heartbeat **DuniaOps Rescue müşteri kazanımı**, ID `01d3e98a-c
 
 | Carried observation | Intended full daily range | Approved read / regular-slot retry |
 |---|---|---|
-| Origin28 GSC |13 November–10 December;11 December actual through9 December27/28 |14 December;18 December if delayed. GA4 calendar already28/28, not a page conversion result. |
+| Origin28 GSC |13 November–10 December, GSC28/28 DONE14 December |Closed, remove18 December retry. GA4 calendar already28/28 on11 December; not a page conversion result. |
 | CACHE28 |17 November–14 December |18 December/retry21 December |
 | LUMO28 |23 November–20 December |21 December if complete/retry24 December |
 | EXCEL14 |2–15 December |18 December/retry21 December |
@@ -77,3 +77,45 @@ Ibrahim explicitly approved this linked first spec, dates and capacity. Codex cr
 
 
 **Concurrent-work preservation:**58 unrelated Rockimals paths appeared during activation. They remain user-owned and are excluded from validation/staging/commit scope. Only the seven programme Markdown paths are included; explicit path-limited delivery preserves concurrent source and index work.
+
+### 14 December — first evidence session, Day1/90
+
+**Phase:** Week1 evidence/preparation in the approved Rescue follow-up. Codex executed routine checks; Ibrahim remains programme owner. [018](018-organic-growth-measurement-ledger.md) contains the fresh source groups saved during capture; [019](019-organic-growth-asset-register.md) keeps provenance and later observations. The original003 programme remains closed with exceptions, not the current calendar.
+
+**Result:** origin28 intended13 November–10 December is now GSC28/28 DONE, proof0/checklist8 impressions, zero clicks; remove its18 December retry. Fresh GSC boundary12 December,3–3.5h; GA4 prior-complete13 December independently. Fixed pre-cycle service15 November–12 December28/28:196 impressions/0clicks/42.1 global, UK82/0/52.9; first10/18 and10/16 query samples, not complete demand. New cost article stored URLunknown; service indexed but crawl27 October precedes7 December offer revision. Public5-page offer/path eligibility passes.
+
+**Measurement improvement:** existing temporary GA4 filters can separately read hostname, landing page and page path with session source/medium, without account-setting changes. The property28-day53sessions/31engaged/3rawlead is distinct from www-hostname19/12/3 and exact-service landing1direct session. Exact article landing1LinkedIn session in the common28 calendar is not a full post-live cohort or evidence of owner posting. Article8–13 December6 available daily dates shows0 captured landing/page-path events; service page-path same range0. Consent, event-scope, tiny samples and safe QA/private-ID linkage limits remain; no conversion-rate calculation. These are report observations, not proof nobody read the pages.
+
+**Private result:**10 retained records unchanged, no genuinely new form submission since the11 December reconciliation;0 verified qualified organic in the checked retained/private scope. Existing owner-declined case stays CLOSED/next actionnone; non-buyer solicitation remains unqualified. Separate owner-reported cost interest is not a new assigned reply or a verified acquisition. New all-channel first30-day target is not yet assessed; no full-cycle result on Day1.
+
+#### First-session acceptance disposition
+
+| Acceptance / deliverable | Status | Actual evidence / next owner-date |
+|---|---|---|
+| Unchanged origin28 retry | **DONE** |GSC28/28, GA4 already complete; closed, no further retry. |
+| Exact service/article source and query baseline | **DONE for bounded capture** |GSC global/UK/service query samples and article5 available daily dates in018. Not a demand-volume or causal estimate. |
+| Stored Google state | **DONE for read** |Service indexed/oldcrawl, articleunknown; post-offer reprocessing and unknown-index cause **NOT VERIFIED**. Codex18 December bounded follow-through. |
+| Approved offer, proof, reciprocal buyer-path inventory | **DONE** |Fresh5 URLs HTTP/canonical/robots/noindex/sitemap53; price/timing/credit/CTA/service↔article/guide/proof/checklist paths checked. GET-only, not a form/manual test. |
+| Privacy-safe page/landing/session-source report availability | **DONE for report scope** |Temporary hostname+anchored landing/page-path filters verified; downstream attribution/safe row-level QA isolation **NOT VERIFIED**, not configured or inferred. Codex18 December review. |
+| Fresh private reconciliation | **DONE for source read** |10 retained/8 known tests/closedcase/non-buyer, no new case; Sheet stale label not reopened.0 qualified organic, new cycle outcome not yet assessed. |
+| Current source/content candidate | **HOLD** |No diagnosed source cause; public paths pass, relevant captured exposure/traffic too small to diagnose offer/title/form defect. One active priority is exposure/discovery/distribution of the existing offer. |
+| Source records / validation / documentation delivery | **DONE for source reconciliation and checks** |018/019/020 and affected source specs reconciled; actual documentation commit/push result is attested by Git history and this run outcome. A failed delivery must be reported separately, not inferred from this row. |
+|18 December review and later first7/14/28 observations | **NOT DONE — scheduled, not overdue** |Codex18 December/retry21 December; exact intended ranges below unchanged. |
+| First30-day business review | **NOT DONE — scheduled** |Codex14 January after14 December–12 January, independently source-complete. No early success/failure declaration. |
+
+#### Week1 operational plan
+
+| Day | Concrete disposition | Executor / evidence dependency |
+|---|---|---|
+| Mon14 Dec |First-session source groups, origin closure, report scopes, private reconciliation and live buyer-path inventory executed. HOLD source/content change. |Codex;018 captures and documentation delivery. |
+| Tue15 Dec |Excel14 intended2–15 December ends; no premature same-day complete-data claim or additional run. |Codex reads18 December with source-specific lag. |
+| Wed16 Dec |Existing offer/source stays unchanged; no quota article or closed-form/manual retest. |No extra automated session; factual/external decisions remain Ibrahim's. |
+| Thu17 Dec |Review deliberately replaced by18 December; absence of a17 December run is expected. |Existing approved single automation, no duplicate. |
+| Fri18 Dec09:00 |Read CACHE28/EXCEL14/Rescue7 independently, retain partials and21 December retry; finish only missing clean-link distribution brief and distinguish actual posting from prepared copy. |Codex; GSC/GA4 complete boundaries, fresh private evidence and factual permission limits. |
+
+First7 intended8–14 December remains **PARTIAL**: article GSC8–12 December5/7 and GA4 available8–13 December6/7;14 December not complete.18 December full read is retained. No shortened replacement or completed cohort from the early baseline. Next Lumo28,Excel28,Rescue14/28 dates and13 March end unchanged. Existing automation prompt updated to remove closed origin retry and use dated14 December findings; schedule, status, target and replacement dates preserved. No new reminder or external action.
+
+
+**14 December completion validation:** seven explicit programme Markdown paths only;15 new local Markdown targets,seven inclusive date counts,two anchored landing-filter recipe checks,source boundary/grain/private classification/partial-vs-closed consistency and17 known private-token checks with0matches PASS. Added-line email/private-Sheet-URL/secret-marker scan and task-path `git diff --check` PASS. No unrelated changes at validation. Current main→origin/main/expected credential-free origin verified,fetched,0/0 and remote base1025445a431a9681034b5423cdf3d9febde8c68b. Atomic[skip netlify] documentation commit and normal push follow; actual verified hash/status in Git history and run outcome. No fresh full npm/build/mobile/desktop/manual/form test required or claimed for this documentation-only session.
+
+**Automation maintenance DONE:** existing successor prompt updated/read back ACTIVE with closed origin retry removed and14 December evidence explicitly dated. Exact schedule/end/target/name/kind/status preserved; no new reminder,extension or duplicate. Next session remains18 December09:00 London, not17 December.
