@@ -182,6 +182,16 @@ Bu satır, aynı kaynak plandaki ilk 13 haftalık sıranın devamıdır; ayrı b
 
 **11 Aralık hazırlık bakımı:** [iOS 1.5.9 ürün uyumu ve ilgili rehber düzeltmeleri](../content/rockimals-blog/_editorial/asteroid-speed-for-kids-review-2026-12-11.md) yerelde tamamlandı. Konu 19 sekiz dilde taslak ve 14 Aralık hedefi koşullu kalır. Kullanıcı daha sonra bu bakımın commit/push ve deploy işlemini onayladı; [bakım yayın kararı](../content/rockimals-blog/_editorial/product-access-maintenance-release-2026-12-11.md) bu teslimi kapsar. Konu19 için pazartesi temiz/eşit depo kapısı ayrıca gerekir; bu hazırlık notu yeni konunun canlı yayın kaydı değildir.
 
+### 14 Aralık 2026 — 21 Aralık için devam kararı
+
+Konu 19 bugün sekiz dilde yayımlandı; [yayın kaydı](../content/rockimals-blog/_editorial/asteroid-speed-for-kids-publication-2026-12-14.md) önceki açık devam kararını kapatır. Kullanıcının yeni hazırlık isteğiyle sıradaki konu **20 — Dünya’ya yakın asteroit ne demektir? “Yakın” ne kadar yakın?** seçildi. Bu seçim havuz ID’sinin otomatik sıralanması değildir: boyut, mesafe ve hız rehberlerinin ardından sınıf adı, karşılaşma tarihi ve uzaklığın farklı sorulara yanıt verdiğini açıklar. 5 Aralık kesimli ölçüm bilim içerikleri için sınırlı yön gösterir; bu başlığa doğrudan talep veya trafik garantisi sayılmaz.
+
+| Sonraki pencere | Konu | Hazırlık kapsamı | Gerekçe |
+| --- | --- | --- | --- |
+| 21 Aralık 2026 Pazartesi 10.00 Europe/London, koşullu | 20 — Dünya’ya yakın asteroit ne demektir? | Brief, konuya özel kapak, sekiz dilde taslak, kaynak ve telefon önizleme incelemesi | “Yakın” sınıfını bugünkü konum ve çarpışma tahmininden ayırır; üç kutulu özgün okuma kartı |
+
+[Konu 20 brief’i](../content/rockimals-blog/_editorial/near-earth-asteroids-for-kids-brief.md) yazımdan önce kaydedildi. Yeni yazılar taslak kalır. Kullanıcı hazırlık tamamlandıktan sonra 14 Aralık’ta bu paketin commit/push işlemini onayladı; `[skip netlify]` kullanılır ve şimdi deploy yapılmaz. 18 Aralık cuma hazırlık ve 21 Aralık pazartesi koşullu yayın kapıları mevcut runbook’a göre yeniden değerlendirilir; daha sonraki haftalar için sıra belirlenmedi.
+
 ## 6. Sekiz dilde yayın düzeni
 
 Ortak kaynak brief'i İngilizce hazırlanabilir; yayımlanan sekiz dil sürümü aynı konuyu yerel okurun kullandığı kelimelerle anlatmalı. Her dil için H1, açıklama, görsel alt metni, CTA ve ilgili yazılar yerelleştirilmeli. Özel karakter adları ve oyun isimleri uygulamanın o dildeki kaynaklarıyla eşleşmeli.
