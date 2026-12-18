@@ -212,3 +212,23 @@ Built-in **image_gen** kullanıldı; CLI/API fallback yok. Üretilen kaynak `exe
 https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk
 
 No post was sent by Codex; owner10 Decsaidnotyetshared, subsequentcopy/linkquestionsnotpostingproof. Do not infer qualified leads or platform reach from tagging. Existingrelease7 Dec/sourceed8ba8b/SVGfixc0ac934 is complete; no site or linkredirectchange required. Fresh11 Decpublic eligibilityPASS, storedarticleURLunknown/first7 not mature. Exact8–14 Dec/8–21 Dec/8 Dec–4 Jan article/service-revision observations handedtoIbrahim11 Dec under[017](017-organic-growth-data-verification-tail.md), proposed18 Dec/24 Dec/8 Janreadswith21 Dec/28 Dec/11 Janlagretries. No automatic futureagentreadorscheduleextension. [020](020-rescue-acquisition-follow-up-proposal.md)nextfirst spec remainsunapproved, not another offer/articlecommission.
+
+## 18 December — distribution evidence and personal copy
+
+The DuniaOps company page published the Rescue assessment article on **10 December 2026**. The authenticated Published list displayed 12 organic impressions at the 18 December read. The post links to the cost article with the existing Rescue campaign parameters. The direct post page confirms the author and article. [Published company post](https://www.linkedin.com/feed/update/urn:li:share:7536822612618842112/)
+
+The personal Posts view showed no matching item among the rendered entries. Personal publication remains unverified. The personal copy below retains the existing opening, drops the fee figure and uses the canonical article URL. The company post is already available for measuring distribution. Review evidence and date windows are in [018](018-organic-growth-measurement-ledger.md) and [020](020-rescue-acquisition-follow-up-proposal.md).
+
+### Personal LinkedIn copy
+
+```text
+Already paid for software that still isn’t ready?
+
+Before funding another sprint, find out what’s usable, what’s risky and what to do next.
+
+Here’s what our Project Rescue Assessment covers and what you’ll get from the review.
+
+https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk
+
+#ProjectRescue #SoftwareDevelopment #TechnicalDebt
+```

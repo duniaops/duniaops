@@ -1,6 +1,6 @@
 # Organic Growth — Day-90 Complete-Data Verification
 
-**Status:** CLOSED WITH EXCEPTIONS11 Dec; successor approved and executing020. D1–D5/A1–A6 scoped closure retained. Carried origin28 GSC now28/28 DONE14 Dec; original target0 NOTDONE and other evidence limitations unchanged. No extension of the original tail.
+**Status:** CLOSED WITH EXCEPTIONS 11 December. Successor 020 completed carried origin28 on 14 December and CACHE28/Excel14/Rescue7 on 18 December. Original business outcome and evidence exceptions retain their dated disposition.
 **Type:** Measurement / Programme Close
 **Priority:** P1
 **Scheduled:** 7–11 December 2026
@@ -253,3 +253,7 @@ Single successor heartbeat `01d3e98a-cc90-423b-92d4-c64d7571e7b5` ACTIVE/current
 Codex's approved020 first session captured unchanged intended **13 November–10 December** GSC **28/28 DONE**, with independently established source boundary12 December/freshness3h. Exact proof0impressions/0clicks/no meaningful rank; checklist8/0/0%/34.3. Fixed chart andDays28 verified,10 December is now inside the complete source boundary. Prior11 December27/28 remains historical, not a measured-zero backfill. GA4 same calendar was already28/28 on11 December and is not reread or converted into page-level leads. **Remove18 December origin retry.** Canonical fresh source and limitations in [018](018-organic-growth-measurement-ledger.md), active execution/calendar in [020](020-rescue-acquisition-follow-up-proposal.md).
 
 Original execution/tail closure and publication/revision clocks stay intact. Other unfinished observations keep their intended ranges; cache28 and new Rescue7/Excel14 are Codex18/retry21 December.0qualifiedorganic and closed-case/no-new-case reconciliation do not imply conversion success or a new reply. No form, manual-screen-reader, production delivery, indexing request or deployment; no closed test reopened.
+
+### 18 December — carried measurement handover completed
+
+Successor 020 completed CACHE28, Excel14 and both Rescue7 scopes in GSC and GA4. Coverage is 28/28, 14/14 and 7/7 respectively. This updates the carried observations and removes their 21 December repeats. Original execution and verification-tail dates remain closed. The next Lumo28 and subsequent revision reads belong to the approved successor calendar. [Review and disposition](020-rescue-acquisition-follow-up-proposal.md) · [Source evidence](018-organic-growth-measurement-ledger.md)

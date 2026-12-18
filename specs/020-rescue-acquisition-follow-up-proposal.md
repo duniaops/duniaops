@@ -1,6 +1,6 @@
 # Rescue Acquisition Follow-up — Approved Operating Plan
 
-**Status:** IN PROGRESS — first evidence session executed14 December2026, Day1/90. Origin28 coverage DONE; exact Rescue baselines, stored states, offer/buyer paths and privacy-safe report scopes captured. Source/content change HOLD; next review18 December09:00 Europe/London. No new publication or deployment.
+**Status:** IN PROGRESS. Week 1 review completed 18 December. CACHE28, Excel14 and Rescue7 coverage closed in both sources. Company distribution verified and personal copy ready. Article discovered, service recrawled, source change HOLD. Next session 21 December at 09:00 Europe/London.
 **Owner:** Ibrahim Uylas. **Executor:** Codex for routine evidence, preparation and record maintenance; Ibrahim for commercial facts and separately authorised external activity.
 **Period:**14 December2026–13 March2027,90 calendar days. First30-day cycle14 December–12 January; review14 January after reporting lag.
 **Approval provenance:** Ibrahim replied “onayliyorum” to the11 December request to start this linked plan on14 December. This approves the first spec, dates, capacity and routine continuation. It does not change the recorded scope of external-action permissions.
@@ -43,11 +43,11 @@ Single ACTIVE heartbeat **DuniaOps Rescue müşteri kazanımı**, ID `01d3e98a-c
 | Carried observation | Intended full daily range | Approved read / regular-slot retry |
 |---|---|---|
 | Origin28 GSC |13 November–10 December, GSC28/28 DONE14 December |Closed, remove18 December retry. GA4 calendar already28/28 on11 December; not a page conversion result. |
-| CACHE28 |17 November–14 December |18 December/retry21 December |
+| CACHE28 | 17 November–14 December | GSC and GA4 calendar 28/28 DONE on 18 December. |
 | LUMO28 |23 November–20 December |21 December if complete/retry24 December |
-| EXCEL14 |2–15 December |18 December/retry21 December |
+| EXCEL14 | 2–15 December | GSC and GA4 14/14 DONE on 18 December. |
 | EXCEL28 |2–29 December |4 January/retry8 January |
-| Rescue article first7 / service revision7 |8–14 December |18 December/retry21 December |
+| Rescue article first7 / service revision7 | 8–14 December | GSC and GA4 7/7 DONE on 18 December. |
 | Rescue article first14 / service revision14 |8–21 December |24 December/retry28 December |
 | Rescue article first28 / service revision28 |8 December–4 January |8 January/retry11 January |
 
@@ -119,3 +119,26 @@ First7 intended8–14 December remains **PARTIAL**: article GSC8–12 December5/
 **14 December completion validation:** seven explicit programme Markdown paths only;15 new local Markdown targets,seven inclusive date counts,two anchored landing-filter recipe checks,source boundary/grain/private classification/partial-vs-closed consistency and17 known private-token checks with0matches PASS. Added-line email/private-Sheet-URL/secret-marker scan and task-path `git diff --check` PASS. No unrelated changes at validation. Current main→origin/main/expected credential-free origin verified,fetched,0/0 and remote base1025445a431a9681034b5423cdf3d9febde8c68b. Atomic[skip netlify] documentation commit and normal push follow; actual verified hash/status in Git history and run outcome. No fresh full npm/build/mobile/desktop/manual/form test required or claimed for this documentation-only session.
 
 **Automation maintenance DONE:** existing successor prompt updated/read back ACTIVE with closed origin retry removed and14 December evidence explicitly dated. Exact schedule/end/target/name/kind/status preserved; no new reminder,extension or duplicate. Next session remains18 December09:00 London, not17 December.
+
+### 18 December — Week 1 review
+
+GSC's complete reporting boundary reached 16 December. GA4's independent prior-complete day was 17 December. The intended CACHE28, Excel14 and Rescue7 windows were read through their original ends. Capture times, exact filters, metrics and source limits are in [018](018-organic-growth-measurement-ledger.md). Asset clocks and next observations are in [019](019-organic-growth-asset-register.md).
+
+| Deliverable or acceptance criterion | Status | Evidence or next action |
+|---|---|---|
+| CACHE28, 17 November–14 December | **DONE** | Four exact GSC pages each 28/28. Proof 0, checklist 11, Custom service 132 and cost guide 0 impressions, with zero clicks. GA4 property calendar 28/28 and 52 sessions, 30 engaged, 222 events, 3 raw `generate_lead` with dated QA context. |
+| Excel14, 2–15 December | **DONE** | GSC 14/14, two impressions and zero clicks. GA4 14/14. Exact-host landing and page-path report views each show zero recorded sessions. |
+| Rescue article and service first7, 8–14 December | **DONE** | GSC and GA4 7/7. Service 35 global and 27 UK impressions with zero clicks. Article zero search impressions. Each exact-host landing and page-path view shows zero recorded sessions and events in the full first7. |
+| Stored Google and live eligibility | **DONE for the scoped reads** | Article discovered via the corporate sitemap. Google records a 14 December service recrawl and the service remains indexed. Fresh two-page public eligibility check passes. Article crawl and indexing cause **NOT VERIFIED**. |
+| Company distribution | **DONE** | The authenticated Published view and direct permalink confirm the 10 December company post. The Published view showed 12 organic impressions on 18 December. |
+| Personal distribution and missing copy | **DONE for preparation**, personal publishing **NOT VERIFIED** | The personal Posts view had no matching Rescue post among the rendered items. Reused the prior personal draft's opening, shortened it to a price-free variant and supplied the clean canonical URL. [Copy and publishing evidence](project-rescue-assessment-offer-review-2026-12-07.md#18-december--distribution-evidence-and-personal-copy). |
+| Fresh checked enquiries and attribution | **DONE for source reconciliation** | Ten retained records unchanged and zero verified qualified organic enquiries. Safe row-level QA exclusion and downstream page-to-lead linkage remain **NOT VERIFIED**. First-cycle outcome remains open. |
+| Evidence-based next change | **DONE, HOLD** | The measured audience is small. Continue monitoring relevant exposure for the current offer, using the company posting evidence and the approved measurement windows. |
+| Later cohort reads | **NOT DONE, scheduled** | Codex checks Lumo28 on 21 December and runs the 24 December read for Rescue14, with the existing lag retries. Excel28 and Rescue28 follow the table above. |
+| First 30-day outcome | **NOT DONE, scheduled** | Codex assesses the 14 December–12 January period at the 14 January review. |
+
+The 21 December slot remains live for Lumo28. The three closed retries have been removed from the active plan. The 18 December review and documentation checks apply to this evidence session. The existing commercial release retains its 7 December source and publication provenance.
+
+**Automation maintenance DONE.** The active prompt was updated and read back with the 18 December evidence, closed retries and next cohort dates. The schedule, end date and destination were verified against their previous values.
+
+**Documentation validation DONE.** The nine programme files agree on source boundaries, cohort closures and next reads. Eight relative Markdown targets, the personal-copy anchor, eight inclusive window counts and the added-line privacy scan passed. The scan found no matches for 16 known private tokens. The public audit covered both Rescue pages, robots.txt and the sitemap. `git diff --check` passed. Full site and manual tests were outside this documentation review.

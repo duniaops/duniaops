@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** Rescue020 ACTIVE, first session14 Dec executed. Origin28 GSC/GA4 coverage DONE; fresh pre-cycle service/page/query/GA4 scopes and private reconciliation below.0 verified qualified organic in checked sources; new30-day outcome not yet assessed. Article first7 PARTIAL GSC5/7/GA4calendar6/7; full read18 Dec. No site change.
+**Status:** Rescue020 active. The 18 December review completed CACHE28, Excel14 and Rescue7 in GSC and GA4. Company distribution verified, article discovered and pending indexing, service recrawled after the offer revision. Zero verified qualified organic enquiries in the checked sources. First 30-day evaluation remains open.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** original `003-organic-client-acquisition-90-day-program.md`; approved current `020-rescue-acquisition-follow-up-proposal.md`.
@@ -1697,3 +1697,72 @@ Codex **18 December09:00 Europe/London** existing replacement review: cache28 in
 
 
 **14 December record/automation validation:** coherent seven-path source reconciliation complete;15 new local targets,seven intended/actual date counts,two documented filter regex checks,privacy patterns and17 known private-token checks/0matches PASS; task-pathdiffcheckPASS. Five-page live eligibility/path/analytics-byte audit is the fresh public scope,not a whole-site/runtime/manual certificate. Existing automation update verified ACTIVE with unchanged schedule/end/target and closed origin retry removed. Expected main→origin/main/credential-free origin fetched/verified,0/0 against1025445; authorised explicit-path atomic[skip netlify] commit/normal push follows. Delivery hash/status is reported from actual Git result,not invented in this source capture. No source/publication/private-data change.
+
+
+## Rescue review — 18 December 2026
+
+The scheduled review replaces 17 December. Codex executes under [020](020-rescue-acquisition-follow-up-proposal.md). The original programme and the 14 December origin retry are closed. This section records fresh source captures and the final disposition follows below.
+
+### Source boundaries and first CACHE28 captures
+
+GSC domain property `sc-domain:duniaops.com`, standard Web (text) daily report, 17 September–16 December, refreshed 3 hours before capture. Latest included complete date **16 December**. GA4 `DuniaOps - GA4`, default 28-day date control 20 November–17 December, 100% of available data. Independent complete prior calendar day **17 December**. These boundaries cover the intended ends of CACHE28, Excel14 and Rescue7. Calendar eligibility and a report actually read are recorded separately.
+
+GSC CACHE28 intended 17 November–14 December. Three exact `https://www.duniaops.com` URL filters read at 09:03:10–09:03:14 GMT, Web (text), daily, all countries and devices, no query filter. Each fixed chart shows the full intended range and the Days footer shows 28 dates. Values below are impressions, clicks, CTR and average position.
+
+| Exact path | Actual 28 dates |
+|---|---|
+| `/work/fragmented-application-estate-modernisation` | 0 / 0 / 0% / no meaningful rank |
+| `/resources/software-project-handover-checklist` | 11 / 0 / 0% / 32.4 |
+| `/services/custom-software-development` | 132 / 0 / 0% / 54.5 |
+
+The fourth page navigation timed out before a result was verified. The fourth CACHE28 page and the remaining source groups are initially pending capture. The figures above describe the stated window after the 16 November cache revision and cannot isolate its effect from other changes.
+
+### Private reconciliation, read-only
+
+Fresh Netlify retained list at this review has **10 records**, unchanged from 14 December. Latest retained receipt remains 8 December. The private Google Sheet metadata and bounded Ledger/Overview ranges show six dated rows, five previously classified tests and the legacy unresolved row. Five exact restricted-source joins were confirmed. The owner-confirmed 7 December disposition still closes the legacy case as out of scope. Retained classifications remain eight known initiated tests, the closed case, and the 8 December non-buyer solicitation. No new service-fit submission in the retained scope and **0 verified qualified organic enquiries** in the checked sources. The separate owner-reported cost interest remains unverified for acquisition and qualification. First-cycle outcome remains open through 12 January. No private write occurred.
+
+
+### Completed GSC cohort and stored-index reads
+
+The fourth CACHE28 navigation recovered at **09:05:28 GMT**. Exact `/blog/bespoke-software-development-cost-uk` chart and Days footer cover 17 November–14 December, 28/28, with 0 impressions, 0 clicks and no meaningful rank. Together with the first three rows, **CACHE28 GSC is complete**.
+
+**09:05:34–09:05:41 GMT**, same domain property and exact canonical www URL, Web (text), daily, all countries/devices, no query filter, refreshed 3 hours ago. Each chart and Days footer matches its intended window.
+
+| Cohort and exact path | Intended and actual | Impressions | Clicks | CTR | Average position |
+|---|---|---:|---:|---:|---:|
+| Excel14 `/blog/outgrowing-excel-when-to-build-a-custom-business-app-and-when-not-to` | 2–15 December, 14/14 | 2 | 0 | 0% | 71 |
+| Rescue article7 `/blog/software-project-rescue-assessment-cost-uk` | 8–14 December, 7/7 | 0 | 0 | 0% | — |
+| Rescue service revision7 `/services/software-project-rescue` | 8–14 December, 7/7 | 35 | 0 | 0% | 55 |
+
+Service query views at **09:11:18–09:11:19 GMT** show 10 rendered global rows and nine UK rows, all with zero clicks. UK country chip verified on the same seven dates, **27 impressions, 0 clicks, 0% CTR, average position 57.8**. In each view the visible search terms `software project rescue`, `software project rescue uk` and `erp rescue services` each have six impressions. UK is a country filter and appears independently of the term containing `uk`. Query rows and headline totals have different visibility and aggregation. These small samples give no demand-volume estimate or causal comparison to the earlier 28-day baseline.
+
+**09:11:01–09:11:04 GMT**, stored URL Inspection read-only. The Rescue cost article moved from 14 December `URL unknown` to **Discovered – currently not indexed**. Detected sitemap and referrer both point to the corporate `sitemap.xml`. Last crawl, crawl agent and canonical fields are N/A. This gives observed discovery and an unverified indexing cause. The service is **indexed** and Google records a successful, allowed smartphone crawl on **14 December at 19:24:29**, after the 7 December offer revision. Declared and selected canonical are the inspected URL, HTTPS is present, and one Breadcrumbs item is valid. Stored sitemap still shows a temporary processing error and the blog referrer. The recrawl date updates the prior 27 October record. Exact crawled offer text and search-snippet change were outside this read. No live Google test or indexing/validation request occurred. Current W08 and bespoke-cost stored states retain their last dated observations.
+
+
+### Completed GA4 observations and reporting scope
+
+Captured **09:12:40–09:14:09 GMT**. Independent prior-complete calendar day **17 December**. Traffic acquisition uses All Users, Session source/medium, Daily, 100% of available data and selected `generate_lead` key-event column. The displayed session key-event rate is still the all-events selection. The date chip, event selection and scope were checked on the loaded reports; an initial date-label locator expected an abbreviated month and was corrected against the displayed 2–15 December range. These are completed calendar observations within available report data.
+
+| Fixed property context, no page or hostname filter | Coverage | Sessions / engaged / events / raw `generate_lead` | Session source/medium, sessions / engaged / raw lead |
+|---|---:|---:|---|
+| CACHE28 17 November–14 December | 28/28 | 52 / 30 / 222 / 3 | direct 41/22/3, Google organic 3/3/0, LinkedIn referral 7/4/0, ChatGPT ai-assistant 1/1/0 |
+| Excel14 2–15 December | 14/14 | 9 / 7 / 57 / 0 | direct 3/2/0, Google organic 1/1/0, LinkedIn referral 2/2/0, ChatGPT ai-assistant 3/2/0 |
+| Rescue7 8–14 December | 7/7 | 5 / 4 / 33 / 0 | direct 2/1/0, Google organic 1/1/0, LinkedIn referral 1/1/0, ChatGPT ai-assistant 1/1/0 |
+
+Property context includes product traffic. The three CACHE28 raw events retain the known 27 November QA annotation and are left intact. Safe exact event-to-private-case linkage and conversion-rate denominator remain unverified.
+
+Temporary filtered reads used hostname exactly `www.duniaops.com`, all countries, and one of two verified report scopes per exact path. Landing page and query string used `^<path>/?(\?.*)?$`; Page path and screen class used `^<path>/?$`. The same source breakdown, daily granularity and event selection were visible. Excel article 2–15 December, Rescue article 8–14 December, and Rescue service 8–14 December each show **0 sessions, 0 engaged, 0 events and 0 raw generate_lead in each scope**. The property rows above are contextual and cannot be assigned to those pages. Consent, low volume and event scope limit inference from the zeros. Landing and page-path scopes describe different report views and are never added together. The earlier one LinkedIn-referred article landing belongs to the wider 15 November–12 December capture with the partial publication day. The full daily first7 now closes both sources, retaining its original 8–14 December window and the 14 December partial as history.
+
+### Actual LinkedIn distribution
+
+Authenticated read-only company Published view shows a **DuniaOps company post published 10 December 2026**. The matching card points to the Rescue cost article with `utm_source=linkedin&utm_medium=organic_social&utm_campaign=rescue_assessment`. The post is visible to anyone on or off LinkedIn according to its published card. The Published view displayed **12 organic impressions** on 18 December. The verified [company post permalink](https://www.linkedin.com/feed/update/urn:li:share:7536822612618842112/) loads the matching author, message and article. This is direct publishing evidence and supersedes the earlier company posting uncertainty. Link clicks and buyer qualification remain unverified. The tagged target is left in the historical published evidence. The clean URL is used in the new personal variant.
+
+Authenticated personal Posts view showed 20 rendered feed items, with the newest shown entry about Lumo at 3 weeks and no matching Rescue entry. Personal posting remains **NOT VERIFIED** within that observed list. Public searches did not produce a matching result and the public Posts/activity URLs were inaccessible to web search. The signed-in company Published view supplied the positive evidence. It establishes company distribution independently of drafts, and the GA4 cohort scope establishes its own recorded landing counts. No post, comment, contact, boost or profile change occurred in this review.
+
+### Live checks and disposition
+
+At **09:17:44 GMT**, the bounded GET audit fetched both Rescue assets with HTTP 200, exact self canonicals, robots access for the audit agent, indexable directives and membership in the 53-URL sitemap. Four requests covered the two pages, robots.txt and sitemap. The 14 December five-page offer and reciprocal-link check remains dated evidence. The new Google article status records discovery. A crawl and indexing cause remain unverified. The service's recorded recrawl occurred after the offer revision.
+
+**HOLD source changes.** The service's first seven full days show 35 global and 27 UK impressions with zero clicks. The company's verified post recorded 12 organic impressions at the time of review. Both observations point to a small measured audience, and exact GA4 page and landing scopes show zero recorded sessions in the first7 window. The available evidence supports work on relevant visibility and distribution. It cannot establish offer friction, pricing impact, form failure or a need for additional content. Scope and privacy limits for attribution remain explicit. Company posting is DONE. The personal feed review is DONE, with personal publishing NOT VERIFIED and clean-link copy ready in the [offer review](project-rescue-assessment-offer-review-2026-12-07.md).
+
+The three fixed cohort reads are DONE in both sources. The 21 December retries for CACHE28, Excel14 and Rescue7 are retired. The regular **21 December 09:00 London** session checks Lumo28 for 23 November–20 December independently by source, with 24 December for an incomplete source. Rescue14 remains 8–21 December for the 24 December read. Excel28 and Rescue28 retain their approved dates in [020](020-rescue-acquisition-follow-up-proposal.md). The current first-cycle target is assessed after 12 January. The review documents what the measured sources support and leaves external action with the authorised owner.

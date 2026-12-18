@@ -1,6 +1,6 @@
 # Organic Growth Week 13 — Day-90 Review and Evidence-Led Revision
 
-**Status:** EXECUTION CLOSED WITH EXCEPTIONS —5 Dec calendar end confirmed7 Dec. D1–D6/A1–A7 pre-close dispositions retained; final Day 90 fixed GSC/GA4 coverage DONE7 Dec, qualified-organic target NOT DONE 0. Mature HOLD; 11 Dec cohort reads/handover performed in017, successor020 explicitly approved11 Dec for14 Dec start; no blanket programme PASS.
+**Status:** EXECUTION CLOSED WITH EXCEPTIONS. The fixed Day 90 evidence and approved successor handover retain their dated disposition. Carried Excel14 closed 18 December under 020.
 **Type:** Measurement / Content Optimisation / Decision
 **Priority:** P1
 **Scheduled:** 30 November–6 December 2026; execution Day 90 is Saturday 5 December.
@@ -206,3 +206,7 @@ Execution remainsCLOSEDWITHEXCEPTIONS, not reopened by new measurement. Final8 N
 ### 11 December — successor approval recorded
 
 Ibrahim approved020 first spec/capacity/dates after the final tail handover.017D5/A6 nowDONE; original execution/verification CLOSED WITH EXCEPTIONS,0 qualified organic/targetNOTDONE and source limitations unchanged. [Approved020](020-rescue-acquisition-follow-up-proposal.md) governs routine continuation from14 December; prior approval-pending statements are historical. No new account capture or source release.
+
+### 18 December — Excel14 handover executed
+
+The original Excel article's 2–15 December window is complete in GSC and GA4. GSC observed two impressions and zero clicks. The GA4 property report supplies calendar context and the separate exact-host landing and page-path reports show zero recorded sessions. The 2–29 December first28 window stays scheduled for 4 January under 020. [Captured scopes](018-organic-growth-measurement-ledger.md)
