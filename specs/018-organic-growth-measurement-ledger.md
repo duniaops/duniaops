@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** Rescue020 active. The 18 December review completed CACHE28, Excel14 and Rescue7 in GSC and GA4. Company distribution verified, article discovered and pending indexing, service recrawled after the offer revision. Zero verified qualified organic enquiries in the checked sources. First 30-day evaluation remains open.
+**Status:** Rescue020 active. 21 December Lumo28 is GA4 28/28 DONE and GSC 27/28 PARTIAL. Rescue cost article has conflicting stored discovery states across 18 and 21 December. Public eligibility and aggregate Google sitemap processing pass. Zero verified qualified organic enquiries in the checked sources. Next review 24 December.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** original `003-organic-client-acquisition-90-day-program.md`; approved current `020-rescue-acquisition-follow-up-proposal.md`.
@@ -1766,3 +1766,27 @@ At **09:17:44 GMT**, the bounded GET audit fetched both Rescue assets with HTTP 
 **HOLD source changes.** The service's first seven full days show 35 global and 27 UK impressions with zero clicks. The company's verified post recorded 12 organic impressions at the time of review. Both observations point to a small measured audience, and exact GA4 page and landing scopes show zero recorded sessions in the first7 window. The available evidence supports work on relevant visibility and distribution. It cannot establish offer friction, pricing impact, form failure or a need for additional content. Scope and privacy limits for attribution remain explicit. Company posting is DONE. The personal feed review is DONE, with personal publishing NOT VERIFIED and clean-link copy ready in the [offer review](project-rescue-assessment-offer-review-2026-12-07.md).
 
 The three fixed cohort reads are DONE in both sources. The 21 December retries for CACHE28, Excel14 and Rescue7 are retired. The regular **21 December 09:00 London** session checks Lumo28 for 23 November–20 December independently by source, with 24 December for an incomplete source. Rescue14 remains 8–21 December for the 24 December read. Excel28 and Rescue28 retain their approved dates in [020](020-rescue-acquisition-follow-up-proposal.md). The current first-cycle target is assessed after 12 January. The review documents what the measured sources support and leaves external action with the authorised owner.
+
+## Rescue evidence session — 21 December 2026
+
+### Lumo first 28 full days
+
+Intended in both sources **23 November–20 December**, 28 dates. The 22 November first-live and same-day compact/banner revisions retain their dates. Exact public path `/blog/building-a-privacy-first-ios-app-lessons-from-lumo`.
+
+- **GSC, 09:00–09:02 GMT, PARTIAL 27/28.** The domain property's standard Web (text) report with Daily grain had a latest complete chart date of 19 December and freshness of 3.5 hours. The Exact URL filter used the canonical HTTPS www address, with all countries/devices and no query filter. The actual chart covered **23 November–19 December**, with 27 entries in Days, **5 impressions / 0 clicks / 0% CTR / average position 8.8**. The intended 20 December is outside the observed complete boundary. Retry the original full range on 24 December.
+- **GA4, 09:01–09:03 GMT, DONE 28/28.** The independent prior complete day was 20 December in the property's 23 November–20 December control. All Users, Daily, 100% of available data, session source/medium with default channel group, selected `generate_lead` column. Unfiltered property context **25 sessions / 12 engaged / 120 events / 3 raw generate_lead**. In sessions/engaged/raw events, direct 15/6/3, LinkedIn referral 6/3/0, ChatGPT AI assistant 3/2/0, Google organic 1/1/0. The three raw direct events retain the dated 27 November QA context.
+- **GA4 Lumo scopes, DONE 28/28.** Temporary exact hostname `www.duniaops.com` and separate landing-page-and-query `^/blog/building-a-privacy-first-ios-app-lessons-from-lumo/?(\?.*)?$` or page-path-and-screen-class `^/blog/building-a-privacy-first-ios-app-lessons-from-lumo/?$` filters. Each report has **1 LinkedIn referral session / 1 engaged / 2 events / 0 raw generate_lead**. The two views can overlap and are never added. Consent and attribution limits remain. A single observed session does not identify a particular post, buyer or qualified enquiry.
+
+### Rescue article stored Google state and live checks
+
+At **09:03 GMT**, the canonical cost-article URL Inspection and one reload both returned **URL is unknown to Google**, with no referring sitemap or page detected and crawl/canonical fields N/A. The dated 18 December inspection instead showed **Discovered – currently not indexed** with a corporate sitemap reference. Both reads show an unindexed article; the discovery statuses disagree across dates. Cause **NOT VERIFIED**. The 14 December service crawl, read on 18 December, remains the latest service inspection evidence.
+
+At **09:04:27 GMT**, a bounded GET audit of the two Rescue pages, robots.txt and sitemap (four requests) passed. Both pages returned HTTP 200 without redirects, exact self canonicals, an HTML link to each other and no noindex directive. The audit agent could fetch both pages and both URLs appear in the 53-URL XML sitemap. This verifies the current public response, with Google's stored processing still uncertain. No live Google test or request was made.
+
+### Private reconciliation, read-only
+
+Fresh 09:04–09:05 GMT Netlify form metadata/submission list and bounded private ledger ranges show **10 retained records**, latest 8 December and unchanged since 18 December. Five exact restricted-source joins confirmed. The classification remains eight known initiated tests, the owner-declined out-of-scope case and the 8 December non-buyer solicitation. The stale private label leaves the earlier owner-confirmed disposition intact. There is no new supported-service submission and **0 verified qualified organic enquiries** in the checked scope. The separate owner-reported cost interest still has unknown acquisition and qualification. The first-cycle business outcome remains open.
+
+### Sitemap processing and current disposition
+
+The submitted-sitemaps list at **09:05 GMT** shows the corporate sitemap last read **18 December 2026**, **Success**, 53 discovered pages and zero discovered videos. That report describes the file as a whole. The individual Rescue-article inspection still has no referring sitemap and no recorded crawl. Consistent discovery and indexing in Google remain the main unresolved dependency for the article. **HOLD source changes.** The live evidence gives no diagnosed site-side remedy. On **24 December at 09:00 Europe/London**, Codex will retry GSC Lumo28 in the original 23 November–20 December range, read Rescue14 from both sources against their independent boundaries, and check the stored article state. GA4 Lumo28 is complete.

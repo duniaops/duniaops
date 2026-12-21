@@ -1,6 +1,6 @@
 # Rescue Acquisition Follow-up — Approved Operating Plan
 
-**Status:** IN PROGRESS. Week 1 review completed 18 December. CACHE28, Excel14 and Rescue7 coverage closed in both sources. Company distribution verified and personal copy ready. Article discovered, service recrawled, source change HOLD. Next session 21 December at 09:00 Europe/London.
+**Status:** IN PROGRESS. 21 December completed GA4 Lumo28 and read GSC Lumo28 through 19 December, 27/28. Rescue article remains unindexed with conflicting stored discovery reports. Live paths and aggregate sitemap processing pass. Source change HOLD. Next session 24 December at 09:00 Europe/London.
 **Owner:** Ibrahim Uylas. **Executor:** Codex for routine evidence, preparation and record maintenance; Ibrahim for commercial facts and separately authorised external activity.
 **Period:**14 December2026–13 March2027,90 calendar days. First30-day cycle14 December–12 January; review14 January after reporting lag.
 **Approval provenance:** Ibrahim replied “onayliyorum” to the11 December request to start this linked plan on14 December. This approves the first spec, dates, capacity and routine continuation. It does not change the recorded scope of external-action permissions.
@@ -44,7 +44,7 @@ Single ACTIVE heartbeat **DuniaOps Rescue müşteri kazanımı**, ID `01d3e98a-c
 |---|---|---|
 | Origin28 GSC |13 November–10 December, GSC28/28 DONE14 December |Closed, remove18 December retry. GA4 calendar already28/28 on11 December; not a page conversion result. |
 | CACHE28 | 17 November–14 December | GSC and GA4 calendar 28/28 DONE on 18 December. |
-| LUMO28 |23 November–20 December |21 December if complete/retry24 December |
+| LUMO28 | 23 November–20 December | GA4 28/28 DONE on 21 December. GSC 27/28 through 19 December, retry original range 24 December. |
 | EXCEL14 | 2–15 December | GSC and GA4 14/14 DONE on 18 December. |
 | EXCEL28 |2–29 December |4 January/retry8 January |
 | Rescue article first7 / service revision7 | 8–14 December | GSC and GA4 7/7 DONE on 18 December. |
@@ -142,3 +142,20 @@ The 21 December slot remains live for Lumo28. The three closed retries have been
 **Automation maintenance DONE.** The active prompt was updated and read back with the 18 December evidence, closed retries and next cohort dates. The schedule, end date and destination were verified against their previous values.
 
 **Documentation validation DONE.** The nine programme files agree on source boundaries, cohort closures and next reads. Eight relative Markdown targets, the personal-copy anchor, eight inclusive window counts and the added-line privacy scan passed. The scan found no matches for 16 known private tokens. The public audit covered both Rescue pages, robots.txt and the sitemap. `git diff --check` passed. Full site and manual tests were outside this documentation review.
+
+### 21 December — Week 2 evidence session
+
+[Measurement ledger](018-organic-growth-measurement-ledger.md) holds the capture and report filters. [Asset register](019-organic-growth-asset-register.md) retains publication and revision dates.
+
+| Deliverable or criterion | Status | Evidence and next action |
+|---|---|---|
+| Lumo28, 23 November–20 December, GSC | **PARTIAL 27/28** | Complete boundary 19 December. Actual 23 November–19 December, five impressions and zero clicks. Codex retries the original range on 24 December. |
+| Lumo28, GA4 | **DONE 28/28** | Independent prior complete day 20 December. Exact-host landing and page-path views each contain one LinkedIn referral session and no raw leads. Keep the scopes separate. |
+| Current Rescue article discovery and live eligibility | **DONE for the scoped checks** | Stored inspection reports URL unknown twice, compared with Discovered on 18 December. The article remains unindexed. Both live URLs pass canonical, path and sitemap checks. Submitted sitemap reports Success, last read 18 December, 53 discovered pages. Page-specific processing cause **NOT VERIFIED**. |
+| Enquiry reconciliation | **DONE for the checked sources** | Ten retained records, unchanged and zero verified qualified organic enquiries. Full first-cycle outcome and attribution remain open. |
+| Source candidate | **HOLD** | The conflicting stored results justify follow-through on Google discovery. The public checks found no source defect to fix. Existing company post evidence and prepared personal copy remain dated. |
+| Rescue14, later fixed cohorts and first30 outcome | **NOT DONE, scheduled** | Codex reads Rescue14 and retries Lumo28 GSC on 24 December. The later Excel and Rescue windows and 14 January business review remain in the approved calendar. |
+
+The main Rescue investigation is page-specific discovery and indexing. Review its stored state at the 24 December slot with the source-specific Rescue14 observation. Further evidence is needed to diagnose a source remedy.
+
+**Record validation DONE.** Six programme Markdown paths, four local link targets, four inclusive date counts and the added-line privacy scan passed. No matches for 17 known private tokens. `git diff --check` passed. The existing automation entry was updated and read back ACTIVE with the 24 December GSC retry and article recheck. Schedule, end and destination were verified. Fresh public validation covers the two Rescue pages, robots.txt and sitemap.

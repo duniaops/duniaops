@@ -1,6 +1,6 @@
 # Organic Growth Week 12 — Authority and Second Proof
 
-**Status:** Lumo production/first7+14 coverage DONE;11 Dec stored INDEXED/8 Dec17:45:01crawl/validBreadcrumbs1. Authority/social preparation DONE, D3/D5/A4 external executionNOTVERIFIED. Lumo28 owner handover017, no new outreach/publication.
+**Status:** Lumo published and first7/14 coverage complete. 21 December Lumo28 GA4 DONE, GSC PARTIAL 27/28. Codex retries GSC 24 December under Spec020. Stored indexing retains the 11 December read and 8 December crawl. D3/D5/A4 external execution remains unverified.
 **Type:** Proof / Distribution / Authority
 **Priority:** P1
 **Scheduled:** 23–29 November 2026
@@ -230,3 +230,7 @@ Fresh Lumo 14 intended23 Nov–6 Dec actual GSC23 Nov–5 Dec 13/14,0 impression
 Lumo intended **23 Nov–6 Dec GSC14/14 DONE**,0impressions/clicks/no meaningful rank. Prior13/14lagclosed. GA4same calendar14/14alreadycaptured7 Dec, not reread or page-conversion proof. Storedinspection now**INDEXED**, smartphone8 Dec17:45:01, allowed/success/indexallowed/exact declared + selected canonical, corporatesitemap, HTTPS/1validBreadcrumbs. Unknown7 Decsuperseded; no retroactiveimpressions/demandclaim. Original22 Nov08:54:06.813 GMT/compact~09:32/banner~11:49notreset. Lumo28 23 Nov–20 Dec handed to Ibrahim21 Dec/retry24 Dec.
 
 FreshLinks2external/homepage/crunchbase.com,294internal is delayedsubset, notnewearnedresult. Boundedpublicexact-brandClutch/Googlereviewsearches/TheOrgrefreshmarkedtodaydonotestablishownedreview/admin/eligibleclientfacts. TheOrgUnverified/no corporate destinationexposed. Preparedsupport/review/socialdraftsstayunsent; D3/D5/A4external execution**NOTVERIFIED**. Owner10 DecsaidRescuepostnotyetshared, copyrequestsnotpostingproof. No repeatedunchangedpermissionquestion, messageorreviewrequest. Canonical fresh source/filter/finality limits in [018](018-organic-growth-measurement-ledger.md); final deliverable/criterion classifications and owner/date handover in [017](017-organic-growth-data-verification-tail.md). Later reads are not automatically scheduled; current tail ends11 Dec, continuation requires separate authority.
+
+### 21 December — carried Lumo28 observation
+
+The approved [Rescue follow-up](020-rescue-acquisition-follow-up-proposal.md) now owns this carry-over. Intended 23 November–20 December remains fixed. GSC 23 November–19 December is **PARTIAL 27/28**, five impressions, zero clicks and position 8.8. GA4 is **DONE 28/28** with one recorded LinkedIn referral session and zero raw lead events in each separate exact-host landing/page-path view. Codex retries GSC on 24 December. The Lumo release and completed 11 December stored-index observation retain their dates. [Capture and limitations](018-organic-growth-measurement-ledger.md)

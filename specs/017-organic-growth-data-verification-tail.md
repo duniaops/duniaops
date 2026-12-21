@@ -257,3 +257,7 @@ Original execution/tail closure and publication/revision clocks stay intact. Oth
 ### 18 December — carried measurement handover completed
 
 Successor 020 completed CACHE28, Excel14 and both Rescue7 scopes in GSC and GA4. Coverage is 28/28, 14/14 and 7/7 respectively. This updates the carried observations and removes their 21 December repeats. Original execution and verification-tail dates remain closed. The next Lumo28 and subsequent revision reads belong to the approved successor calendar. [Review and disposition](020-rescue-acquisition-follow-up-proposal.md) · [Source evidence](018-organic-growth-measurement-ledger.md)
+
+### 21 December — carried Lumo28 observation
+
+Successor 020 read Lumo28 for 23 November–20 December. GA4 is **DONE 28/28**. GSC is **PARTIAL 27/28** through 19 December, with 5 impressions and 0 clicks. Codex retries the original GSC range on 24 December in the approved successor slot. The original verification tail remains closed. [Source capture](018-organic-growth-measurement-ledger.md) · [Active calendar](020-rescue-acquisition-follow-up-proposal.md)
