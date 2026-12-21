@@ -5,9 +5,9 @@ slug: "asteroide-cercano-tierra-que-significa"
 title: "¿Qué es un asteroide cercano a la Tierra? ¿Cuánto es «cerca»?"
 description: "Es una categoría orbital, no una predicción de impacto. Lee fecha y distancia en familia con una tarjeta de preguntas de tres casillas."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-21T10:00:55.356Z"
+updated: "2026-12-21T10:00:55.356Z"
+draft: false
 image: "/assets/rockimals-blog/near-earth-asteroids-for-kids/cover.jpg"
 imageAlt: "Tres símbolos de papel: la Tierra orbitando el Sol, un calendario sin texto y una roca pasando separada de la Tierra; ideas distintas, no un dibujo a escala"
 imageLabels: ["Órbita", "Fecha", "Paso"]

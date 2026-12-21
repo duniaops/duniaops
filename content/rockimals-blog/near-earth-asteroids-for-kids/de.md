@@ -5,9 +5,9 @@ slug: "erdnaher-asteroid-was-bedeutet-nah"
 title: "Was bedeutet „erdnaher Asteroid“? Wie nah ist nah?"
 description: "Erdnah beschreibt eine Bahnkategorie, keine Einschlagsvorhersage. Lest Datum und Abstand gemeinsam und gestaltet eine Fragekarte mit drei Feldern."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-21T10:00:55.356Z"
+updated: "2026-12-21T10:00:55.356Z"
+draft: false
 image: "/assets/rockimals-blog/near-earth-asteroids-for-kids/cover.jpg"
 imageAlt: "Drei Papiermotive: die Erde auf einer Bahn um die Sonne, ein leerer Kalender und ein Fels mit Abstand zur Erde; einzelne Symbole, keine maßstäbliche Bahndarstellung"
 imageLabels: ["Bahn", "Datum", "Vorbeiflug"]

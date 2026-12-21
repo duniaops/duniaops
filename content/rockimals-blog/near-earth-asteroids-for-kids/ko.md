@@ -5,9 +5,9 @@ slug: "geunjigu-sohaengseong-tteut"
 title: "근지구 소행성이란? ‘가깝다’는 얼마나 가까울까요?"
 description: "근지구 소행성은 궤도에 따른 분류예요. 현재 위치나 충돌 예측과 구별하고, 세 칸 질문 카드로 날짜와 거리를 함께 읽어 보세요."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-21T10:00:55.356Z"
+updated: "2026-12-21T10:00:55.356Z"
+draft: false
 image: "/assets/rockimals-blog/near-earth-asteroids-for-kids/cover.jpg"
 imageAlt: "태양을 도는 지구 궤도, 글자 없는 달력, 지구와 떨어져 지나가는 바위를 나타낸 종이 공예 기호 세 개. 서로 다른 개념이며 축척도가 아님"
 imageLabels: ["궤도", "날짜", "통과"]

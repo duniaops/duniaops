@@ -5,9 +5,9 @@ slug: "jin-di-xiao-xing-xing-shi-shen-me"
 title: "什么是近地小行星？“近”到底有多近？"
 description: "近地小行星是一种轨道分类，不是当前位置或撞击预报。用三栏提问卡，和孩子一起读懂日期、距离与单位。"
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-21T10:00:55.356Z"
+updated: "2026-12-21T10:00:55.356Z"
+draft: false
 image: "/assets/rockimals-blog/near-earth-asteroids-for-kids/cover.jpg"
 imageAlt: "三个纸艺符号：绕太阳运行的地球轨道、无文字日历，以及与地球保持间隔经过的岩石；分别代表不同概念，并非比例图"
 imageLabels: ["轨道", "日期", "经过"]

@@ -5,9 +5,9 @@ slug: "what-does-near-earth-asteroid-mean"
 title: "What Does “Near-Earth Asteroid” Mean? How Close Is Near?"
 description: "A near-Earth asteroid is an orbital category, not an impact prediction. Read the date and distance together with a simple three-box family activity."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-21T10:00:55.356Z"
+updated: "2026-12-21T10:00:55.356Z"
+draft: false
 image: "/assets/rockimals-blog/near-earth-asteroids-for-kids/cover.jpg"
 imageAlt: "Three paper-cut symbols: Earth orbiting the Sun, a blank calendar and a rocky asteroid passing apart from Earth; separate ideas, not a scale diagram"
 imageLabels: ["Orbit", "Date", "Flyby"]

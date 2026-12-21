@@ -5,9 +5,9 @@ slug: "chikyuu-kinbou-shouwakusei-imi"
 title: "地球近傍小惑星ってなに？「近い」はどれくらい？"
 description: "地球近傍小惑星は軌道による分類です。今の位置や衝突の予告とは分けて、日付と距離を三つの欄で一緒に読み解きましょう。"
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-21T10:00:55.356Z"
+updated: "2026-12-21T10:00:55.356Z"
+draft: false
 image: "/assets/rockimals-blog/near-earth-asteroids-for-kids/cover.jpg"
 imageAlt: "太陽を回る地球の軌道、文字のないカレンダー、地球から離れて通過する岩を表す切り絵の三つの記号。別々の考えを示し、縮尺図ではない"
 imageLabels: ["軌道", "日付", "接近"]

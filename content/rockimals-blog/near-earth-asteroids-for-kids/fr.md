@@ -5,9 +5,9 @@ slug: "asteroide-proche-terre-definition"
 title: "Astéroïde proche de la Terre : que veut dire « proche » ?"
 description: "Une catégorie d’orbite ne donne ni la position du jour ni une prévision d’impact. Lisez date et distance avec une fiche familiale en trois cases."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-21T10:00:55.356Z"
+updated: "2026-12-21T10:00:55.356Z"
+draft: false
 image: "/assets/rockimals-blog/near-earth-asteroids-for-kids/cover.jpg"
 imageAlt: "Trois symboles en papier découpé : la Terre en orbite autour du Soleil, un calendrier vierge et un rocher passant à distance de la Terre ; pas un schéma à l’échelle"
 imageLabels: ["Orbite", "Date", "Passage"]

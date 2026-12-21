@@ -5,9 +5,9 @@ slug: "dunyaya-yakin-asteroit-ne-demek"
 title: "Dünya’ya Yakın Asteroit Ne Demektir? “Yakın” Ne Kadar Yakın?"
 description: "Dünya’ya yakın asteroit bir yörünge sınıfıdır. Tarihi ve uzaklığı birlikte okumayı, üç kutulu basit bir aile etkinliğiyle keşfedin."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-21T10:00:55.356Z"
+updated: "2026-12-21T10:00:55.356Z"
+draft: false
 image: "/assets/rockimals-blog/near-earth-asteroids-for-kids/cover.jpg"
 imageAlt: "Kâğıt katmanlarından üç sembol: Güneş çevresinde Dünya yörüngesi, boş takvim ve Dünya’dan ayrı geçen kaya; ayrı fikirler, ölçekli çizim değil"
 imageLabels: ["Yörünge", "Tarih", "Geçiş"]
