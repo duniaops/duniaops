@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** 21 December follow-up. Lumo28 GA4 DONE 28/28, GSC PARTIAL 27/28. The Rescue article passed the Google live URL test and remains absent from the stored index. Next review 24 December.
+**Status:** 21 December. Google accepted the Rescue cost article indexing request into its priority crawl queue. Indexed status pending verification. Lumo28 GA4 DONE 28/28, GSC PARTIAL 27/28. Next review 24 December.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** original `003-organic-client-acquisition-90-day-program.md`; approved current `020-rescue-acquisition-follow-up-proposal.md`.
@@ -1798,3 +1798,7 @@ The submitted-sitemaps list at **09:05 GMT** shows the corporate sitemap last re
 - **Rescue cost article, Google live URL test 10:19:44 GMT.** Exact same URL returned **URL is available to Google**, **Page can be indexed**. Google Inspection Tool smartphone fetched it successfully, crawling and indexing were allowed, the declared canonical was the tested URL and one Breadcrumbs item was valid. The stored index does not yet show the page and the reason for the differing discovery results is unverified. [Google URL Inspection documentation](https://support.google.com/webmasters/answer/9012289?hl=en#live_test)
 
 The technical check is complete. A single **Request indexing** action for the [canonical cost article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk) is ready for specific owner approval under [020](020-rescue-acquisition-follow-up-proposal.md). Index inclusion still depends on Google's processing. Codex checks stored status along with the original Lumo28 and Rescue14 windows on 24 December.
+
+### 21 December — owner-approved Rescue indexing request
+
+Ibrahim explicitly approved a single indexing request for the [canonical Rescue cost article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk). The `sc-domain:duniaops.com` URL Inspection at 11:05 GMT still showed URL unknown with no recorded crawl. Codex submitted **Request indexing** at **11:05:50 GMT**. At **11:06:45 GMT** Search Console confirmed **Indexing requested** and said the URL had entered the priority crawl queue. Submission **DONE**. Actual index inclusion remains **NOT VERIFIED**. Codex checks stored status on 24 December in the existing review.

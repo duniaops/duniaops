@@ -1,6 +1,6 @@
 # Rescue Acquisition Follow-up — Approved Operating Plan
 
-**Status:** IN PROGRESS. 21 December follow-up confirmed the Rescue article passes the Google live URL test. Stored index still shows URL unknown. Lumo28 GA4 complete, GSC 27/28. Review 24 December at 09:00 Europe/London.
+**Status:** IN PROGRESS. Google accepted the approved Rescue article indexing request on 21 December. Index inclusion pending verification. Lumo28 GA4 complete, GSC 27/28. Review 24 December at 09:00 Europe/London.
 **Owner:** Ibrahim Uylas. **Executor:** Codex for routine evidence, preparation and record maintenance; Ibrahim for commercial facts and separately authorised external activity.
 **Period:**14 December2026–13 March2027,90 calendar days. First30-day cycle14 December–12 January; review14 January after reporting lag.
 **Approval provenance:** Ibrahim replied “onayliyorum” to the11 December request to start this linked plan on14 December. This approves the first spec, dates, capacity and routine continuation. It does not change the recorded scope of external-action permissions.
@@ -165,3 +165,7 @@ The main Rescue investigation is page-specific discovery and indexing. Review it
 **DONE** for the canonical Rescue cost article's Google live URL test at 10:19:44 GMT. Crawl allowed, successful smartphone fetch, indexing allowed, exact declared canonical and one valid Breadcrumbs item. Stored inspection still reports URL unknown. The page's indexing cause remains **NOT VERIFIED**. The verified eligibility supports holding source changes. A single request to index the [Rescue cost article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk) awaits specific owner approval under this plan's external-action contract.
 
 Lumo28 is **PARTIAL 27/28** in GSC. The 10:19 GMT source boundary still ends 19 December. GA4 28/28 is complete from the morning session. Codex checks the remaining GSC date, both Rescue14 sources and stored Rescue article status in the existing 24 December review. [Evidence and limitations](018-organic-growth-measurement-ledger.md)
+
+### 21 December — approved indexing request DONE
+
+Ibrahim explicitly authorised one Google indexing request for the [Rescue cost article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk). Search Console confirmed acceptance into its priority crawl queue at 11:06:45 GMT. This closes the request action. Actual crawl and index inclusion remain **NOT VERIFIED**. Codex reads stored status, Rescue14 coverage and the pending Lumo28 GSC date on 24 December. [Capture](018-organic-growth-measurement-ledger.md)
