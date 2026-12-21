@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** Rescue020 active. 21 December Lumo28 is GA4 28/28 DONE and GSC 27/28 PARTIAL. Rescue cost article has conflicting stored discovery states across 18 and 21 December. Public eligibility and aggregate Google sitemap processing pass. Zero verified qualified organic enquiries in the checked sources. Next review 24 December.
+**Status:** 21 December follow-up. Lumo28 GA4 DONE 28/28, GSC PARTIAL 27/28. The Rescue article passed the Google live URL test and remains absent from the stored index. Next review 24 December.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** original `003-organic-client-acquisition-90-day-program.md`; approved current `020-rescue-acquisition-follow-up-proposal.md`.
@@ -1790,3 +1790,11 @@ Fresh 09:04–09:05 GMT Netlify form metadata/submission list and bounded privat
 ### Sitemap processing and current disposition
 
 The submitted-sitemaps list at **09:05 GMT** shows the corporate sitemap last read **18 December 2026**, **Success**, 53 discovered pages and zero discovered videos. That report describes the file as a whole. The individual Rescue-article inspection still has no referring sitemap and no recorded crawl. Consistent discovery and indexing in Google remain the main unresolved dependency for the article. **HOLD source changes.** The live evidence gives no diagnosed site-side remedy. On **24 December at 09:00 Europe/London**, Codex will retry GSC Lumo28 in the original 23 November–20 December range, read Rescue14 from both sources against their independent boundaries, and check the stored article state. GA4 Lumo28 is complete.
+
+### 21 December — user-requested follow-up
+
+- **Lumo reporting boundary, 10:19 GMT.** Search Console property `sc-domain:duniaops.com`, standard Web (text), Daily, three-month chart ends **19 December** and shows a last update of 3.5 hours. The morning's exact-page read retains its actual **23 November–19 December, 27/28** scope. The intended 20 December remains outside the complete boundary. Keep the 24 December retry for GSC only.
+- **Rescue cost article, stored URL Inspection at 10:19 GMT.** Exact canonical HTTPS www URL again returns **URL unknown to Google**, no referring sitemap/page and no recorded crawl. The 18 December discovered result remains a dated observation.
+- **Rescue cost article, Google live URL test 10:19:44 GMT.** Exact same URL returned **URL is available to Google**, **Page can be indexed**. Google Inspection Tool smartphone fetched it successfully, crawling and indexing were allowed, the declared canonical was the tested URL and one Breadcrumbs item was valid. The stored index does not yet show the page and the reason for the differing discovery results is unverified. [Google URL Inspection documentation](https://support.google.com/webmasters/answer/9012289?hl=en#live_test)
+
+The technical check is complete. A single **Request indexing** action for the [canonical cost article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk) is ready for specific owner approval under [020](020-rescue-acquisition-follow-up-proposal.md). Index inclusion still depends on Google's processing. Codex checks stored status along with the original Lumo28 and Rescue14 windows on 24 December.
