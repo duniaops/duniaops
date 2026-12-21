@@ -1,0 +1,179 @@
+{
+  "topicId": "21",
+  "translationKey": "tracking-asteroids-for-kids",
+  "reviewDate": "2026-12-21",
+  "target": "2026-12-28T10:00:00Z",
+  "status": "draft-preparation-only",
+  "brief": "content/rockimals-blog/_editorial/tracking-asteroids-for-kids-brief.md",
+  "sources": [
+    {
+      "url": "https://rubinobservatory.org/explore/how-rubin-works/alerts",
+      "claim": "Repeated observations of the same field support finding changes and choosing follow-up targets."
+    },
+    {
+      "url": "https://docs.minorplanetcenter.net/mpc-ops-docs/astrometry/discoveries-and-credit/",
+      "claim": "Candidates are checked against known objects and evaluated with observations."
+    },
+    {
+      "url": "https://www.cfa.harvard.edu/facilities-technology/cfa-facilities/minor-planet-center",
+      "claim": "MPC gathers asteroid and other small-body observations."
+    },
+    {
+      "url": "https://cneos.jpl.nasa.gov/orbits/intro.html",
+      "claim": "Orbit solutions use sets of astrometric measurements."
+    },
+    {
+      "url": "https://www.esa.int/About_Us/ESAC/Gaia_s_first_asteroid_discoveries",
+      "claim": "Historical discovery and follow-up example."
+    },
+    {
+      "url": "https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608",
+      "claim": "Public iOS 1.5.9, real asteroid data alongside fictional visitors, external links behind parent gate."
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.duniaops.rockimals&hl=en_GB&gl=GB",
+      "claim": "Current public description, with installed Android version unverified."
+    }
+  ],
+  "output": {
+    "path": "assets/rockimals-blog/tracking-asteroids-for-kids/cover.jpg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 243177,
+    "sha256": "4a0514d19ae259153ce6fde8e1ba8868ac1731065eeeed09765776a05bcb929e"
+  },
+  "generation": {
+    "mode": "built-in image_gen",
+    "intent": "original illustration from a text prompt",
+    "styleReviewedImage": "assets/rockimals-blog/near-earth-asteroids-for-kids/cover.jpg",
+    "styleReviewedSha256": "5c1b52250f431d3ee1192570550e073a36c1b79a2f97d7257a57c5ea068ca243",
+    "originalResultPath": "/Users/uylas/.codex/generated_images/01a1e3f9-99de-7cf3-adbe-76a9960209b0/exec-3a244aca-5d5f-4b09-92f8-3b31cbca40bc.png",
+    "originalResultSha256": "238b7bf14be573c4f23780105c96204e5cdc5182658a169e6e621909eb462e14",
+    "promptRecord": "content/rockimals-blog/_editorial/tracking-asteroids-for-kids-cover-prompt.md",
+    "prompt": "A new 1200:630 wide landscape website cover for Rockimals, a children's astronomy editorial about finding and following asteroids. Premium tactile layered paper cut craft, gentle shallow shadows, deep midnight navy to dark teal background with a few tiny gold stars. Exactly THREE equally sized and evenly spaced warm ivory portrait cards in a single horizontal row, rounded corners, outer margins 4% and gaps 5%, cards span about 14% to 86% of height. Friendly toy-like teal and golden-yellow symbols. LEFT: a recognizable teal-and-gold optical telescope on a small tripod, angled toward the upper right. CENTER: two small dark-navy sky snapshots side by side, both facing straight on, with the same simple pattern of three tiny fixed cream stars and one golden dot in a visibly different position in each snapshot. They are simple illustrated pictures, not screens from an app. RIGHT: a teal magnifying glass and a short curved dotted line with three separate gold observation points, a symbolic follow-up, no planet, no collision trajectory, no comet tail. Keep all three symbols in the upper 65% of their respective cards. The bottom 31% of each card stays completely blank and uniformly light cream as a landing area for real localized caption stickers added by the website. Balance the symbol weight, use soft folded-paper texture and crisp edges, ensure all sides of each card are visible. No lettering, numbers, captions, logos, watermarks, people, animals, flames, rings around Earth, actual space photos, or fake scientific axes. The graphic shows three separate ideas: telescope, compare pictures, follow measurements.",
+    "export": "sips JPEG quality 92, 1200×630"
+  },
+  "visualMeaning": "Telescope, paired star-field images with a shifted gold dot, magnifying glass and observation marks. Symbolic treatment of the observation workflow.",
+  "articles": [
+    {
+      "locale": "en",
+      "path": "content/rockimals-blog/tracking-asteroids-for-kids/en.md",
+      "sha256": "bd46c12aa81bd0c1a8c8bdbeb7cbcf41d4c3f209ec65be4ff004d934aa2b947c",
+      "slug": "how-scientists-find-and-track-asteroids",
+      "draft": true,
+      "imageAlt": "Paper-cut telescope, two star pictures with a shifting gold dot, and a magnifying glass beside dotted observation marks",
+      "imageLabels": [
+        "Telescope",
+        "Frames",
+        "Track"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/tracking-asteroids-for-kids/en.html"
+    },
+    {
+      "locale": "tr",
+      "path": "content/rockimals-blog/tracking-asteroids-for-kids/tr.md",
+      "sha256": "3ae982b3abfc37e270421bd825497d2a3b33ae808f63f78a7195ac1cebe519d2",
+      "slug": "bilim-insanlari-asteroitleri-nasil-takip-eder",
+      "draft": true,
+      "imageAlt": "Kâğıt katmanlarından teleskop, altın noktanın yer değiştirdiği iki yıldız görüntüsü ve noktalı gözlem izinin yanında bir büyüteç",
+      "imageLabels": [
+        "Teleskop",
+        "Kareler",
+        "Takip"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/tracking-asteroids-for-kids/tr.html"
+    },
+    {
+      "locale": "ja",
+      "path": "content/rockimals-blog/tracking-asteroids-for-kids/ja.md",
+      "sha256": "b730ec945ddcf6eb4ac594f0bcd21a6465dba823e153d4ec9aed054deba88629",
+      "slug": "shouwakusei-hakken-tsuiseki",
+      "draft": true,
+      "imageAlt": "切り絵の望遠鏡、金色の点が移動した二枚の星空画像、観測点の並びと虫眼鏡",
+      "imageLabels": [
+        "望遠鏡",
+        "画像",
+        "追跡"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/tracking-asteroids-for-kids/ja.html"
+    },
+    {
+      "locale": "ko",
+      "path": "content/rockimals-blog/tracking-asteroids-for-kids/ko.md",
+      "sha256": "25bc7f45b95093ef3e8ddef6f82b0f4c56cff234d16cd8d0a999404df6b98f40",
+      "slug": "sohaengseong-balgyeon-chujeok",
+      "draft": true,
+      "imageAlt": "종이 공예로 만든 망원경, 금빛 점이 움직인 별 사진 두 장, 관측점을 잇는 점선과 돋보기",
+      "imageLabels": [
+        "망원경",
+        "사진",
+        "추적"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/tracking-asteroids-for-kids/ko.html"
+    },
+    {
+      "locale": "zh-Hans",
+      "path": "content/rockimals-blog/tracking-asteroids-for-kids/zh-Hans.md",
+      "sha256": "5601eafaf83115f157d2acaef1b208af83f94d906ec4f12cb0a7bc012fd09971",
+      "slug": "xiao-xing-xing-fa-xian-zhui-zong",
+      "draft": true,
+      "imageAlt": "纸艺望远镜、金色光点位置不同的两张星空图，以及观测点连成的虚线和放大镜",
+      "imageLabels": [
+        "望远镜",
+        "图像",
+        "追踪"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/tracking-asteroids-for-kids/zh-Hans.html"
+    },
+    {
+      "locale": "fr",
+      "path": "content/rockimals-blog/tracking-asteroids-for-kids/fr.md",
+      "sha256": "67ae297b819d75addad6eaa02b36e72c455a9c5ef5b59545ea908443158949d5",
+      "slug": "comment-reperer-et-suivre-les-asteroides",
+      "draft": true,
+      "imageAlt": "Télescope en papier découpé, deux images d’étoiles avec un point doré qui se déplace, et loupe près de points d’observation",
+      "imageLabels": [
+        "Télescope",
+        "Images",
+        "Suivi"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/tracking-asteroids-for-kids/fr.html"
+    },
+    {
+      "locale": "de",
+      "path": "content/rockimals-blog/tracking-asteroids-for-kids/de.md",
+      "sha256": "87aedb38eb1014f89535bdd019c448ed08e4367b14396260dc3f58c2db90776d",
+      "slug": "wie-asteroiden-entdeckt-und-verfolgt-werden",
+      "draft": true,
+      "imageAlt": "Teleskop aus Papier, zwei Bilder eines Sternfelds mit versetztem Goldpunkt und eine Lupe neben einer Reihe von Beobachtungspunkten",
+      "imageLabels": [
+        "Teleskop",
+        "Bilder",
+        "Spur"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/tracking-asteroids-for-kids/de.html"
+    },
+    {
+      "locale": "es",
+      "path": "content/rockimals-blog/tracking-asteroids-for-kids/es.md",
+      "sha256": "8e42661d8c10921aa13d3fb26a3f9ef18fed309b1479a77a4686f5129a432815",
+      "slug": "como-descubren-y-siguen-los-asteroides",
+      "draft": true,
+      "imageAlt": "Telescopio de papel, dos imágenes de estrellas con un punto dorado que cambia de lugar y una lupa junto a puntos de observación",
+      "imageLabels": [
+        "Telescopio",
+        "Fotos",
+        "Rastro"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/tracking-asteroids-for-kids/es.html"
+    }
+  ],
+  "reviewStatus": {
+    "authorLanguageReview": "AI-assisted author review across eight locales",
+    "independentLanguageEditor": "not performed",
+    "browser": "24 Pixel 7 emulation checks, eight language-navigation flows, visual inspection of all eight cover overlays and representative reading screens",
+    "physicalDevice": "not performed",
+    "criticalOpenIssues": [],
+    "reviewRecord": "content/rockimals-blog/_editorial/tracking-asteroids-for-kids-review-2026-12-21.md"
+  }
+}

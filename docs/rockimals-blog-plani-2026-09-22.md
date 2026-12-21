@@ -192,6 +192,16 @@ Konu 19 bugün sekiz dilde yayımlandı; [yayın kaydı](../content/rockimals-bl
 
 [Konu 20 brief’i](../content/rockimals-blog/_editorial/near-earth-asteroids-for-kids-brief.md) yazımdan önce kaydedildi. Yeni yazılar taslak kalır. Kullanıcı hazırlık tamamlandıktan sonra 14 Aralık’ta bu paketin commit/push işlemini onayladı; `[skip netlify]` kullanılır ve şimdi deploy yapılmaz. 18 Aralık cuma hazırlık ve 21 Aralık pazartesi koşullu yayın kapıları mevcut runbook’a göre yeniden değerlendirilir; daha sonraki haftalar için sıra belirlenmedi.
 
+### 21 Aralık 2026 — 28 Aralık için devam kararı
+
+[Konu 20 yayın kaydı](../content/rockimals-blog/_editorial/near-earth-asteroids-for-kids-publication-2026-12-21.md), 21 Aralık penceresini sekiz dilde kapatır. Sıradaki konu **21 — Bilim insanları asteroitleri nasıl bulur ve takip eder?** Görüntü karşılaştırması, adayın doğrulanması ve yeni ölçümlerle yörünge tahmini konularını birbirine bağlar. Bu seçim, mevcut bilim rehberlerinin devamına dayanır. 5 Aralık kesimli ölçüm, bu başlığa özel talep göstermiyor.
+
+| Sonraki pencere | Konu | Hazırlık kapsamı | Gerekçe |
+| --- | --- | --- | --- |
+| 28 Aralık 2026 Pazartesi 10.00 Europe/London, koşullu | 21 — Bilim insanları asteroitleri nasıl bulur ve takip eder? | Brief, özgün kapak, sekiz taslak ve önizleme | Yakın geçiş bilgisine gelene kadar gözlemlerin nasıl toplandığını üç karelik kâğıt etkinliğiyle anlatır |
+
+[Konu 21 brief’i](../content/rockimals-blog/_editorial/tracking-asteroids-for-kids-brief.md) yazımdan önce kaydedildi. Sekiz yazı taslak kalır. 25 Aralık Cuma hazırlık ve 28 Aralık Pazartesi koşullu yayın kontrolleri mevcut runbook’a bağlıdır.
+
 ## 6. Sekiz dilde yayın düzeni
 
 Ortak kaynak brief'i İngilizce hazırlanabilir; yayımlanan sekiz dil sürümü aynı konuyu yerel okurun kullandığı kelimelerle anlatmalı. Her dil için H1, açıklama, görsel alt metni, CTA ve ilgili yazılar yerelleştirilmeli. Özel karakter adları ve oyun isimleri uygulamanın o dildeki kaynaklarıyla eşleşmeli.
