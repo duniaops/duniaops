@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="466" viewBox="0 0 480 466" role="img" aria-labelledby="title desc">
+  <title id="title">A booking the venue can honour</title>
+  <desc id="desc">An online customer selects a slot or a staff member enters a phone booking. Both channels use the same availability and rules to reserve the slot and save one durable booking reference. The customer then sees a confirmation and reference, and staff see the same booking details. Email notification follows the saved reservation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#476478" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="480" height="466" rx="20" fill="#f4f2ed"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#172c44">
+    <text x="240" y="40" font-size="23" font-weight="700">A booking you can honour</text>
+    <text x="240" y="65" font-size="16" fill="#435c70">From a chosen slot to a shared record</text>
+
+    <rect x="24" y="90" width="204" height="64" rx="12" fill="#fff" stroke="#c8d4dc"/>
+    <text x="126" y="116" font-size="20" font-weight="700">Customer selects</text>
+    <text x="126" y="140" font-size="18">an online slot</text>
+    <rect x="252" y="90" width="204" height="64" rx="12" fill="#fff" stroke="#c8d4dc"/>
+    <text x="354" y="116" font-size="20" font-weight="700">Staff enters</text>
+    <text x="354" y="140" font-size="18">a phone booking</text>
+
+    <g fill="none" stroke="#476478" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M126 154v22h114m114-22v22H240v16" marker-end="url(#arrow)"/>
+      <path d="M240 282v26H126v26" marker-end="url(#arrow)"/>
+      <path d="M240 308h114v26" marker-end="url(#arrow)"/>
+    </g>
+
+    <rect x="24" y="194" width="432" height="88" rx="14" fill="#172c44"/>
+    <rect x="24" y="211" width="5" height="54" rx="2" fill="#e79079"/>
+    <text x="240" y="222" fill="#fff" font-size="21" font-weight="700">Reserve the slot and save the booking</text>
+    <text x="240" y="247" fill="#d5e7ed" font-size="17">Use the same availability and rules</text>
+    <text x="240" y="269" fill="#d5e7ed" font-size="17">Keep one durable booking reference</text>
+
+    <rect x="24" y="336" width="204" height="80" rx="12" fill="#fff" stroke="#8eaea9"/>
+    <text x="126" y="364" font-size="20" font-weight="700">Customer sees</text>
+    <text x="126" y="391" font-size="17">Confirmed + reference</text>
+    <rect x="252" y="336" width="204" height="80" rx="12" fill="#fff" stroke="#8eaea9"/>
+    <text x="354" y="364" font-size="20" font-weight="700">Staff sees</text>
+    <text x="354" y="391" font-size="17">Same booking details</text>
+
+    <text x="240" y="446" font-size="16" fill="#435c70">Send email after the booking has been saved.</text>
+  </g>
+</svg>

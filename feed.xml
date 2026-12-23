@@ -6,7 +6,19 @@
     <description>Practical articles about software development, AI, DevOps, cloud engineering, booking platforms and mobile products.</description>
     <language>en-gb</language>
     <atom:link href="https://www.duniaops.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Your Software Is ‘90% Done’. Is It Ready to Launch?</title>
+      <link>https://www.duniaops.com/blog/your-software-is-90-percent-done-is-it-ready-to-launch</link>
+      <guid isPermaLink="true">https://www.duniaops.com/blog/your-software-is-90-percent-done-is-it-ready-to-launch</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Is your stalled software ready to launch? Use a worked booking example to check what works end to end, what blocks a pilot and what to fix first.</description>
+      <author>info@duniaops.com (DuniaOps Team)</author>
+      <category>Project Rescue</category>
+      <category>Software Project Rescue</category>
+      <category>Release Readiness</category>
+      <category>Booking Software</category>
+    </item>
     <item>
       <title>How Much Does a Software Project Rescue Assessment Cost in the UK?</title>
       <link>https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk</link>
