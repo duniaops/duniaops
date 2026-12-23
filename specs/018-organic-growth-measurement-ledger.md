@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** 21 December. Google accepted the Rescue cost article indexing request into its priority crawl queue. Indexed status pending verification. Lumo28 GA4 DONE 28/28, GSC PARTIAL 27/28. Next review 24 December.
+**Status:** 23 December. Launch-readiness article published and validated. The Rescue cost indexing request is accepted, index inclusion pending verification. Lumo28 GSC remains partial in the latest dated capture. Next scheduled review 24 December.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** original `003-organic-client-acquisition-90-day-program.md`; approved current `020-rescue-acquisition-follow-up-proposal.md`.
@@ -1802,3 +1802,30 @@ The technical check is complete. A single **Request indexing** action for the [c
 ### 21 December — owner-approved Rescue indexing request
 
 Ibrahim explicitly approved a single indexing request for the [canonical Rescue cost article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk). The `sc-domain:duniaops.com` URL Inspection at 11:05 GMT still showed URL unknown with no recorded crawl. Codex submitted **Request indexing** at **11:05:50 GMT**. At **11:06:45 GMT** Search Console confirmed **Indexing requested** and said the URL had entered the priority crawl queue. Submission **DONE**. Actual index inclusion remains **NOT VERIFIED**. Codex checks stored status on 24 December in the existing review.
+
+## Launch-readiness article — 23 December 2026
+
+### Research, approval and publication
+
+The 22 December topic assessment was reused after verifying the buyer question, existing content and unchanged evidence. **NEW**, explicitly commissioned and reviewed by Ibrahim. UK founders and operations owners deciding whether a stalled product can enter a limited pilot are the audience. The original worked venue example follows a booking from customer selection through shared availability and a durable staff record. Existing takeover and assessment-cost articles retain their broader intents. Public research sampled UK-facing Rescue services and primary GOV.UK live-phase guidance. Available dated first-party samples support relevant Rescue visibility. Topic-specific search volume and commercial impact are unverified.
+
+Ibrahim approved the illustrated draft for publication, commit and push on 23 December. Source `content/blog/your-software-is-90-percent-done-is-it-ready-to-launch.md`, category `project-rescue`, source commit `c7d2cde57259bdc83aea6ca1d80056bdabbea8b7`. First live **23 December 10:20:41.938 GMT**, ready production deploy `6b2ba0691af55e6f271bcfdd`, matching source and main branch. [Live article](https://www.duniaops.com/blog/your-software-is-90-percent-done-is-it-ready-to-launch)
+
+The cover is original ImageGen concept artwork, saved as a 1200×630 JPEG, 163227 bytes. The 480×466 SVG flow is an original illustrative booking diagram. Their paths are `assets/blog/your-software-is-90-percent-done-is-it-ready-to-launch-1200x630.jpg` and `assets/blog/rescue-booking-confirmation-flow.svg`. Five existing article pages received generated related-card changes. Existing original and material revision cohorts keep their own intended windows.
+
+### Validation
+
+- Node **24.24.0**, full `npm test` **PASS**, 512 public files, routes, JSON-LD, navigation and internal links validated. Blog generator syntax, sitemap/feed/SVG XML and `git diff --check` passed.
+- Playwright release candidate passed at a 390 px iPhone 13 emulation and 1440 px desktop viewport. Cover 342 px and diagram 350 px on mobile, diagram 480 px on desktop. Both loaded with alternative text and intrinsic dimensions. Skip-link, table of contents and assessment link passed.
+- **10:21:39 GMT live GET checks PASS.** Clean article URL, cover and flow HTTP 200. Exact self canonical and indexable directives verified. Article bytes match the tested `dist` HTML and both asset hashes match `dist`. Blog, homepage, RSS and 54-URL sitemap include the article. The legacy .html route reaches the clean canonical.
+- Live browser journey passed from blog list to article and to the service assessment section. The 390 px viewport had no horizontal overflow and both images loaded. This capture covers publication and page operation. Search indexing, acquisition and qualified outcomes are **NOT VERIFIED** for the new asset.
+
+### New full-daily observation windows
+
+| Cohort | Intended daily dates | Read and regular-slot retry | Executor |
+|---|---|---|---|
+| Launch7 | 24–30 December 2026 | 31 December, retry 4 January 2027 | Codex |
+| Launch14 | 24 December 2026–6 January 2027 | 8 January replacement session, retry 11 January | Codex |
+| Launch28 | 24 December 2026–20 January 2027 | 21 January, retry 25 January | Codex |
+
+Capture exact canonical-page GSC Web, daily, all-country and UK views with independent complete reporting boundaries. Read GA4 complete prior day separately using exact www-hostname landing and page-path scopes with session source/medium. Track supported-service enquiries via the authorised read-only reconciliation. The service CTA uses the existing assessment destination. Safe page-to-lead linkage remains an evidence dependency. Publication day is partial and excluded from these intended full-daily ranges.

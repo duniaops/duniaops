@@ -1,6 +1,6 @@
 # Organic Growth Asset Register — Weeks 02–13
 
-**Status:** 21 December. Rescue article indexing request accepted by Google, index inclusion pending verification. Lumo28 GA4 complete, GSC partial. Next 24 December, Codex.
+**Status:** 23 December. Launch-readiness article LIVE with cover and booking SVG. Publication, validation and first full-daily observation dates recorded below. Next source review 24 December.
 **29 October reconciliation:** W05-B 14-day Web observation for 10–23 October is captured: 0 impressions / 0 clicks / no average position; URL Inspection remains `Discovered – currently not indexed` (sitemap and homepage listed; crawl N/A). W07 first post-revision window 19–25 October is captured: Rescue article 1 impression / position 59; DevOps article 5 / position 29.6; DevOps service 39 / 0 clicks; these are small early signals. W08 proof and checklist were approved, pushed in `4134796034fb71c00ed9e7cf641e226755492221`, and published by ready Netlify deploy `6ae35aaf6ef383d164041aec` at 29 October 2026 14:39:59 GMT. Both live URLs and the sitemap returned HTTP 200; canonical tags match and neither page has `noindex`. Indexing and conversion are NOT VERIFIED. For each W08 asset, 7/14/28-day observations are due 5 November / 12 November / 26 November. Keyboard/assistive-technology smoke review is owned by Ibrahim and due 30 October.
 **29 October W08 visual revision:** `assets/work/fragmented-application-estate-modernisation-1200x630.jpg` is the proof page's unique Open Graph/Twitter preview; its labelled SVG remains the body diagram. `assets/resources/software-project-handover-checklist-1200x630.jpg` is the checklist page's accessible body preview and unique social card. Owner/approver Ibrahim Uylas; revision annotation `W08 visual refresh`, commit `5a0b0b9`, Netlify deploy `6ae35d1d91090e885022637f` published 29 October 2026 14:50:21 GMT. Both pages and assets returned HTTP 200; canonical and social image URLs verified. The first-production 7/14/28-day observations remain due 5 November / 12 November / 26 November; Search Console indexing and conversion remain NOT VERIFIED.
 **27 October reconciliation:** W06-A and W06-B 14-day exact-page Web reports for 14–27 October were captured, last updated 4 hours before the read; values, source paths, live URLs, owner, annotation and next cohort date are recorded in the rows below and measurement ledger. No form, indexing request or production change was made.
@@ -808,3 +808,24 @@ Google Inspection Tool smartphone successfully fetched the canonical Rescue cost
 ### 21 December — indexing request accepted
 
 The owner-approved request for the [canonical Rescue cost article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk) received Search Console's **Indexing requested** confirmation at **11:06:45 GMT**. The URL entered the priority crawl queue. Codex rechecks actual index status on 24 December. [Measurement and approval record](018-organic-growth-measurement-ledger.md)
+
+## 23 December — launch-readiness article LIVE
+
+| Field | Verified value |
+|---|---|
+| Asset | Your Software Is ‘90% Done’. Is It Ready to Launch? |
+| Owner / executor | Ibrahim Uylas / Codex |
+| Source | `content/blog/your-software-is-90-percent-done-is-it-ready-to-launch.md` |
+| Live URL | [Canonical article](https://www.duniaops.com/blog/your-software-is-90-percent-done-is-it-ready-to-launch) |
+| First publication | 23 December 2026 10:20:41.938 GMT |
+| Source / deployment | `c7d2cde57259bdc83aea6ca1d80056bdabbea8b7` / ready production `6b2ba0691af55e6f271bcfdd` |
+| Annotation | Original article, ImageGen concept cover and original booking-flow SVG. Existing five related-card outputs refreshed. |
+| Cover | `assets/blog/your-software-is-90-percent-done-is-it-ready-to-launch-1200x630.jpg`, 1200×630, 163227 bytes |
+| Body graphic | `assets/blog/rescue-booking-confirmation-flow.svg`, 480×466 |
+| Validation | Full npm test PASS, 512 public files. XML, syntax, local/link checks and diff check PASS. Desktop/mobile emulation, keyboard navigation and live buyer route PASS. Live article and asset hashes match tested dist. |
+| Launch7 | 24–30 December. Codex 31 December, retry 4 January. |
+| Launch14 | 24 December–6 January. Codex 8 January, retry 11 January. |
+| Launch28 | 24 December–20 January. Codex 21 January, retry 25 January. |
+| Current measurement | Publication verified. Search indexing, traffic and qualified impact await source observations. |
+
+One primary corporate public asset delivered in the 21–27 December week. Approved source and media are on main. The isolated review worktree retains its earlier draft. [Research, validation and measurement contract](018-organic-growth-measurement-ledger.md)

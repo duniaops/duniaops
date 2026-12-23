@@ -1,6 +1,6 @@
 # Rescue Acquisition Follow-up — Approved Operating Plan
 
-**Status:** IN PROGRESS. Google accepted the approved Rescue article indexing request on 21 December. Index inclusion pending verification. Lumo28 GA4 complete, GSC 27/28. Review 24 December at 09:00 Europe/London.
+**Status:** IN PROGRESS. Approved launch-readiness article published 23 December. Existing Rescue cost index and Lumo28 follow-through due 24 December. New article observations fit the approved calendar.
 **Owner:** Ibrahim Uylas. **Executor:** Codex for routine evidence, preparation and record maintenance; Ibrahim for commercial facts and separately authorised external activity.
 **Period:**14 December2026–13 March2027,90 calendar days. First30-day cycle14 December–12 January; review14 January after reporting lag.
 **Approval provenance:** Ibrahim replied “onayliyorum” to the11 December request to start this linked plan on14 December. This approves the first spec, dates, capacity and routine continuation. It does not change the recorded scope of external-action permissions.
@@ -169,3 +169,19 @@ Lumo28 is **PARTIAL 27/28** in GSC. The 10:19 GMT source boundary still ends 19 
 ### 21 December — approved indexing request DONE
 
 Ibrahim explicitly authorised one Google indexing request for the [Rescue cost article](https://www.duniaops.com/blog/software-project-rescue-assessment-cost-uk). Search Console confirmed acceptance into its priority crawl queue at 11:06:45 GMT. This closes the request action. Actual crawl and index inclusion remain **NOT VERIFIED**. Codex reads stored status, Rescue14 coverage and the pending Lumo28 GSC date on 24 December. [Capture](018-organic-growth-measurement-ledger.md)
+
+### 23 December — approved launch-readiness article publication DONE
+
+Ibrahim commissioned and reviewed the booking-example draft and visuals, then expressly approved production publication, commit and push. The article went live at **10:20:41.938 GMT** from `c7d2cde`, ready deploy `6b2ba0691af55e6f271bcfdd`. [Read article](https://www.duniaops.com/blog/your-software-is-90-percent-done-is-it-ready-to-launch)
+
+Full npm test passed on Node 24.24.0 with 512 public files. Metadata, links, XML, desktop/mobile layout and keyboard checks passed. Fresh public article, cover and SVG checks passed. The article matches the tested dist HTML, and live asset hashes match. The blog-list → article → Rescue assessment journey passed. [Capture and limits](018-organic-growth-measurement-ledger.md) · [Asset provenance](019-organic-growth-asset-register.md)
+
+| Follow-up | Intended window | Existing read / retry |
+|---|---|---|
+| Launch7 | 24–30 December | 31 December / 4 January |
+| Launch14 | 24 December–6 January | 8 January / 11 January |
+| Launch28 | 24 December–20 January | 21 January / 25 January |
+
+Codex executes those source-specific reads within the single approved automation. The explicitly requested 24 December Rescue cost indexing and Lumo missing-day results remain due, with notification that day. One primary corporate asset was published this week. First-cycle business evaluation remains 14 January.
+
+Record consistency, local Markdown targets, privacy scan, inclusive cohort counts and regular/replacement read dates passed. The existing automation prompt was updated and read back ACTIVE with these observations and the requested 24 December report. The schedule, end date and destination were verified. Documentation diff check passed.
