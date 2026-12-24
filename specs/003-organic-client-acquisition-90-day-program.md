@@ -775,3 +775,7 @@ Successor 020 completed CACHE28, Excel14 and both Rescue7 scopes in GSC and GA4.
 ### 21 December — carried Lumo28 observation
 
 Successor 020 completed the GA4 Lumo28 calendar and read 27 of 28 intended GSC dates. Codex retries only the 23 November–20 December GSC window on 24 December. The original programme remains closed with exceptions. [Measurement](018-organic-growth-measurement-ledger.md) · [Successor calendar](020-rescue-acquisition-follow-up-proposal.md)
+
+### 24 December — final carried Lumo28 coverage closed under approved successor
+
+Successor020 captured all28 intended GSC dates23 November–20 December: six impressions, zero clicks, position7.8. The formerly missing20 December row is now available. GA4 coverage was already complete21 December. Lumo28 retry closed; original programme remains CLOSED WITH EXCEPTIONS, with no changed original business outcome or automatic extension. Rescue14 and fresh cost-article indexing belong to the approved successor. [Measurement](018-organic-growth-measurement-ledger.md) · [Successor review](020-rescue-acquisition-follow-up-proposal.md)

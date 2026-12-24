@@ -1,6 +1,6 @@
 # Rescue Acquisition Follow-up — Approved Operating Plan
 
-**Status:** IN PROGRESS. Approved launch-readiness article published 23 December. Existing Rescue cost index and Lumo28 follow-through due 24 December. New article observations fit the approved calendar.
+**Status:** IN PROGRESS. 24 December review DONE: Rescue cost article indexed, Lumo28 GSC 28/28 and Rescue14 GSC/GA4 14/14 closed. HOLD source changes; one active investigation is existing-offer exposure and visits. Next regular session28 December.
 **Owner:** Ibrahim Uylas. **Executor:** Codex for routine evidence, preparation and record maintenance; Ibrahim for commercial facts and separately authorised external activity.
 **Period:**14 December2026–13 March2027,90 calendar days. First30-day cycle14 December–12 January; review14 January after reporting lag.
 **Approval provenance:** Ibrahim replied “onayliyorum” to the11 December request to start this linked plan on14 December. This approves the first spec, dates, capacity and routine continuation. It does not change the recorded scope of external-action permissions.
@@ -44,11 +44,11 @@ Single ACTIVE heartbeat **DuniaOps Rescue müşteri kazanımı**, ID `01d3e98a-c
 |---|---|---|
 | Origin28 GSC |13 November–10 December, GSC28/28 DONE14 December |Closed, remove18 December retry. GA4 calendar already28/28 on11 December; not a page conversion result. |
 | CACHE28 | 17 November–14 December | GSC and GA4 calendar 28/28 DONE on 18 December. |
-| LUMO28 | 23 November–20 December | GA4 28/28 DONE on 21 December. GSC 27/28 through 19 December, retry original range 24 December. |
+| LUMO28 | 23 November–20 December | GSC 28/28 DONE24 December; GA4 28/28 DONE21 December. Closed, no retry. |
 | EXCEL14 | 2–15 December | GSC and GA4 14/14 DONE on 18 December. |
 | EXCEL28 |2–29 December |4 January/retry8 January |
 | Rescue article first7 / service revision7 | 8–14 December | GSC and GA4 7/7 DONE on 18 December. |
-| Rescue article first14 / service revision14 |8–21 December |24 December/retry28 December |
+| Rescue article first14 / service revision14 |8–21 December |GSC and GA4 14/14 DONE24 December; closed, no28 December retry. |
 | Rescue article first28 / service revision28 |8 December–4 January |8 January/retry11 January |
 
 Later original/revision provenance and source paths remain in [019](019-organic-growth-asset-register.md) and the [017 handover](017-organic-growth-data-verification-tail.md). If the named retry still lacks dates, retain the same intended range and retry at the next existing slot; do not extend a range silently. Closed technical28/Lumo14/Excel7, original W06/W07/W08 and earlier revision cohorts remain closed.
@@ -185,3 +185,23 @@ Full npm test passed on Node 24.24.0 with 512 public files. Metadata, links, XML
 Codex executes those source-specific reads within the single approved automation. The explicitly requested 24 December Rescue cost indexing and Lumo missing-day results remain due, with notification that day. One primary corporate asset was published this week. First-cycle business evaluation remains 14 January.
 
 Record consistency, local Markdown targets, privacy scan, inclusive cohort counts and regular/replacement read dates passed. The existing automation prompt was updated and read back ACTIVE with these observations and the requested 24 December report. The schedule, end date and destination were verified. Documentation diff check passed.
+
+### 24 December — Week2 review and requested source follow-through
+
+Codex executed the approved review. GSC complete through22 December/freshness3h; independent GA4 prior-complete23 December. Exact windows, report filters and09:00–09:14GMT captures are in [018](018-organic-growth-measurement-ledger.md); unchanged source/live/publication/revision provenance in [019](019-organic-growth-asset-register.md).
+
+| Deliverable or acceptance criterion | Status | Actual evidence / next owner-date |
+|---|---|---|
+| Requested Rescue cost stored-index follow-through | **DONE** | URL is on Google / Page is indexed. Smartphone crawl21 December11:07:11, successful/allowed, exact declared and selected canonical, corporate sitemap, HTTPS/one valid Breadcrumbs. No new Google test/request. |
+| Requested Lumo missing20 December date and original28 | **DONE 28/28** | Original23 November–20 December GSC six impressions / zero clicks /7.8;20 December one impression. GA4 already28/28 on21 December. Missing-date retry closed. |
+| Rescue cost article/service14 | **DONE 14/14 both sources** | Fixed8–21 December. Service123 global/98UK impressions, zero clicks; article0/0. Each separate exact-host landing and page-path GA4 report shows zero captured sessions/events/raw leads. |
+| Fresh private reconciliation | **DONE for checked sources** | Ten retained submissions unchanged, no new supported-service submission; zero verified qualified organic. Closed declined case stays closed, non-buyer stays unqualified; no private write or customer message. |
+| Bounded public eligibility | **DONE** | Three relevant pages HTTP200, exact canonicals/indexable/in54-URL sitemap. GET-only; no fresh full-suite/manual/form certification. |
+| Current investigation / source candidate | **DONE: HOLD decision** | Indexing follow-through closed. Continue relevant exposure/visits investigation for existing offer; no diagnosed title, source, offer or form defect. Article14 largely predates its first recorded crawl. No quota article or source candidate. |
+| New personal distribution / buyer attribution / earned authority | **NOT VERIFIED** | No new external posting proof captured; prior company distribution is dated18 December. Prepared copy is not posting. Codex28 December evidence review, Ibrahim actual external posting/facts if separately supplied. No repeated permission request. |
+| Safe row-level QA and downstream page-to-lead linkage | **NOT VERIFIED** | Temporary exact-host reports are available; no consent/attribution inference or aggregate QA subtraction. Codex retains limitations in28 December evidence review. |
+| Later fixed cohorts and first30-day business result | **NOT DONE, scheduled** | Codex: Launch7 read31 December/retry4 January; Excel28 read4 January/retry8 January; Rescue28 and Launch14 read8 January/retry11 January; business review14 January. Later Launch28 unchanged. |
+
+The explicitly requested Rescue/Lumo findings are ready for the24 December Turkish report. Conditional28 December Rescue14 and Lumo missing-day retries are retired; the regular28 December preparation session remains. One active priority is existing-offer exposure and visits, with source changes on HOLD. The single approved calendar and13 March end are unchanged. The23 December publication stays complete; no deployment, social message, form or indexing action occurred in this review.
+
+**24 December record and automation validation DONE.** Six explicit programme Markdown files reconciled; nine added relative link targets, seven inclusive date-window counts, source boundaries, metrics and closure/retry consistency passed. Added-line email/private-Sheet/secret-pattern scan passed; 31 known private-token checks found zero matches. `git diff --check` passed. Existing automation updated through the app and read back ACTIVE; exact ID/name/kind/target/schedule/replacement dates/13 March end preserved. Closed Lumo28/Rescue14/index follow-through removed from active retries; later cohorts retained. Documentation-only session, with no fresh full npm, mobile, desktop, manual or production-form claim. Expected credential-free origin and main→origin/main verified and fetched, 0/0 divergence at e453ab2597391cf006988df36c9fbc32c83195a0. Atomic [skip netlify] documentation commit and normal push follow; actual hash and delivery status are recorded in Git and the run outcome.

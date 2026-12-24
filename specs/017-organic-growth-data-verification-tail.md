@@ -1,6 +1,6 @@
 # Organic Growth — Day-90 Complete-Data Verification
 
-**Status:** CLOSED WITH EXCEPTIONS 11 December. Successor 020 completed carried origin28 on 14 December and CACHE28/Excel14/Rescue7 on 18 December. Original business outcome and evidence exceptions retain their dated disposition.
+**Status:** CLOSED WITH EXCEPTIONS 11 December. Successor020 closed carried origin28 on14 December, CACHE28/Excel14/Rescue7 on18 December and Lumo28 GSC on24 December. Original business and evidence exceptions retain their dated disposition.
 **Type:** Measurement / Programme Close
 **Priority:** P1
 **Scheduled:** 7–11 December 2026
@@ -261,3 +261,7 @@ Successor 020 completed CACHE28, Excel14 and both Rescue7 scopes in GSC and GA4.
 ### 21 December — carried Lumo28 observation
 
 Successor 020 read Lumo28 for 23 November–20 December. GA4 is **DONE 28/28**. GSC is **PARTIAL 27/28** through 19 December, with 5 impressions and 0 clicks. Codex retries the original GSC range on 24 December in the approved successor slot. The original verification tail remains closed. [Source capture](018-organic-growth-measurement-ledger.md) · [Active calendar](020-rescue-acquisition-follow-up-proposal.md)
+
+### 24 December — carried Lumo28 handover closed
+
+Approved successor020 completed original23 November–20 December GSC **28/28**, six impressions and zero clicks, including the formerly missing20 December date. GA4 was already28/28 on21 December. Remove the missing-day retry. The original programme and verification tail remain closed with exceptions; no extension or change to publication clocks. Rescue14 and the cost article's fresh indexed state are successor observations. [Source evidence](018-organic-growth-measurement-ledger.md) · [Current execution](020-rescue-acquisition-follow-up-proposal.md)

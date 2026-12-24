@@ -1,6 +1,6 @@
 # Organic Growth Week 12 — Authority and Second Proof
 
-**Status:** Lumo published and first7/14 coverage complete. 21 December Lumo28 GA4 DONE, GSC PARTIAL 27/28. Codex retries GSC 24 December under Spec020. Stored indexing retains the 11 December read and 8 December crawl. D3/D5/A4 external execution remains unverified.
+**Status:** Lumo original first7/14/28 coverage DONE. Final Lumo28 GSC 28/28 closed 24 December under Spec020; GA4 already complete 21 December. Stored indexing retains the 11 December read and 8 December crawl. D3/D5/A4 external execution remains unverified.
 **Type:** Proof / Distribution / Authority
 **Priority:** P1
 **Scheduled:** 23–29 November 2026
@@ -234,3 +234,7 @@ FreshLinks2external/homepage/crunchbase.com,294internal is delayedsubset, notnew
 ### 21 December — carried Lumo28 observation
 
 The approved [Rescue follow-up](020-rescue-acquisition-follow-up-proposal.md) now owns this carry-over. Intended 23 November–20 December remains fixed. GSC 23 November–19 December is **PARTIAL 27/28**, five impressions, zero clicks and position 8.8. GA4 is **DONE 28/28** with one recorded LinkedIn referral session and zero raw lead events in each separate exact-host landing/page-path view. Codex retries GSC on 24 December. The Lumo release and completed 11 December stored-index observation retain their dates. [Capture and limitations](018-organic-growth-measurement-ledger.md)
+
+### 24 December — carried Lumo28 coverage closed
+
+Successor020 captured the unchanged original 23 November–20 December GSC window, **DONE 28/28**, six impressions, zero clicks, 0% CTR and position7.8. The 20 December row now has one impression. Source-complete boundary22 December/freshness3h. GA4 was already28/28 on21 December and was not reread. The missing-day retry is closed. Original22 November publication/revisions and dated stored-index evidence remain unchanged. This closes measurement coverage; it does not close external authority or prove buyer/qualified impact. [Capture](018-organic-growth-measurement-ledger.md) · [Active successor](020-rescue-acquisition-follow-up-proposal.md)

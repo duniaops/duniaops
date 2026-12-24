@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** 23 December. Launch-readiness article published and validated. The Rescue cost indexing request is accepted, index inclusion pending verification. Lumo28 GSC remains partial in the latest dated capture. Next scheduled review 24 December.
+**Status:** 24 December. Rescue cost article indexed; Lumo28 GSC 28/28 and Rescue14 GSC/GA4 14/14 DONE. No new supported-service submission in the checked private scope. Next regular evidence session 28 December; later fixed cohorts unchanged.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** original `003-organic-client-acquisition-90-day-program.md`; approved current `020-rescue-acquisition-follow-up-proposal.md`.
@@ -1829,3 +1829,56 @@ The cover is original ImageGen concept artwork, saved as a 1200×630 JPEG, 16322
 | Launch28 | 24 December 2026–20 January 2027 | 21 January, retry 25 January | Codex |
 
 Capture exact canonical-page GSC Web, daily, all-country and UK views with independent complete reporting boundaries. Read GA4 complete prior day separately using exact www-hostname landing and page-path scopes with session source/medium. Track supported-service enquiries via the authorised read-only reconciliation. The service CTA uses the existing assessment destination. Safe page-to-lead linkage remains an evidence dependency. Publication day is partial and excluded from these intended full-daily ranges.
+
+## Rescue review — 24 December 2026
+
+### Source-complete Search Console observations
+
+Captured **09:01–09:04 GMT** in domain property `sc-domain:duniaops.com`. The standard Web (text), Daily, three-month chart ends **22 December**, with **3 hours** report freshness. The fixed historical windows below end within that complete source boundary. Exact HTTPS www canonical URL filters, all devices, all countries and no query filter apply unless the UK view is specified.
+
+| Exact canonical path | Intended and actual dates | Coverage | Impressions / clicks / CTR / position |
+|---|---|---|---|
+| `/blog/building-a-privacy-first-ios-app-lessons-from-lumo` | 23 November–20 December | **DONE 28/28** | 6 / 0 / 0% / 7.8 |
+| `/services/software-project-rescue` | 8–21 December | **DONE 14/14** | 123 / 0 / 0% / 47.9 |
+| `/blog/software-project-rescue-assessment-cost-uk` | 8–21 December | **DONE 14/14** | 0 / 0 / 0% / no meaningful rank |
+| `/services/software-project-rescue`, country United Kingdom | 8–21 December | Same fixed 14 dates, UK filter verified | 98 / 0 / 0% / 51.4 |
+
+Lumo's Days table includes **20 December, one impression and zero clicks**, and its footer contains 28 dates. That closes the prior 27/28 observation and its missing-day retry. GA4 Lumo28 was already complete on 21 December.
+
+Service queries show the first ten of **17 global** and **14 UK** rows. Visible global impressions include `erp rescue services` 38, `software project rescue` 23, `software project rescue uk` 12, `website project rescue consultant` 10 and `software project takeover` 6. UK values for those terms are 38, 16, 12, 10 and 5 respectively. All rendered rows have zero clicks. These samples and the changed average positions do not establish demand volume, snippet causation or qualified acquisition.
+
+### Rescue cost article indexed
+
+The fresh **09:02–09:03 GMT** stored URL Inspection shows **URL is on Google / Page is indexed**. Googlebot smartphone last crawled the canonical article **21 December 2026 at 11:07:11**. Crawling and indexing are allowed and the fetch succeeded. The detected sitemap and referring page both identify the corporate sitemap. The declared canonical is the inspected article and the Google-selected canonical is the inspected URL. HTTPS is present and one Breadcrumbs item is valid.
+
+This closes the pending index observation after the owner-approved request accepted at 11:06:45 GMT on 21 December. The 18/21 December discovery readings remain dated history. This inspection records Google's stored result. No new live test, indexing or validation request occurred.
+
+### Fresh private and public checks
+
+At **09:00–09:01 GMT**, a fresh site-scoped Netlify retained-submission list has **10 records**, latest received 8 December. The initial form-list transport failed and the site-scoped submission read succeeded. Private Sheet metadata and bounded Lead Ledger/Overview reads show the same retained classifications. Five exact restricted-source joins confirmed. Eight known initiated tests, the owner-declined out-of-scope case and the 8 December non-buyer solicitation remain the retained set. Zero new supported-service submissions and **0 verified qualified organic enquiries** in the checked scope. Separate owner-reported commercial interest retains its attribution and qualification limits.
+
+At **09:01:08 GMT**, the GET-only audit of the cost article, Rescue service and new launch-readiness article returned HTTP 200, exact canonicals and indexable directives. All three URLs are present in the 54-URL XML sitemap. Five requests included robots.txt and sitemap. The 23 December release/browser tests retain their capture date.
+
+### Independent GA4 Rescue14 capture
+
+Captured **09:05–09:14 GMT**, property `DuniaOps - GA4` / 387604047. Independent prior-complete day **23 December**; intended and actual **8–21 December, DONE 14/14**. Custom date chip verified as 8–21 December 2026, All Users, Daily, 100% of available report data, default channel group with secondary Session source/medium. Selected raw key event `generate_lead`; the separate session key-event-rate column remains all events and is not a qualified conversion rate.
+
+| Temporary report scope | Sessions | Engaged sessions | Events | Raw generate_lead |
+|---|---|---|---|---|
+| Unfiltered property context | 7 | 5 | 46 | 0 |
+| Exact www hostname + cost article landing | 0 | 0 | 0 | 0 |
+| Exact www hostname + cost article page path | 0 | 0 | 0 | 0 |
+| Exact www hostname + Rescue service landing | 0 | 0 | 0 | 0 |
+| Exact www hostname + Rescue service page path | 0 | 0 | 0 | 0 |
+
+Property source/medium context: ChatGPT AI assistant 3 sessions / 2 engaged / 18 events; direct 2 / 1 / 10; Google organic 1 / 1 / 7; LinkedIn referral 1 / 1 / 11. All have zero raw leads. These property/product totals cannot be allocated to the corporate pages.
+
+Each scoped view uses hostname exactly `www.duniaops.com`. Landing page + query string regexes are `^/blog/software-project-rescue-assessment-cost-uk/?(\?.*)?$` and `^/services/software-project-rescue/?(\?.*)?$`. Page path and screen class regexes are `^/blog/software-project-rescue-assessment-cost-uk/?$` and `^/services/software-project-rescue/?$`. Applied scope chips, custom dates and loaded no-data totals were verified separately. A report-navigation attempt redirected to Home and was recovered through the existing report and UI filters; an interrupted final filter interaction was resumed and verified at 09:13:59 GMT. No account setting changed.
+
+These are captured consented-report observations, not proof nobody visited. Event/report scope, consent and missing safe row-level QA/downstream linkage remain limitations. Lumo28 GA4 was already complete on 21 December and was not reread. Neither zero events nor property key events independently establish qualified leads.
+
+### Review decision and next read
+
+Lumo28 and Rescue14 source coverage are **DONE**, as is the cost article's stored indexing follow-through. Remove their missing-date retries, including the conditional 28 December Rescue14 retry. The regular **28 December** evidence slot remains active. One investigation continues: relevant exposure and visits to the existing Rescue offer. **HOLD source/content changes**: indexed eligibility and zero captured page visits do not diagnose an offer, title or form defect. The article has no search impressions in this historical window, which precedes its recorded 21 December 11:07 crawl until the final day; it is not a settled post-index outcome. Company distribution evidence remains the dated 18 December read; new personal posting, buyer attribution and earned authority are **NOT VERIFIED**. No post was sent or reclassified from prepared copy.
+
+Next fixed reads: Launch7 24–30 December on **31 December**, retry 4 January; Excel28 2–29 December on **4 January**, retry 8 January; Rescue28 8 December–4 January and Launch14 24 December–6 January on **8 January**, retry 11 January. Codex executes; Ibrahim remains programme owner. First30 business review **14 January** for 14 December–12 January remains open. No quota article or deployment was initiated.
