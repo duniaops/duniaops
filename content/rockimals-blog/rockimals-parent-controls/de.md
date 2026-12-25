@@ -6,7 +6,7 @@ title: "Rockimals: Werbung, Kinderkonten und Elternkontrolle"
 description: "Gibt es in Rockimals Werbung oder Kinderkonten? Erfahren Sie, welche Schritte Erwachsene bestätigen, wie Plus funktioniert und welche Daten verarbeitet werden."
 category: "family-guide"
 published: "2026-10-05T13:58:49Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-parent-controls/cover.jpg"
 imageAlt: "Fuchs Barney und Bär Pofi neben einem gezeichneten Schild und Schloss; kein Screenshot der App-Einstellungen"
@@ -18,16 +18,16 @@ cta:
   id: "app-store"
   label: "Rockimals und die aktuellen Plus-Bedingungen im App Store ansehen"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 Rockimals enthält **keine Werbung und keine Kinderkonten**. Kinder können Weltraumbesucher ohne eigenes Profil entdecken. Käufe, externe Links, Tier-Postkarten und Erinnerungen an Geschichten sind durch eine Abfrage für Erwachsene getrennt. Diese Abfrage betrifft bestimmte Aktionen in der App; sie steuert nicht das gesamte Gerät. Der Download ist kostenlos, Rockimals Plus ist optional.
 
 ## Was geht ohne Konto?
 
-Radar, Tierwissen und das Folgen von Tieren sind kostenlos. Öffne bis zu drei Kapitel kostenlos und lies sie jederzeit erneut. Ab deinem ersten Spiel kannst du drei Tage kostenlos spielen.
+Radar, Tierwissen und das Folgen von Tieren sind kostenlos. Wähle ein Geschichtenkapitel kostenlos aus und lies es jederzeit erneut. Bereits freigeschaltete Kapitel bleiben verfügbar. Die Spiele des Startkatalogs sind ab dem ersten Spielen drei Tage kostenlos.
 
-Das monatliche oder jährliche Plus-Abo umfasst während der Laufzeit die ersten 40 Kapitel, die verfügbaren Hörfassungen, die Spiele und Entdeckungsmissionen des Startkatalogs sowie Extras für das Logbuch. Mit einem einmaligen Kauf erhältst du Vollzugang zu allen aktuellen und künftigen Rockimals-Inhalte, auch auf separat verkaufte Pakete ab ihrer Veröffentlichung. In jedem Tarif entdeckst du das nächste Kapitel, wenn du das aktuelle beendet hast und das Tier an einem späteren Tag auf dem Radar wiedertriffst.
+Das monatliche oder jährliche Plus-Abo umfasst während der Laufzeit die ersten 40 Kapitel, die verfügbaren Hörfassungen, die Spiele und Entdeckungsmissionen des Startkatalogs sowie Extras für das Logbuch. Mit einem einmaligen Kauf erhältst du Vollzugang zu allen aktuellen und künftigen Rockimals-Inhalten, einschließlich separat verkaufter Pakete ab ihrer Veröffentlichung. In jedem Tarif entdeckst du das nächste Kapitel, wenn du das aktuelle beendet hast und das Tier an einem späteren Tag auf dem Radar wiedertriffst. Im Picknick kannst du Barneys Abenteuer kostenlos wiederholen. Für den Kauf des vollständigen Picknick-Spiels brauchst du ein aktives monatliches oder jährliches Plus-Abo und eine zusätzliche Einmalzahlung. Nach dem Kauf kannst du auch nach Ablauf von Plus weiterspielen. Vollzugang enthält Picknick.
 
 Pro Installation kannst du eines der kostenlos geöffneten Kapitel in den verfügbaren Sprachen anhören. Geschichten gibt es in acht Textsprachen. Die Erzählungen sind auf Deutsch, Englisch, Türkisch, Französisch, Spanisch und Japanisch verfügbar. Für Koreanisch und vereinfachtes Chinesisch gibt es eine englische Höroption, aber keine Erzählung in der jeweiligen Sprache. Lade die Audiodateien vor dem Offline-Hören herunter. Das ist ein ausgewähltes kostenloses Kapitel über alle Hörsprachen hinweg, kein zusätzliches Kapitel pro Sprache.
 
@@ -43,7 +43,7 @@ Käufe sind hinter der Elternsperre für Erwachsene vorgesehen. Das monatliche o
 
 Unter iOS 1.5.0 prüft StoreKit Käufe auf dem Gerät. Die geschützte Geschichten- und Audioauslieferung sendet Kaufnachweise zusätzlich an unseren Dienst, der sie unabhängig bei Apple prüft. Verarbeitet werden Installationskennungen, angefordertes Kapitel und Sprache sowie kostenlose Kapitel- oder Audioauswahlen. iOS-Erinnerungen bleiben lokal. Plattformunterschiede, Speicherung und Löschung erläutert die Datenschutzerklärung. [Datenschutz](https://rockimals.duniaops.com/privacy-policy?lang=de). Das aktuelle App-Store-Datenschutzlabel nennt auch Diagnosedaten, die mit dem Nutzer verknüpft sind. Das ist eine Angabe des Entwicklers, keine unabhängige Datenschutzprüfung durch Apple.
 
-Zugang und Hörfassungen wurden am 11. Dezember 2026 mit dem öffentlichen iOS 1.5.9 vom 8. Dezember und der aktuellen Google-Play-Beschreibung verglichen. Die installierte Android-Version wurde nicht unabhängig festgestellt; prüfe deine App und dein Store-Angebot. Frühere Ablaufprüfungen bleiben historische Aufzeichnungen, kein neuer Test an einem echten Gerät.
+Zugang und Hörfassungen wurden am 25. Dezember 2026 mit dem öffentlichen iOS 1.5.10 vom 22. Dezember und der aktuellen Google-Play-Beschreibung verglichen. Die installierte Android-Version wurde nicht verifiziert. Bildschirmbilder und frühere Ablaufprüfungen beziehen sich auf ältere Versionen.
 
 ## Quellen
 

@@ -6,7 +6,7 @@ title: "Funktioniert Rockimals ohne Internet? So bereitest du eine Reise vor"
 description: "Welche Beispielbesucher und gespeicherten Geschichten in Rockimals offline funktionieren und was du vor einer Reise herunterladen solltest."
 category: "discover-game"
 published: "2026-11-13T13:19:03Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-offline/cover.jpg"
 imageAlt: "Redaktionelle Illustration nach den Rockimals-Figuren Barney, dem Fuchs, und Enoli, dem Wal, an einem Geschichtenbuch; keine App-Ansicht"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Rockimals vor der Reise entdecken"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **Ja, Teile von Rockimals funktionieren ohne Internet.** Im Radar gibt es Beispielbesucher, und das erste Kapitel jedes Helden ist in der App enthalten. Bereits heruntergeladene Kapitel lassen sich ebenfalls offline lesen, solange du Zugriff darauf hast. Der Beispielhimmel zeigt **nicht die heutigen echten Asteroidenbesucher**.
@@ -50,7 +50,7 @@ Bei bestehender Verbindung nutzt Rockimals Daten echter erdnaher Objekte. Tierfi
 
 *Dieser Beispielhimmel ist eine Illustration und zeigt keine aktuellen Besucher.*
 
-Zugang und Hörfassungen wurden am 11. Dezember 2026 mit dem öffentlichen iOS 1.5.9 vom 8. Dezember und der aktuellen Google-Play-Beschreibung verglichen. Die installierte Android-Version wurde nicht unabhängig festgestellt; prüfe deine App und dein Store-Angebot. Frühere Ablaufprüfungen bleiben historische Aufzeichnungen, kein neuer Test an einem echten Gerät.
+Zugang und Hörfassungen wurden am 25. Dezember 2026 mit dem öffentlichen iOS 1.5.10 vom 22. Dezember und der aktuellen Google-Play-Beschreibung verglichen. Die installierte Android-Version wurde nicht verifiziert. Bildschirmbilder und frühere Ablaufprüfungen beziehen sich auf ältere Versionen.
 
 ## Quellen
 

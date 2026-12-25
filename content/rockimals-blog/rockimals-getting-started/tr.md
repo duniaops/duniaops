@@ -6,7 +6,7 @@ title: "Rockimals Nasıl Oynanır? İlk Uzay Ziyaretçinle Tanış"
 description: "Radar'ı açın, Dünya'ya yaklaşan gerçek bir ziyaretçiyle tanışın, bilgilerini inceleyin ve Rockimals'taki ilk hikâyenize geçin."
 category: "discover-game"
 published: "2026-09-22T19:39:00Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-getting-started/cover.jpg"
 imageAlt: "Rockimals uzay sahnesinde sade Radar halkalarının çevresindeki Niko ve Enoli"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Rockimals’ı App Store’dan ücretsiz indirin"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 Rockimals oynamaya **Radar** ekranından başlayın: Dünya'nın çevresindeki ziyaretçilerden birine dokunun, bilgi kartını inceleyin ve açılabilen hikâyesine geçin. Bu kısa yol, uygulamanın temel fikrini gösterir: Dünya'ya yakın gerçek gökcismi verileri sevimli bir hayvan karşılaşmasına dönüşür; karakter ve hikâye ise hayal ürünüdür.
@@ -45,9 +45,9 @@ Devam etmeden önce tek bir soru sorun: “Bu ziyaretçi beklediğimden daha kü
 
 Yeni bir bölüm erişime açıksa ziyaretçi ekranından resimli hikâyeye devam edin. Rockimals'ta tekrar karşılaşabileceğiniz sekiz kahraman vardır ve her kahramanın beş bölümlük bir macerası bulunur. Açtığınız bölüm **Hikâye kitaplığında** kalır; aynı ekrana hemen dönmeden daha sonra yeniden okuyabilirsiniz.
 
-Radar, hayvan bilgileri ve hayvanları takip etmek ücretsizdir. Toplam üç hikâye bölümünü ücretsiz açabilir ve açtığınız bölümleri tekrar okuyabilirsiniz. İlk oyununuzla birlikte üç günlük ücretsiz oyun süreniz başlar.
+Radar, hayvan bilgileri ve hayvanları takip etmek ücretsizdir. Bir hikâye bölümünü ücretsiz seçip istediğiniz zaman yeniden okuyabilirsiniz. Önceden kazandığınız bölümler erişilebilir kalır. Başlangıç kataloğundaki oyunlar, ilk oyununuzdan itibaren üç gün ücretsizdir.
 
-Aylık veya yıllık Plus aboneliği, geçerli olduğu sürece ilk 40 bölümü, mevcut sesli anlatımları, başlangıç kataloğundaki oyunları ve Keşif görevlerini, ayrıca günlük süslemelerini kapsar. Tam Erişim, tek ödemeyle mevcut ve gelecekteki tüm Rockimals içeriklerini kapsar. Ayrı satılan paketler de yayımlandıkça dahil olur. Her planda sonraki bölümü keşfetmek için mevcut bölümü bitirin ve başka bir gün aynı hayvanla Radar’da buluşun.
+Aylık veya yıllık Plus aboneliği, geçerli olduğu sürece ilk 40 bölümü, mevcut sesli anlatımları, başlangıç kataloğundaki oyunları ve Keşif görevlerini, ayrıca günlük süslemelerini kapsar. Tam Erişim, tek ödemeyle mevcut ve gelecekteki tüm Rockimals içeriklerini kapsar. Ayrı satılan paketler de yayımlandıkça dahil olur. Her planda sonraki bölümü keşfetmek için mevcut bölümü bitirin ve başka bir gün aynı hayvanla Radar’da buluşun. Piknik’te Barney’nin macerasını ücretsiz olarak tekrar oynayabilirsiniz. Tam Piknik oyununu satın almak için aktif aylık veya yıllık Plus aboneliği ve ayrıca tek seferlik ödeme gerekir. Satın aldıktan sonra Plus bitse de oynamaya devam edebilirsiniz. Tam Erişim, Piknik’i kapsar.
 
 Her kurulumda ücretsiz açtığın bölümlerden birinin sesli anlatımını mevcut dillerde dinleyebilirsin. Hikâyeleri sekiz dilde okuyabilirsin. Türkçe, İngilizce, Almanca, Fransızca, İspanyolca ve Japonca sesli anlatım bulunur. Korece ve Basitleştirilmiş Çince için İngilizce dinleme seçeneği vardır; bu iki dilde seslendirme bulunmaz. Çevrimdışı dinlemek için sesleri önceden indir. Ses dilleri arasında seçilen toplam bir ücretsiz bölümdür; her dil için ek bir bölüm hakkı verilmez.
 
@@ -55,7 +55,7 @@ Aynı kahramanla yeniden karşılaştığınızda daha önce hangi bölümü aç
 
 ## 4. Küçük bir sonraki adım seçin
 
-Ücretsiz oyun süresi ilk oyununuzdan itibaren üç gündür; her gün yenilenen üç dakikalık bir hak değildir. Kendiliğinden ücretli aboneliğe dönüşmez. Bu dönemden sonra oyun için uygun ücretli erişim gerekir.
+Başlangıç kataloğundaki oyunlar, ilk oyununuzdan itibaren üç gün ücretsizdir. Sonrasında bu oyunlara Plus veya Tam Erişim ile erişebilirsiniz. Piknik’in erişim koşulları ayrıdır.
 
 Şu karşılaştırmayı deneyebilirsiniz:
 
@@ -76,7 +76,7 @@ Rockimals, NASA/JPL'nin Dünya'ya yakın gökcismi verilerini kullanır; bağım
 
 ## Ekranınız farklı görünüyorsa
 
-Erişim ve ses bilgisi 11 Aralık 2026’da, 8 Aralık’ta yayımlanan herkese açık iOS 1.5.9 ve güncel Google Play açıklamasıyla kontrol edildi. Kurulu Android sürümü bağımsız doğrulanmadı; uygulamanızdaki ve mağazanızdaki teklifi kontrol edin. Önceki ekran akışı incelemeleri tarihsel kayıttır; yeni fiziksel cihaz testi değildir.
+Erişim ve ses bilgisi 25 Aralık 2026’da, 22 Aralık’ta yayımlanan herkese açık iOS 1.5.10 ve güncel Google Play açıklamasıyla kontrol edildi. Kurulu Android sürümü doğrulanmadı. Ekran görüntüleri ve önceki kullanım incelemeleri önceki sürümlere aittir.
 
 Sekiz uzay dostunun ilk maceraları artık animasyonlu! Sesli anlatıma erişimin olan ilk bölümleri izleyebilir veya sayfaları kendin çevirebilirsin. Bölümün resimleri veya sesi indirilmiş olsa da ilk bölüm animasyonunun çevrimdışı oynayacağını varsaymayın. Yolculuk öncesi gerçek bölümü ve oynatma biçimini kendi cihazınızda kontrol edin.
 

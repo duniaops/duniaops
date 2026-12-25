@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Rockimals im App Store entdecken"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 Auf einer Teleskopaufnahme kann ein Asteroid wie ein winziger Lichtpunkt aussehen. Forschende fotografieren **denselben Ausschnitt des Himmels** zu unterschiedlichen Zeiten und vergleichen die Bilder. Ein Punkt, der sich vor den Hintergrundsternen verschiebt, gibt ihnen einen Hinweis für weitere Beobachtungen.
@@ -52,7 +52,7 @@ Rockimals verbindet ausgewählte echte Asteroidendaten mit erfundenen Tierbesuch
 
 Der [Einstiegsleitfaden](/de/blog/rockimals-spielen-erster-weltraumbesucher) erklärt diese Verbindung. Im [Leitfaden zu erdnahen Asteroiden](/de/blog/erdnaher-asteroid-was-bedeutet-nah) lest ihr, wie Datum und Abstand bei einem Vorbeiflug zusammengehören. Erscheinen Beispieldaten, könnt ihr sie als Übung lesen.
 
-Produkttext am 21. Dezember 2026 anhand der öffentlichen iOS-Version 1.5.9 und der aktuellen Google-Play-Beschreibung geprüft. Die installierte Android-Version wurde nicht verifiziert.
+Produkttext am 25. Dezember 2026 anhand der öffentlichen iOS-Version 1.5.10 und der aktuellen Google-Play-Beschreibung geprüft. Die installierte Android-Version wurde nicht verifiziert.
 
 ## Quellen für Erwachsene
 

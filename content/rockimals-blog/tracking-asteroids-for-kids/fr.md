@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Découvrir Rockimals sur l’App Store"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 Sur une image prise au télescope, un astéroïde peut ressembler à un minuscule point lumineux. Les astronomes photographient **la même région du ciel** à différents moments et comparent les images. Un point qui se déplace par rapport aux étoiles leur donne un indice à vérifier.
@@ -52,7 +52,7 @@ Rockimals associe certaines données réelles sur les astéroïdes à des visite
 
 Le [guide de démarrage](/fr/blog/comment-jouer-a-rockimals) explique cette présentation. Le [guide des astéroïdes proches de la Terre](/fr/blog/asteroide-proche-terre-definition) aide à lire la date et la distance d’un passage. Lorsque des données d’exemple s’affichent, lisez-les comme un exercice.
 
-Texte produit vérifié le 21 décembre 2026 avec la version publique iOS 1.5.9 et la description actuelle sur Google Play. La version Android installée n’a pas été vérifiée.
+Texte produit vérifié le 25 décembre 2026 avec la version publique iOS 1.5.10 et la description actuelle sur Google Play. La version Android installée n’a pas été vérifiée.
 
 ## Sources pour les adultes
 

@@ -6,7 +6,7 @@ title: "¿Funciona Rockimals sin Internet? Prepáralo antes de viajar"
 description: "Descubre qué visitantes de muestra e historias guardadas funcionan sin conexión y qué capítulos y narraciones debes preparar antes de salir."
 category: "discover-game"
 published: "2026-11-13T13:19:03Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-offline/cover.jpg"
 imageAlt: "Ilustración editorial inspirada en Barney, el zorro, y Enoli, la ballena, de Rockimals junto a un libro; no es una pantalla de la aplicación"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Explora Rockimals antes del viaje"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **Sí, algunas partes de Rockimals funcionan sin Internet.** El Radar incluye visitantes de muestra y el primer capítulo de cada protagonista viene con la aplicación. También puedes leer sin conexión los capítulos ya descargados mientras tengas acceso a ellos. El cielo de muestra **no muestra los asteroides reales de hoy**.
@@ -50,7 +50,7 @@ Cuando tiene conexión, Rockimals usa datos de objetos reales cercanos a la Tier
 
 *Este cielo de ejemplo es una ilustración; no muestra los visitantes reales de hoy.*
 
-Acceso y narración revisados el 11 de diciembre de 2026 con iOS 1.5.9 público, publicado el 8 de diciembre, y la descripción actual de Google Play. No se verificó de forma independiente la versión Android instalada; consulta tu app y la oferta de tu tienda. Las revisiones anteriores del recorrido son históricas, no una nueva prueba en un dispositivo físico.
+Acceso y narración revisados el 25 de diciembre de 2026 con iOS 1.5.10 público, publicado el 22 de diciembre, y la descripción actual de Google Play. La versión Android instalada queda sin verificar. Las capturas y revisiones anteriores del recorrido corresponden a versiones previas.
 
 ## Fuentes
 

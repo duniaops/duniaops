@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Rockimals’ı App Store’da keşfedin"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 Bir asteroit, teleskop görüntüsünde küçük bir ışık noktası gibi görünebilir. Gökbilimciler **gökyüzünün aynı bölgesini** farklı zamanlarda çeker ve kareleri karşılaştırır. Yıldızların oluşturduğu desene göre yer değiştiren bir nokta, incelemeye değer bir ipucudur.
@@ -52,7 +52,7 @@ Rockimals, seçilmiş gerçek asteroit bilgilerini kurgusal hayvan ziyaretçiler
 
 [Başlangıç rehberi](/tr/blog/rockimals-nasil-oynanir) bu deneyimi açıklar. [Dünya’ya yakın asteroit rehberi](/tr/blog/dunyaya-yakin-asteroit-ne-demek) ise bir karşılaşma hesaplandığında tarih ve uzaklığı birlikte okumanıza yardım eder. Uygulama örnek veri gösterdiğinde onu bir örnek olarak okuyun.
 
-Ürün anlatımı 21 Aralık 2026’da herkese açık iOS 1.5.9 ve güncel Google Play açıklamasıyla karşılaştırıldı. Kurulu Android sürümü doğrulanmadı.
+Ürün anlatımı 25 Aralık 2026’da herkese açık iOS 1.5.10 ve güncel Google Play açıklamasıyla karşılaştırıldı. Kurulu Android sürümü doğrulanmadı.
 
 ## Yetişkinler için kaynaklar
 

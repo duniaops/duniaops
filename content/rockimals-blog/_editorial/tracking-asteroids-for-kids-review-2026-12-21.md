@@ -28,3 +28,7 @@ Yerel kanıtlar `.rockimals-blog-preview/topic21-readiness-2026-12-21/` altında
 ## Git teslimi
 
 Kullanıcı, hazırlık tamamlandıktan sonra konu 21 paketinin commit edilip origin/main’e push edilmesini onayladı. Bu hazırlık commit’inde `[skip netlify]` kullanılır. Sekiz yazı 28 Aralık koşullu otomatik yayın kontrolüne kadar taslak ve 2099 tarihleriyle kalır.
+
+## 25 Aralık ürün incelemesi
+
+[iOS 1.5.10 ürün kaydı](product-reference-2026-12-25.json) ve [bakım incelemesi](product-access-maintenance-2026-12-25.md) yeni erişim koşullarını kaydeder. Bağlantılı rehberler ve sekiz taslağın ürün sürümü bilgisi güncellendi. Önceki 1.5.9 incelemesi tarihsel hazırlık kaydıdır. Konu 21’in hedefi 28 Aralık koşullu yayın ve kaynakları taslak olarak kalır.

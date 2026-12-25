@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "在App Store了解Rockimals"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 小行星在望远镜的照片上可能只是一个小光点。天文学家会在不同时间拍摄**同一片天空**，再把图像放在一起比较。相对于背景星星的位置发生变化的光点，是一条值得查证的线索。
@@ -52,7 +52,7 @@ Rockimals把部分真实的小行星数据和虚构的动物访客放在一起�
 
 [入门指南](/zh-Hans/blog/rockimals-zenme-wan)解释了故事和真实数据如何一起呈现。[近地小行星指南](/zh-Hans/blog/jin-di-xiao-xing-xing-shi-shen-me)介绍了怎样读接近日期和距离。应用显示示例数据时，可以把它当作阅读练习。
 
-产品表述于2026年12月21日与公开iOS 1.5.9及当前Google Play说明核对。已安装的Android应用版本尚未核实。
+产品表述于2026年12月25日与公开iOS 1.5.10及当前Google Play说明核对。已安装Android应用的版本尚未核实。
 
 ## 给大人的资料
 

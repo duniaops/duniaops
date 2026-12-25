@@ -1,7 +1,7 @@
 {
   "topicId": "21",
   "translationKey": "tracking-asteroids-for-kids",
-  "reviewDate": "2026-12-21",
+  "reviewDate": "2026-12-25",
   "target": "2026-12-28T10:00:00Z",
   "status": "draft-preparation-only",
   "brief": "content/rockimals-blog/_editorial/tracking-asteroids-for-kids-brief.md",
@@ -28,11 +28,11 @@
     },
     {
       "url": "https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608",
-      "claim": "Public iOS 1.5.9, real asteroid data alongside fictional visitors, external links behind parent gate."
+      "claim": "Public iOS 1.5.10 rechecked 25 December. Real asteroid data and parent-gated science links agree with the article."
     },
     {
       "url": "https://play.google.com/store/apps/details?id=com.duniaops.rockimals&hl=en_GB&gl=GB",
-      "claim": "Current public description, with installed Android version unverified."
+      "claim": "Current public description checked 25 December. Installed Android version unverified."
     }
   ],
   "output": {
@@ -58,7 +58,7 @@
     {
       "locale": "en",
       "path": "content/rockimals-blog/tracking-asteroids-for-kids/en.md",
-      "sha256": "bd46c12aa81bd0c1a8c8bdbeb7cbcf41d4c3f209ec65be4ff004d934aa2b947c",
+      "sha256": "f7eb48c676aaedc30551de3db6d46ca961de64eceb906a05f9e3ab8bf4fbec44",
       "slug": "how-scientists-find-and-track-asteroids",
       "draft": true,
       "imageAlt": "Paper-cut telescope, two star pictures with a shifting gold dot, and a magnifying glass beside dotted observation marks",
@@ -72,7 +72,7 @@
     {
       "locale": "tr",
       "path": "content/rockimals-blog/tracking-asteroids-for-kids/tr.md",
-      "sha256": "3ae982b3abfc37e270421bd825497d2a3b33ae808f63f78a7195ac1cebe519d2",
+      "sha256": "739ce02a34885adaae47dba6fc7e7ec378ab2d2f9578d751362c46d90c21d3d4",
       "slug": "bilim-insanlari-asteroitleri-nasil-takip-eder",
       "draft": true,
       "imageAlt": "Kâğıt katmanlarından teleskop, altın noktanın yer değiştirdiği iki yıldız görüntüsü ve noktalı gözlem izinin yanında bir büyüteç",
@@ -86,7 +86,7 @@
     {
       "locale": "ja",
       "path": "content/rockimals-blog/tracking-asteroids-for-kids/ja.md",
-      "sha256": "b730ec945ddcf6eb4ac594f0bcd21a6465dba823e153d4ec9aed054deba88629",
+      "sha256": "bcff0f012f61a579e35cda416cf17a73f105ff234582231ce3e56e1639648648",
       "slug": "shouwakusei-hakken-tsuiseki",
       "draft": true,
       "imageAlt": "切り絵の望遠鏡、金色の点が移動した二枚の星空画像、観測点の並びと虫眼鏡",
@@ -100,7 +100,7 @@
     {
       "locale": "ko",
       "path": "content/rockimals-blog/tracking-asteroids-for-kids/ko.md",
-      "sha256": "25bc7f45b95093ef3e8ddef6f82b0f4c56cff234d16cd8d0a999404df6b98f40",
+      "sha256": "efae93ff2109bc238750211ed238955e113bcf349c046cace16a7f26e9a1d0f4",
       "slug": "sohaengseong-balgyeon-chujeok",
       "draft": true,
       "imageAlt": "종이 공예로 만든 망원경, 금빛 점이 움직인 별 사진 두 장, 관측점을 잇는 점선과 돋보기",
@@ -114,7 +114,7 @@
     {
       "locale": "zh-Hans",
       "path": "content/rockimals-blog/tracking-asteroids-for-kids/zh-Hans.md",
-      "sha256": "5601eafaf83115f157d2acaef1b208af83f94d906ec4f12cb0a7bc012fd09971",
+      "sha256": "bd980a80ab6905046242f3026cd110e9f166d84dd948d009d8335aebe08ab100",
       "slug": "xiao-xing-xing-fa-xian-zhui-zong",
       "draft": true,
       "imageAlt": "纸艺望远镜、金色光点位置不同的两张星空图，以及观测点连成的虚线和放大镜",
@@ -128,7 +128,7 @@
     {
       "locale": "fr",
       "path": "content/rockimals-blog/tracking-asteroids-for-kids/fr.md",
-      "sha256": "67ae297b819d75addad6eaa02b36e72c455a9c5ef5b59545ea908443158949d5",
+      "sha256": "44abd01edb65d51642c1a0b5ecb2fc70f129db0fbc4c1e6ad1cb539d21a0bf52",
       "slug": "comment-reperer-et-suivre-les-asteroides",
       "draft": true,
       "imageAlt": "Télescope en papier découpé, deux images d’étoiles avec un point doré qui se déplace, et loupe près de points d’observation",
@@ -142,7 +142,7 @@
     {
       "locale": "de",
       "path": "content/rockimals-blog/tracking-asteroids-for-kids/de.md",
-      "sha256": "87aedb38eb1014f89535bdd019c448ed08e4367b14396260dc3f58c2db90776d",
+      "sha256": "145981bb6d17124e37062110d26ff0597afbb16033c618471fcc4657d932cea0",
       "slug": "wie-asteroiden-entdeckt-und-verfolgt-werden",
       "draft": true,
       "imageAlt": "Teleskop aus Papier, zwei Bilder eines Sternfelds mit versetztem Goldpunkt und eine Lupe neben einer Reihe von Beobachtungspunkten",
@@ -156,7 +156,7 @@
     {
       "locale": "es",
       "path": "content/rockimals-blog/tracking-asteroids-for-kids/es.md",
-      "sha256": "8e42661d8c10921aa13d3fb26a3f9ef18fed309b1479a77a4686f5129a432815",
+      "sha256": "53aef23bc4b6e659c8194e3ba6065cd48552e376b01ce34e45e5a6a7fe0b07e2",
       "slug": "como-descubren-y-siguen-los-asteroides",
       "draft": true,
       "imageAlt": "Telescopio de papel, dos imágenes de estrellas con un punto dorado que cambia de lugar y una lupa junto a puntos de observación",
@@ -171,9 +171,13 @@
   "reviewStatus": {
     "authorLanguageReview": "AI-assisted author review across eight locales",
     "independentLanguageEditor": "not performed",
-    "browser": "24 Pixel 7 emulation checks, eight language-navigation flows, visual inspection of all eight cover overlays and representative reading screens",
+    "browser": "PASS 25 December: 8 draft locales at 320/390/430 CSS px, within a 72-page and 216-case maintained flow. Product note, labels, images and keyboard/touch language navigation verified. Emulation.",
     "physicalDevice": "not performed",
     "criticalOpenIssues": [],
-    "reviewRecord": "content/rockimals-blog/_editorial/tracking-asteroids-for-kids-review-2026-12-21.md"
+    "reviewRecord": "content/rockimals-blog/_editorial/product-access-maintenance-2026-12-25.md"
+  },
+  "previousPreparation": {
+    "date": "2026-12-21",
+    "review": "tracking-asteroids-for-kids-review-2026-12-21.md"
   }
 }

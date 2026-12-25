@@ -6,7 +6,7 @@ title: "Cómo jugar a Escudo terrestre en Rockimals"
 description: "Descubre en familia los controles de Escudo terrestre, el periodo de juego gratuito y los accesos de pago."
 category: "discover-game"
 published: "2026-11-02T10:29:13Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-earth-shield/cover-v2.jpg"
 imageAlt: "Bobo el elefante y Ciko el dinosaurio del juego Rockimals junto a la Tierra ilustrada y su escudo luminoso; no es una captura del juego"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Probar Escudo terrestre en Rockimals"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **Escudo terrestre es un juego breve y tranquilo en el que rescatas animales espaciales cerca de la Tierra.** Toca una roca espacial que se acerca antes de que llegue al escudo brillante. Al romperse la roca, el animal queda libre y llega a salvo a la Tierra. El escudo forma parte de la *ficción del juego*; no es una alerta de que un asteroide real vaya a chocar con la Tierra.
@@ -34,13 +34,13 @@ Al ayudar a más visitantes, subes de nivel y aparecen poderes de apoyo. **Conge
 
 ## ¿Cuánto se puede jugar gratis?
 
-El juego es gratuito durante tres días desde tu primera partida. No son tres minutos que se renuevan cada día ni se convierte automáticamente en una suscripción de pago. Después hace falta el acceso de pago correspondiente para jugar.
+Los juegos del catálogo de lanzamiento son gratuitos durante tres días desde la primera partida. Después puedes acceder a esos juegos con Plus o Acceso completo. Picnic tiene sus propias condiciones de acceso.
 
-La suscripción mensual o anual a Plus incluye, mientras esté activa, los 40 primeros capítulos, las narraciones disponibles, los juegos y las misiones de descubrimiento del catálogo inicial y extras para el diario. Con un solo pago, el Acceso completo incluye todo el contenido actual y futuro de Rockimals, también los paquetes vendidos por separado conforme se publiquen. En cualquier plan, termina el capítulo y vuelve a encontrar a ese animal en el radar otro día para descubrir el siguiente.
+La suscripción mensual o anual a Plus incluye, mientras esté activa, los 40 primeros capítulos, las narraciones disponibles, los juegos y las misiones de descubrimiento del catálogo inicial y extras para el diario. Con un solo pago, el Acceso completo incluye todo el contenido actual y futuro de Rockimals, también los paquetes vendidos por separado conforme se publiquen. En cualquier plan, termina el capítulo y vuelve a encontrar a ese animal en el radar otro día para descubrir el siguiente. En Picnic puedes volver a jugar gratis la aventura de Barney. Para comprar el juego Picnic completo necesitas una suscripción Plus mensual o anual activa y un pago único adicional. Tras comprarlo, puedes seguir jugando aunque Plus termine. El Acceso completo incluye Picnic.
 
 Los animales de Rockimals se basan en datos de objetos reales cercanos a la Tierra, con datos de ejemplo sin conexión. Los toques, la energía del escudo, los poderes y los rescates son ficción. No reproducen la trayectoria real de un asteroide concreto ni la forma en que los científicos protegen la Tierra. Rockimals es independiente y no está afiliado ni avalado por la NASA.
 
-Acceso y narración revisados el 11 de diciembre de 2026 con iOS 1.5.9 público, publicado el 8 de diciembre, y la descripción actual de Google Play. No se verificó de forma independiente la versión Android instalada; consulta tu app y la oferta de tu tienda. Las revisiones anteriores del recorrido son históricas, no una nueva prueba en un dispositivo físico.
+Acceso y narración revisados el 25 de diciembre de 2026 con iOS 1.5.10 público, publicado el 22 de diciembre, y la descripción actual de Google Play. La versión Android instalada queda sin verificar. Las capturas y revisiones anteriores del recorrido corresponden a versiones previas.
 
 ## Fuentes
 

@@ -6,7 +6,7 @@ title: "Comment jouer à Bouclier terrestre dans Rockimals ?"
 description: "Découvrez en famille les commandes du Bouclier terrestre, la période de jeu gratuit et les accès payants."
 category: "discover-game"
 published: "2026-11-02T10:29:13Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-earth-shield/cover-v2.jpg"
 imageAlt: "Bobo l'éléphant et Ciko le dinosaure du jeu Rockimals près d'une Terre illustrée et de son bouclier lumineux ; ce n'est pas une capture du jeu"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Essayer Bouclier terrestre dans Rockimals"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **Bouclier terrestre est un petit jeu paisible où l'on sauve des animaux de l'espace près de la Terre.** Touchez une roche spatiale qui approche avant qu'elle n'atteigne le bouclier lumineux. Quand la roche se brise, son ami animal est libéré et rejoint la Terre en sécurité. Ce bouclier relève de la *fiction du jeu* : il n'annonce pas qu'un véritable astéroïde va heurter la Terre.
@@ -34,13 +34,13 @@ Les sauvetages font progresser les niveaux et débloquent des aides. **Gel** arr
 
 ## Combien de temps peut-on jouer gratuitement ?
 
-Le jeu est gratuit pendant trois jours à partir de votre première partie. Il ne s’agit pas de trois minutes renouvelées chaque jour et aucune conversion automatique en abonnement payant n’a lieu. Ensuite, il faut disposer de l’accès payant adapté pour jouer.
+Les jeux du catalogue de lancement sont gratuits pendant trois jours à partir de votre première partie. Ensuite, Plus ou l’Accès intégral permet de jouer à ces jeux. Pique-nique a ses propres conditions d’accès.
 
-L’abonnement Plus mensuel ou annuel donne accès, pendant sa durée, aux 40 premiers chapitres, aux narrations disponibles, aux jeux et missions de découverte du catalogue de lancement et aux bonus du journal. L’Accès intégral, un achat unique, donne accès à tous les contenus Rockimals actuels et à venir, y compris les packs vendus séparément dès leur sortie. Avec chaque formule, terminez votre chapitre et retrouvez le même animal sur le radar un autre jour pour découvrir la suite.
+L’abonnement Plus mensuel ou annuel donne accès, pendant sa durée, aux 40 premiers chapitres, aux narrations disponibles, aux jeux et missions de découverte du catalogue de lancement et aux bonus du journal. L’Accès intégral, un achat unique, donne accès à tous les contenus Rockimals actuels et à venir, y compris les packs vendus séparément dès leur sortie. Avec chaque formule, terminez votre chapitre et retrouvez le même animal sur le radar un autre jour pour découvrir la suite. Dans Pique-nique, l’aventure de Barney peut être rejouée gratuitement. Pour acheter le jeu Pique-nique complet, il faut un abonnement Plus mensuel ou annuel actif et un paiement unique supplémentaire. Après l’achat, vous pouvez continuer à jouer même lorsque Plus prend fin. L’Accès intégral inclut Pique-nique.
 
 Les animaux de Rockimals s'appuient sur des données de véritables objets proches de la Terre, ou sur des exemples hors connexion. Les touches, l'énergie du bouclier, les pouvoirs et les sauvetages sont fictifs. Ils ne simulent ni la trajectoire réelle d'un astéroïde précis ni la défense planétaire scientifique. Rockimals est indépendant et n'est ni affilié à la NASA ni approuvé par elle.
 
-Accès et narration vérifiés le 11 décembre 2026 avec iOS 1.5.9 public, paru le 8 décembre, et la description Google Play actuelle. La version Android installée n’a pas été vérifiée indépendamment : consultez votre application et votre offre en magasin. Les anciens contrôles du parcours restent historiques ; ce n’est pas un nouveau test sur appareil physique.
+Accès et narration vérifiés le 25 décembre 2026 avec iOS 1.5.10 public, paru le 22 décembre, et la description Google Play actuelle. La version Android installée n’a pas été vérifiée. Les captures et les anciens contrôles du parcours correspondent aux versions précédentes.
 
 ## Sources
 

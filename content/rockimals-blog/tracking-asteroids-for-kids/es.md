@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Descubrir Rockimals en el App Store"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 En una imagen tomada con telescopio, un asteroide puede parecer un puntito de luz. Los astrónomos fotografían **la misma zona del cielo** en momentos distintos y comparan las imágenes. Un punto que cambia de lugar respecto a las estrellas es una pista que pueden comprobar.
@@ -52,7 +52,7 @@ Rockimals combina algunos datos reales sobre asteroides con visitantes animales 
 
 La [guía de inicio](/es/blog/como-jugar-a-rockimals) explica esta combinación. La [guía de asteroides cercanos a la Tierra](/es/blog/asteroide-cercano-tierra-que-significa) ayuda a leer la fecha y la distancia de un acercamiento. Si aparecen datos de ejemplo, léelos como un ejercicio.
 
-Texto del producto revisado el 21 de diciembre de 2026 con la versión pública de iOS 1.5.9 y la descripción actual de Google Play. La versión Android instalada queda sin verificar.
+Texto del producto revisado el 25 de diciembre de 2026 con la versión pública de iOS 1.5.10 y la descripción actual de Google Play. La versión Android instalada queda sin verificar.
 
 ## Fuentes para personas adultas
 

@@ -6,7 +6,7 @@ title: "How to Play Earth Shield in Rockimals"
 description: "Learn the Earth Shield controls, free-play period and paid access options in this family guide."
 category: "discover-game"
 published: "2026-11-02T10:29:13Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-earth-shield/cover-v2.jpg"
 imageAlt: "Rockimals game characters Bobo the elephant and Ciko the dinosaur beside an illustrated Earth and glowing shield; not a game screenshot"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Try Earth Shield in Rockimals"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **Earth Shield is a quick, gentle game about rescuing space animals near Earth.** Tap an incoming space rock before it reaches the glowing shield. Breaking the rock frees its animal friend, who arrives safely on Earth. The shield is a *game story*, not a warning that a real asteroid is heading for Earth.
@@ -34,13 +34,13 @@ As you guide more visitors clear, levels and helper powers appear. **Freeze** is
 
 ## How much can you play for free?
 
-Free play lasts three days from your first game; this is not a new three-minute allowance each day. It does not turn into a paid subscription automatically. After the free period, playing requires the applicable paid access.
+The original games are free for three days from your first play. Afterwards, Plus or Full Access provides access to those games. Picnic has its own access conditions.
 
-A monthly or annual Plus subscription includes the original 40 chapters, available narration, the launch games and Discovery missions, and journal extras while active. Full Access is a one-time purchase that includes all current and future Rockimals content, including separately sold packs as they are released. With any plan, finish a chapter and meet that animal again on Radar on a later day to discover the next one.
+A monthly or annual Plus subscription includes the original 40 chapters, available narration, the launch games and Discovery missions, and journal extras while active. Full Access is a one-time purchase that includes all current and future Rockimals content, including separately sold packs as they are released. With any plan, finish a chapter and meet that animal again on Radar on a later day to discover the next one. Picnic includes Barney’s adventure, which you can replay for free. Buying the full Picnic game requires an active monthly or annual Plus subscription and a separate one-time payment. After buying it, you can keep playing when Plus ends. Full Access includes Picnic.
 
 Rockimals uses real near-Earth visitor data for its space animals, with sample data when offline. The tapping, shield energy, powers and rescues are playful fiction, not a simulation of a particular asteroid's real path or of how scientists defend Earth. Rockimals is independent and is not affiliated with or endorsed by NASA.
 
-Access and narration checked on 11 December 2026 against public iOS 1.5.9 (released 8 December) and the current Google Play description. The installed Android version was not independently established; check your app and store offer. Earlier screen-flow reviews are historical, not a new physical-device test.
+Access and narration reviewed on 25 December 2026 against public iOS 1.5.10, released 22 December, and the current Google Play description. The installed Android version is unverified. Screen captures and earlier walkthrough reviews come from previous versions.
 
 ## Sources
 

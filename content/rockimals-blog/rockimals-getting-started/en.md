@@ -6,7 +6,7 @@ title: "How to Play Rockimals: Meet Your First Space Visitor"
 description: "Open Radar, meet a real near-Earth visitor, read its facts and unlock a story in Rockimals with this simple first-session guide for families."
 category: "discover-game"
 published: "2026-09-22T19:39:00Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-getting-started/cover.jpg"
 imageAlt: "Niko and Enoli orbiting a simple Radar graphic in a Rockimals space scene"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Download Rockimals free on the App Store"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 To play Rockimals, start on **Radar**, tap one of the visitors circling Earth, read its information card, then continue to its available story. That short path introduces the central idea of the app: real near-Earth object data becomes a friendly animal encounter, while the character and story remain imaginative fiction.
@@ -45,9 +45,9 @@ Try asking one simple question before moving on: “Is this visitor smaller, lar
 
 When a new chapter is available, continue from the visitor into its picture-book story. Rockimals has eight recurring heroes, and each hero has a five-chapter adventure. A chapter you unlock stays in your **Story library**, so you can read it again without having to find the same screen immediately.
 
-Radar, animal facts and following animals are free. Open up to three story chapters for free and reread them anytime. Free play lasts three days from your first game.
+Radar, animal facts and following animals are free. Choose one story chapter for free and reread it anytime. Previously earned chapters stay available. The original games are free for three days from your first play.
 
-A monthly or annual Plus subscription includes the original 40 chapters, available narration, the launch games and Discovery missions, and journal extras while active. Full Access is a one-time purchase that includes all current and future Rockimals content, including separately sold packs as they are released. With any plan, finish a chapter and meet that animal again on Radar on a later day to discover the next one.
+A monthly or annual Plus subscription includes the original 40 chapters, available narration, the launch games and Discovery missions, and journal extras while active. Full Access is a one-time purchase that includes all current and future Rockimals content, including separately sold packs as they are released. With any plan, finish a chapter and meet that animal again on Radar on a later day to discover the next one. Picnic includes Barney’s adventure, which you can replay for free. Buying the full Picnic game requires an active monthly or annual Plus subscription and a separate one-time payment. After buying it, you can keep playing when Plus ends. Full Access includes Picnic.
 
 Each installation can play the available narration of one of its free chapters, including across narration languages. Read stories in eight languages. Narration is available in English, Turkish, German, French, Spanish and Japanese. Korean and Simplified Chinese have an English listening option; native narration is not available for those two languages. Download narration before listening offline. This is one selected free chapter across narration languages, not an extra chapter per language.
 
@@ -55,7 +55,7 @@ If you meet the same hero again, check the Story library to see what you have al
 
 ## 4. Choose one small next step
 
-Free play lasts three days from your first game; this is not a new three-minute allowance each day. It does not turn into a paid subscription automatically. After the free period, playing requires the applicable paid access.
+The original games are free for three days from your first play. Afterwards, Plus or Full Access provides access to those games. Picnic has its own access conditions.
 
 A useful comparison is:
 
@@ -76,7 +76,7 @@ Rockimals uses NASA/JPL near-Earth object data, but it is an independent app and
 
 ## If your screen looks different
 
-Access and narration checked on 11 December 2026 against public iOS 1.5.9 (released 8 December) and the current Google Play description. The installed Android version was not independently established; check your app and store offer. Earlier screen-flow reviews are historical, not a new physical-device test.
+Access and narration reviewed on 25 December 2026 against public iOS 1.5.10, released 22 December, and the current Google Play description. The installed Android version is unverified. Screen captures and earlier walkthrough reviews come from previous versions.
 
 The first adventure of each of our eight space friends is now animated! Watch any first chapter you can listen to, or turn the pages yourself. Do not assume that a first-chapter animation will play offline because its pictures or narration were downloaded. Check the actual chapter and playback mode on your device before travelling.
 

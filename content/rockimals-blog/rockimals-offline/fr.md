@@ -6,7 +6,7 @@ title: "Rockimals fonctionne-t-il sans Internet ? Préparer un voyage"
 description: "Découvrez les visiteurs d'exemple et les histoires accessibles hors ligne dans Rockimals, puis préparez les chapitres et les narrations avant de partir."
 category: "discover-game"
 published: "2026-11-13T13:19:03Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-offline/cover.jpg"
 imageAlt: "Illustration éditoriale inspirée de Barney le renard et Enoli la baleine de Rockimals autour d’un livre ; ce n’est pas une capture de l’application"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Découvrir Rockimals avant le départ"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **Oui, une partie de Rockimals fonctionne sans Internet.** Le Radar propose des visiteurs d'exemple et le premier chapitre de chaque héros est inclus dans l'application. Les chapitres déjà téléchargés peuvent aussi être lus hors ligne tant que vous y avez accès. Les visiteurs d'exemple **ne représentent pas le ciel réel d'aujourd'hui**.
@@ -50,7 +50,7 @@ Lorsqu'il est connecté, Rockimals utilise des données sur de vrais objets proc
 
 *Ce ciel d’exemple est une illustration ; il ne montre pas les visiteurs réels du jour.*
 
-Accès et narration vérifiés le 11 décembre 2026 avec iOS 1.5.9 public, paru le 8 décembre, et la description Google Play actuelle. La version Android installée n’a pas été vérifiée indépendamment : consultez votre application et votre offre en magasin. Les anciens contrôles du parcours restent historiques ; ce n’est pas un nouveau test sur appareil physique.
+Accès et narration vérifiés le 25 décembre 2026 avec iOS 1.5.10 public, paru le 22 décembre, et la description Google Play actuelle. La version Android installée n’a pas été vérifiée. Les captures et les anciens contrôles du parcours correspondent aux versions précédentes.
 
 ## Sources
 

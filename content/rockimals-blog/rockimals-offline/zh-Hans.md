@@ -6,7 +6,7 @@ title: "Rockimals 没有网络也能用吗？出行前的准备指南"
 description: "了解离线时可看的示例访客和已保存故事，以及出行前需要下载的章节和朗读音频。"
 category: "discover-game"
 published: "2026-11-13T13:19:03Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-offline/cover.jpg"
 imageAlt: "以 Rockimals 的狐狸 Barney 和鲸鱼 Enoli 围绕故事书为灵感创作的编辑插画；不是应用界面"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "出行前探索 Rockimals"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **可以，Rockimals 的一部分内容无需网络也能使用。** 雷达中有示例访客，每位主角的第一章随应用提供。只要仍有访问权限，已下载到设备上的章节也可以离线阅读。不过，示例星空**不是今天的真实小行星数据**。
@@ -50,7 +50,7 @@ reviewedAppVersion: "1.5.9"
 
 *这片示例天空是插画，不代表今天真实的太空访客。*
 
-访问权限和朗读信息于2026年12月11日按12月8日发布的iOS 1.5.9及当前Google Play说明核对。未独立确认已安装的Android版本，请查看实际应用和商店条件。先前的界面流程检查属于历史记录，并非新的真机测试。
+访问权限和朗读信息于2026年12月25日与12月22日发布的公开iOS 1.5.10及当前Google Play说明核对。已安装Android应用的版本尚未核实。屏幕图片和以前的操作流程审阅以旧版本为依据。
 
 ## 资料来源
 

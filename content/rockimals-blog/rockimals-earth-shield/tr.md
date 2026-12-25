@@ -6,7 +6,7 @@ title: "Rockimals Dünya Kalkanı Nasıl Oynanır?"
 description: "Dünya Kalkanı’nın oyun adımlarını, ücretsiz oyun süresini ve ücretli erişim seçeneklerini ailece öğrenin."
 category: "discover-game"
 published: "2026-11-02T10:29:13Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-earth-shield/cover-v2.jpg"
 imageAlt: "Rockimals oyunundaki fil Bobo ve dinozor Ciko, çizilmiş Dünya ve ışıklı kalkanın yanında; oyun ekranı değil"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Rockimals'ta Dünya Kalkanı'nı dene"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **Dünya Kalkanı, uzay hayvanlarını Dünya yakınında kurtardığınız kısa ve sakin bir oyundur.** Gelen uzay taşına, ışıklı kalkana ulaşmadan önce dokunun. Taş parçalanınca içindeki hayvan kurtulur ve Dünya'ya güvenle ulaşır. Kalkan bir *oyun kurgusudur*; gerçek bir asteroitin Dünya'ya çarpacağına dair uyarı değildir.
@@ -34,13 +34,13 @@ Daha fazla ziyaretçiye yardım ettikçe seviyeler ve yardımcı güçler açıl
 
 ## Ücretsiz ne kadar oynanabilir?
 
-Ücretsiz oyun süresi ilk oyununuzdan itibaren üç gündür; her gün yenilenen üç dakikalık bir hak değildir. Kendiliğinden ücretli aboneliğe dönüşmez. Bu dönemden sonra oyun için uygun ücretli erişim gerekir.
+Başlangıç kataloğundaki oyunlar, ilk oyununuzdan itibaren üç gün ücretsizdir. Sonrasında bu oyunlara Plus veya Tam Erişim ile erişebilirsiniz. Piknik’in erişim koşulları ayrıdır.
 
-Aylık veya yıllık Plus aboneliği, geçerli olduğu sürece ilk 40 bölümü, mevcut sesli anlatımları, başlangıç kataloğundaki oyunları ve Keşif görevlerini, ayrıca günlük süslemelerini kapsar. Tam Erişim, tek ödemeyle mevcut ve gelecekteki tüm Rockimals içeriklerini kapsar. Ayrı satılan paketler de yayımlandıkça dahil olur. Her planda sonraki bölümü keşfetmek için mevcut bölümü bitirin ve başka bir gün aynı hayvanla Radar’da buluşun.
+Aylık veya yıllık Plus aboneliği, geçerli olduğu sürece ilk 40 bölümü, mevcut sesli anlatımları, başlangıç kataloğundaki oyunları ve Keşif görevlerini, ayrıca günlük süslemelerini kapsar. Tam Erişim, tek ödemeyle mevcut ve gelecekteki tüm Rockimals içeriklerini kapsar. Ayrı satılan paketler de yayımlandıkça dahil olur. Her planda sonraki bölümü keşfetmek için mevcut bölümü bitirin ve başka bir gün aynı hayvanla Radar’da buluşun. Piknik’te Barney’nin macerasını ücretsiz olarak tekrar oynayabilirsiniz. Tam Piknik oyununu satın almak için aktif aylık veya yıllık Plus aboneliği ve ayrıca tek seferlik ödeme gerekir. Satın aldıktan sonra Plus bitse de oynamaya devam edebilirsiniz. Tam Erişim, Piknik’i kapsar.
 
 Rockimals uzay hayvanları için Dünya'ya yakın gerçek ziyaretçi verilerinden, çevrimdışıyken de örnek verilerden yararlanır. Dokunma, kalkan enerjisi, güçler ve kurtarmalar oyunun kurgusudur; belirli bir asteroitin gerçek rotasını veya bilim insanlarının Dünya'yı koruma yöntemini canlandırmaz. Rockimals bağımsızdır; NASA ile bağlantılı değildir ve NASA tarafından onaylanmamıştır.
 
-Erişim ve ses bilgisi 11 Aralık 2026’da, 8 Aralık’ta yayımlanan herkese açık iOS 1.5.9 ve güncel Google Play açıklamasıyla kontrol edildi. Kurulu Android sürümü bağımsız doğrulanmadı; uygulamanızdaki ve mağazanızdaki teklifi kontrol edin. Önceki ekran akışı incelemeleri tarihsel kayıttır; yeni fiziksel cihaz testi değildir.
+Erişim ve ses bilgisi 25 Aralık 2026’da, 22 Aralık’ta yayımlanan herkese açık iOS 1.5.10 ve güncel Google Play açıklamasıyla kontrol edildi. Kurulu Android sürümü doğrulanmadı. Ekran görüntüleri ve önceki kullanım incelemeleri önceki sürümlere aittir.
 
 ## Kaynaklar
 

@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "App Store에서 Rockimals 살펴보기"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 소행성은 망원경 사진에 작은 빛의 점으로 보일 수 있어요. 천문학자들은 **하늘의 같은 부분**을 다른 시간에 촬영한 뒤 사진을 비교해요. 별의 배열을 기준으로 위치가 달라진 점은 살펴볼 만한 단서예요.
@@ -52,7 +52,7 @@ Rockimals에는 실제 소행성 정보의 일부가 이야기 속 동물 방문
 
 [시작 가이드](/ko/blog/rockimals-play-guide)에서 이 차이를 알아볼 수 있어요. [근지구 소행성 가이드](/ko/blog/geunjigu-sohaengseong-tteut)는 접근 날짜와 거리를 읽는 데 도움이 돼요. 예시 데이터가 보이면 예시로 읽어요.
 
-제품 설명은 2026년 12월 21일 공개 iOS 1.5.9와 현재 Google Play 설명을 대조했어요. 설치된 Android 앱 버전은 확인하지 않았어요.
+제품 설명은 2026년 12월 25일 공개 iOS 1.5.10과 현재 Google Play 설명을 대조했습니다. 설치된 Android 버전은 확인하지 않았습니다.
 
 ## 어른을 위한 자료
 

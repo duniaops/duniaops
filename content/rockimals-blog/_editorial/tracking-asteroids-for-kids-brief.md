@@ -35,3 +35,7 @@ Gövdeye aynı dilde başlangıç rehberi ve yakın asteroit rehberi bağlantıs
 Yeni 1200×630 JPEG. Üç krem panelde teleskop, aynı yıldız desenini taşıyan iki küçük görüntü karesi ve yeni ölçüm noktalarını simgeleyen noktalı iz. Lacivert ve altın kâğıt dokusu mevcut kapak serisiyle uyumlu. Her panelde tek kelimelik yerel HTML etiketi için alt alan açık. Kapak sembolleri örnek gözlem fikrini gösterir. Gerçek astronomi fotoğrafı, uygulama ekranı veya ölçekli yörünge içermez.
 
 EN, TR, JA, KO, zh-Hans, FR, DE ve ES için yerel başlık, açıklama, slug, alt metin ve kapak üzerinde üç yerel etiket. Sekiz özel önizleme, 320/390/430 CSS piksel telefon kontrolü, dil geçişi, kaynaklar, mağaza bağlantıları ve tam `npm test`. Hazırlık sırasında üretim seçimi 15 konu ve 120 makale olmalı. 28 Aralık 10.00 simülasyonunda yalnızca bellekte sekiz yeni sayfa açılır. Bağımsız dil editörü ve fiziksel cihaz kontrolü varsa ayrı kaydedilir.
+
+## 25 Aralık ürün incelemesi
+
+[iOS 1.5.10 ürün kaydı](product-reference-2026-12-25.json) ve [bakım incelemesi](product-access-maintenance-2026-12-25.md) yeni erişim koşullarını kaydeder. Bağlantılı rehberler ve sekiz taslağın ürün sürümü bilgisi güncellendi. Önceki 1.5.9 incelemesi tarihsel hazırlık kaydıdır. Konu 21’in hedefi 28 Aralık koşullu yayın ve kaynakları taslak olarak kalır.

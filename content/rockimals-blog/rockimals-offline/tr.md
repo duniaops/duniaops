@@ -6,7 +6,7 @@ title: "Rockimals İnternetsiz Çalışır mı? Yolculuk Öncesi Hazırlık"
 description: "Rockimals'ta çevrimdışı örnek Radar ziyaretçilerini ve kayıtlı hikâyeleri kullanın. Yola çıkmadan neyi indireceğinizi ve neyin internet gerektirdiğini öğrenin."
 category: "discover-game"
 published: "2026-11-13T13:19:03Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-offline/cover.jpg"
 imageAlt: "Rockimals karakterleri tilki Barney ve balina Enoli’den esinlenen, hikâye kitabı çevresinde hazırlanmış editoryal çizim; uygulama ekranı değildir"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Yolculuktan önce Rockimals'ı keşfet"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **Evet, Rockimals'ın bazı bölümlerini internetsiz kullanabilirsiniz.** Radar için örnek ziyaretçiler ve her kahramanın ilk hikâye bölümü uygulamada bulunur. Cihazınıza önceden indirilmiş bölümleri de erişim hakkınız sürdüğü sürece çevrimdışı okuyabilirsiniz. Örnek gökyüzü **bugünün canlı asteroit verisi değildir**.
@@ -50,7 +50,7 @@ Rockimals bağlantı varken güncel ziyaretçiler için gerçek Dünya'ya yakın
 
 *Bu örnek gökyüzü bir çizimdir; bugünün gerçek ziyaretçilerini göstermez.*
 
-Erişim ve ses bilgisi 11 Aralık 2026’da, 8 Aralık’ta yayımlanan herkese açık iOS 1.5.9 ve güncel Google Play açıklamasıyla kontrol edildi. Kurulu Android sürümü bağımsız doğrulanmadı; uygulamanızdaki ve mağazanızdaki teklifi kontrol edin. Önceki ekran akışı incelemeleri tarihsel kayıttır; yeni fiziksel cihaz testi değildir.
+Erişim ve ses bilgisi 25 Aralık 2026’da, 22 Aralık’ta yayımlanan herkese açık iOS 1.5.10 ve güncel Google Play açıklamasıyla kontrol edildi. Kurulu Android sürümü doğrulanmadı. Ekran görüntüleri ve önceki kullanım incelemeleri önceki sürümlere aittir.
 
 ## Kaynaklar
 

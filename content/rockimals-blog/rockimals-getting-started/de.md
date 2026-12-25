@@ -6,7 +6,7 @@ title: "So spielst du Rockimals: Triff deinen ersten Weltraumbesucher"
 description: "Öffne den Radar, triff ein echtes erdnahes Objekt, sieh dir seine Daten an und beginne deine erste Geschichte in Rockimals."
 category: "discover-game"
 published: "2026-09-22T19:39:00Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-getting-started/cover.jpg"
 imageAlt: "Niko und Enoli kreisen in einer Rockimals-Weltraumszene um schlichte Radar-Ringe"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Rockimals kostenlos im App Store laden"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 Rockimals beginnt auf dem **Radar**. Tippe auf einen der Besucher rund um die Erde, lies seine Infokarte und öffne anschließend die verfügbare Geschichte. Dieser kurze Weg zeigt die Grundidee der App: Echte Daten zu erdnahen Objekten werden zu einer freundlichen Tierbegegnung. Die Figur und ihre Geschichte bleiben dabei fantasievolle Fiktion.
@@ -45,9 +45,9 @@ Stelle vor dem nächsten Schritt nur eine Frage: „Ist dieser Besucher kleiner,
 
 Wenn ein neues Kapitel verfügbar ist, öffne vom Besucher aus die Bilderbuchgeschichte. In Rockimals gibt es acht wiederkehrende Helden, jeweils mit einem Abenteuer in fünf Kapiteln. Ein freigeschaltetes Kapitel bleibt in der **Geschichtenbibliothek**, damit du es später erneut lesen kannst.
 
-Radar, Tierwissen und das Folgen von Tieren sind kostenlos. Öffne bis zu drei Kapitel kostenlos und lies sie jederzeit erneut. Ab deinem ersten Spiel kannst du drei Tage kostenlos spielen.
+Radar, Tierwissen und das Folgen von Tieren sind kostenlos. Wähle ein Geschichtenkapitel kostenlos aus und lies es jederzeit erneut. Bereits freigeschaltete Kapitel bleiben verfügbar. Die Spiele des Startkatalogs sind ab dem ersten Spielen drei Tage kostenlos.
 
-Das monatliche oder jährliche Plus-Abo umfasst während der Laufzeit die ersten 40 Kapitel, die verfügbaren Hörfassungen, die Spiele und Entdeckungsmissionen des Startkatalogs sowie Extras für das Logbuch. Mit einem einmaligen Kauf erhältst du Vollzugang zu allen aktuellen und künftigen Rockimals-Inhalte, auch auf separat verkaufte Pakete ab ihrer Veröffentlichung. In jedem Tarif entdeckst du das nächste Kapitel, wenn du das aktuelle beendet hast und das Tier an einem späteren Tag auf dem Radar wiedertriffst.
+Das monatliche oder jährliche Plus-Abo umfasst während der Laufzeit die ersten 40 Kapitel, die verfügbaren Hörfassungen, die Spiele und Entdeckungsmissionen des Startkatalogs sowie Extras für das Logbuch. Mit einem einmaligen Kauf erhältst du Vollzugang zu allen aktuellen und künftigen Rockimals-Inhalten, einschließlich separat verkaufter Pakete ab ihrer Veröffentlichung. In jedem Tarif entdeckst du das nächste Kapitel, wenn du das aktuelle beendet hast und das Tier an einem späteren Tag auf dem Radar wiedertriffst. Im Picknick kannst du Barneys Abenteuer kostenlos wiederholen. Für den Kauf des vollständigen Picknick-Spiels brauchst du ein aktives monatliches oder jährliches Plus-Abo und eine zusätzliche Einmalzahlung. Nach dem Kauf kannst du auch nach Ablauf von Plus weiterspielen. Vollzugang enthält Picknick.
 
 Pro Installation kannst du eines der kostenlos geöffneten Kapitel in den verfügbaren Sprachen anhören. Geschichten gibt es in acht Textsprachen. Die Erzählungen sind auf Deutsch, Englisch, Türkisch, Französisch, Spanisch und Japanisch verfügbar. Für Koreanisch und vereinfachtes Chinesisch gibt es eine englische Höroption, aber keine Erzählung in der jeweiligen Sprache. Lade die Audiodateien vor dem Offline-Hören herunter. Das ist ein ausgewähltes kostenloses Kapitel über alle Hörsprachen hinweg, kein zusätzliches Kapitel pro Sprache.
 
@@ -55,7 +55,7 @@ Wenn derselbe Held wieder auftaucht, zeigt die Geschichtenbibliothek, welche Kap
 
 ## 4. Wähle einen kleinen nächsten Schritt
 
-Kostenloses Spielen gilt drei Tage ab deinem ersten Spiel. Es sind keine täglich neuen drei Minuten und es entsteht nicht automatisch ein kostenpflichtiges Abo. Danach brauchst du den passenden kostenpflichtigen Spielzugang.
+Die Spiele des Startkatalogs sind ab dem ersten Spielen drei Tage kostenlos. Danach erhältst du mit Plus oder Vollzugang Zugriff auf diese Spiele. Für Picknick gelten eigene Zugangsbedingungen.
 
 Versuche diesen Vergleich:
 
@@ -76,7 +76,7 @@ Rockimals nutzt NASA/JPL-Daten zu erdnahen Objekten, ist aber eine unabhängige 
 
 ## Wenn dein Bildschirm anders aussieht
 
-Zugang und Hörfassungen wurden am 11. Dezember 2026 mit dem öffentlichen iOS 1.5.9 vom 8. Dezember und der aktuellen Google-Play-Beschreibung verglichen. Die installierte Android-Version wurde nicht unabhängig festgestellt; prüfe deine App und dein Store-Angebot. Frühere Ablaufprüfungen bleiben historische Aufzeichnungen, kein neuer Test an einem echten Gerät.
+Zugang und Hörfassungen wurden am 25. Dezember 2026 mit dem öffentlichen iOS 1.5.10 vom 22. Dezember und der aktuellen Google-Play-Beschreibung verglichen. Die installierte Android-Version wurde nicht verifiziert. Bildschirmbilder und frühere Ablaufprüfungen beziehen sich auf ältere Versionen.
 
 Die ersten Abenteuer unserer acht Weltraumfreunde sind jetzt animiert! Du kannst jedes erste Kapitel, das du anhören kannst, auch ansehen oder selbst umblättern. Gespeicherte Bilder oder Hörfassungen bedeuten nicht, dass die Animation des ersten Kapitels offline läuft. Prüfe Kapitel und Wiedergabemodus vor der Reise auf deinem Gerät.
 

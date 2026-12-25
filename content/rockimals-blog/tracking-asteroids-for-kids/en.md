@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "Explore Rockimals on the App Store"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 An asteroid can look like a pinprick of light in a telescope image. To find a possible asteroid, astronomers compare pictures of the **same patch of sky** taken at different times. A dot that changes position against the star pattern gives them something to check.
@@ -52,7 +52,7 @@ Rockimals pairs selected real asteroid information with fictional animal visitor
 
 The [getting-started guide](/blog/how-to-play-rockimals) explains how this works. The [near-Earth asteroid guide](/blog/what-does-near-earth-asteroid-mean) helps you read a date and distance once an encounter has been calculated. If the app shows sample data, read it as an example.
 
-Product wording reviewed on 21 December 2026 against public iOS 1.5.9 and the current Google Play listing. The installed Android version has not been verified.
+Product wording reviewed on 25 December 2026 against public iOS 1.5.10 and the current Google Play listing. The installed Android version is unverified.
 
 ## Sources for grown-ups
 

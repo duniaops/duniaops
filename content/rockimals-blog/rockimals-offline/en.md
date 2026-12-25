@@ -6,7 +6,7 @@ title: "Does Rockimals Work Offline? Prepare Stories Before a Trip"
 description: "Use Rockimals without internet for sample Radar visitors and available saved stories. See what to download before a trip and what needs a connection."
 category: "discover-game"
 published: "2026-11-13T13:19:03Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-offline/cover.jpg"
 imageAlt: "An editorial illustration inspired by Rockimals characters Barney the fox and Enoli the whale around a storybook; not an app screen"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "Explore Rockimals before your trip"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **Yes, you can use parts of Rockimals without internet.** The app has sample visitors for Radar and each hero's first story chapter. Chapters already downloaded on your device can also be read offline when you have access to them. An offline sample sky is **not today's live asteroid data**.
@@ -50,7 +50,7 @@ Rockimals uses real near-Earth object data when it can load current visitors. It
 
 *The sample sky is an illustration. It does not show today’s live visitors.*
 
-Access and narration checked on 11 December 2026 against public iOS 1.5.9 (released 8 December) and the current Google Play description. The installed Android version was not independently established; check your app and store offer. Earlier screen-flow reviews are historical, not a new physical-device test.
+Access and narration reviewed on 25 December 2026 against public iOS 1.5.10, released 22 December, and the current Google Play description. The installed Android version is unverified. Screen captures and earlier walkthrough reviews come from previous versions.
 
 ## Sources
 

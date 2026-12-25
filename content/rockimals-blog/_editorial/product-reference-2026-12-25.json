@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-25",
+  "scope": "Public product access and narration, with read-only committed app strings used for localized names.",
+  "ios": {
+    "version": "1.5.10",
+    "releasedAt": "2026-12-22T18:48:05Z",
+    "lookup": "https://itunes.apple.com/lookup?id=6792505608&country=gb",
+    "listing": "https://apps.apple.com/gb/app/rockimals-kids-space-stories/id6792505608?l=en-GB"
+  },
+  "android": {
+    "listing": "https://play.google.com/store/apps/details?id=com.duniaops.rockimals&hl=en_GB&gl=GB",
+    "publicDescription": "Current Play text also describes one selected free story chapter and the separate Picnic access model.",
+    "installedVersion": null
+  },
+  "free": {
+    "readingChaptersTotal": 1,
+    "freeReplay": true,
+    "preservePreviouslyEarnedChapters": true,
+    "originalGamesDaysFromFirstPlay": 3,
+    "narratedChapter": "One of the chosen free chapters per installation, shared across narration languages, not an extra chapter per language."
+  },
+  "picnic": {
+    "free": "Barney’s Picnic adventure can be played free repeatedly.",
+    "purchase": "The full Picnic game requires active monthly or annual Plus at purchase and a separate one-time payment.",
+    "afterPlus": "The purchased game remains playable after Plus ends.",
+    "fullAccess": "Included in Full Access.",
+    "gameNames": {
+      "en": "Picnic",
+      "tr": "Piknik",
+      "ja": "ピクニック",
+      "ko": "소풍",
+      "zh-Hans": "野餐",
+      "fr": "Pique-nique",
+      "de": "Picknick",
+      "es": "Picnic"
+    }
+  },
+  "plans": {
+    "plus": "Monthly or annual, auto-renewing; original 40 chapters, available narration, launch games/Discovery missions and journal extras while active. Do not promise all future paid packs.",
+    "fullAccess": "One-time purchase, all current and future Rockimals content including separately sold packs as released; no subscription renewal.",
+    "progression": "Complete the current chapter and meet the same animal on Radar on a later eligible day; purchases do not skip progression.",
+    "prices": "Use the actual store; no fixed regional price or introductory trial promise."
+  },
+  "narration": {
+    "native": [
+      "en",
+      "tr",
+      "de",
+      "fr",
+      "es",
+      "ja"
+    ],
+    "englishListeningOption": [
+      "ko",
+      "zh-Hans"
+    ],
+    "offline": "Download narration while connected; valid access is still needed."
+  },
+  "animation": "Eligible first chapters can be watched as animations or read by turning pages. Do not imply all chapters are animated or offline movie playback is guaranteed.",
+  "privacy": "App Store developer disclosure includes linked diagnostics; not an independent Apple audit.",
+  "localization": {
+    "sourceAppCommit": "62dae9f",
+    "sourcePath": "lib/l10n/app_*.arb, read-only committed files",
+    "fullAccessNames": {
+      "en": "Full Access",
+      "tr": "Tam Erişim",
+      "ja": "フルアクセス",
+      "ko": "전체 이용권",
+      "zh-Hans": "完整使用权",
+      "fr": "Accès intégral",
+      "de": "Vollzugang",
+      "es": "Acceso completo"
+    }
+  },
+  "historicalRecord": "The 11 December 1.5.9 reference and earlier records are historical snapshots. This reference records the 25 December public listing review."
+}

@@ -19,7 +19,7 @@ cta:
   id: "app-store"
   label: "App StoreでRockimalsを見る"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 望遠鏡の画像に、小惑星が小さな光の点として写ることがあります。天文学者は**空の同じ場所**を時間を変えて撮り、画像を見比べます。背景の星の並びに対して位置が変わる点が、調べる手がかりです。
@@ -52,7 +52,7 @@ Rockimalsでは、実際の小惑星の情報の一部が、架空の動物の�
 
 [はじめてのガイド](/ja/blog/rockimals-no-asobikata)で遊び方を確認できます。[地球近傍小惑星のガイド](/ja/blog/chikyuu-kinbou-shouwakusei-imi)には、接近の日付と距離の読み方があります。サンプルデータが表示されたら、例として読みましょう。
 
-製品説明は2026年12月21日に公開iOS版1.5.9と現在のGoogle Playの説明で確認しました。インストール済みのAndroid版のバージョンは確認していません。
+製品説明は2026年12月25日に公開iOS版1.5.10と現在のGoogle Playの説明で確認しました。インストール済みAndroid版のバージョンは確認していません。
 
 ## 大人のための資料
 

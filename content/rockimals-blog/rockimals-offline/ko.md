@@ -6,7 +6,7 @@ title: "Rockimals는 인터넷 없이도 되나요? 여행 전 준비하기"
 description: "오프라인에서 볼 수 있는 샘플 방문자와 저장한 이야기, 여행 전에 내려받아야 할 편과 낭독을 알아보세요."
 category: "discover-game"
 published: "2026-11-13T13:19:03Z"
-updated: "2026-12-11T10:15:10Z"
+updated: "2026-12-25T11:51:22Z"
 draft: false
 image: "/assets/rockimals-blog/rockimals-offline/cover.jpg"
 imageAlt: "그림책을 둘러싼 Rockimals의 여우 Barney와 고래 Enoli에서 영감을 받은 편집용 그림으로, 앱 화면이 아닙니다"
@@ -18,7 +18,7 @@ cta:
   id: "app-store"
   label: "여행 전에 Rockimals 살펴보기"
 productGuide: true
-reviewedAppVersion: "1.5.9"
+reviewedAppVersion: "1.5.10"
 ---
 
 **네, Rockimals의 일부는 인터넷 없이도 사용할 수 있습니다.** 레이더에는 샘플 방문자가 있고, 각 주인공의 첫 번째 이야기는 앱에 포함되어 있습니다. 기기에 이미 내려받은 편도 이용 권한이 있으면 오프라인에서 읽을 수 있습니다. 샘플 하늘은 **오늘의 실제 소행성 정보가 아닙니다**.
@@ -50,7 +50,7 @@ reviewedAppVersion: "1.5.9"
 
 *이 예시 하늘은 그림이며 오늘의 실제 방문자를 보여 주지 않습니다.*
 
-이용 권한과 음성 정보는 2026년 12월 11일, 12월 8일 공개된 iOS 1.5.9와 현재 Google Play 설명으로 확인했습니다. 설치된 Android 버전은 별도로 검증하지 않았습니다. 실제 앱과 스토어의 조건을 확인하세요. 이전 화면 흐름 검토는 과거 기록이며 새로운 실물 기기 테스트가 아닙니다.
+이용 권한과 음성 정보는 2026년 12월 25일, 12월 22일 공개된 iOS 1.5.10과 현재 Google Play 설명으로 확인했습니다. 설치된 Android 버전은 확인하지 않았습니다. 화면 이미지와 이전 사용 흐름 검토는 이전 버전을 기준으로 합니다.
 
 ## 출처
 
