@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** 24 December. Rescue cost article indexed; Lumo28 GSC 28/28 and Rescue14 GSC/GA4 14/14 DONE. No new supported-service submission in the checked private scope. Next regular evidence session 28 December; later fixed cohorts unchanged.
+**Status:** 28 December. Week3 evidence captured: cost article22–26 December8 impressions/0clicks; service60/0. Both exact-host page-path GA4 reports show0sessions in that five-date diagnostic. No new supported-service submission; HOLD source changes. Next Launch7 read31 December.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** original `003-organic-client-acquisition-90-day-program.md`; approved current `020-rescue-acquisition-follow-up-proposal.md`.
@@ -1882,3 +1882,37 @@ These are captured consented-report observations, not proof nobody visited. Even
 Lumo28 and Rescue14 source coverage are **DONE**, as is the cost article's stored indexing follow-through. Remove their missing-date retries, including the conditional 28 December Rescue14 retry. The regular **28 December** evidence slot remains active. One investigation continues: relevant exposure and visits to the existing Rescue offer. **HOLD source/content changes**: indexed eligibility and zero captured page visits do not diagnose an offer, title or form defect. The article has no search impressions in this historical window, which precedes its recorded 21 December 11:07 crawl until the final day; it is not a settled post-index outcome. Company distribution evidence remains the dated 18 December read; new personal posting, buyer attribution and earned authority are **NOT VERIFIED**. No post was sent or reclassified from prepared copy.
 
 Next fixed reads: Launch7 24–30 December on **31 December**, retry 4 January; Excel28 2–29 December on **4 January**, retry 8 January; Rescue28 8 December–4 January and Launch14 24 December–6 January on **8 January**, retry 11 January. Codex executes; Ibrahim remains programme owner. First30 business review **14 January** for 14 December–12 January remains open. No quota article or deployment was initiated.
+
+## 28 December 2026 — Week3 evidence/preparation
+
+The scheduler supplied09:05:29 GMT; execution clock first read10:21:40 GMT. Fresh account capture continued later the same day, with final GA4 scoped results timestamped17:58:47 and17:59:10 GMT. This is not a claim that the09:05 trigger was a completed account read. Source capture spans those bounds; individual GSC actions have no separate saved wall-clock timestamp.
+
+### New bounded post-index diagnostic, not a replacement cohort
+
+GSC domain property `sc-domain:duniaops.com`, Web(text), Daily. Initial three-month chart27 September–26 December establishes source-complete **26 December**, report freshness3h; subsequent exact-page views3–3.5h. Intended=actual **22–26 December, five full dates**, all devices/countries unless UK stated, no query filter. This is a new exploratory range after the cost article's recorded21 December crawl, separate from closed Rescue7/14 and future Rescue28.
+
+| Exact www canonical path | Dates | Impressions / clicks / CTR / position | Coverage |
+|---|---|---|---|
+| `/services/software-project-rescue` |22–26 December |60 /0 /0% /45.7 |5/5 |
+| Same service, country United Kingdom |22–26 December |46 /0 /0% /51.4 |5/5 |
+| `/blog/software-project-rescue-assessment-cost-uk` |22–26 December |8 /0 /0% /47 |5/5 |
+
+Service daily impressions22→26 December:13,11,10,12,14. UK12,7,8,9,10. Article0,1,2,2,3. Each Days footer5/5. The article is now receiving search impressions after its dated indexing confirmation; eight impressions/zero clicks do not diagnose CTR, ranking or qualified impact. No new stored URL Inspection, Google live test or indexing request. A Queries-tab click timed out without changing the selected Days report; query distribution was not captured. One article navigation timed out initially and subsequently loaded its actual five-date result; no partial loading view was counted as evidence.
+
+### Independent GA4 bounded diagnostic
+
+Property387604047 `DuniaOps - GA4`, All Users, Daily,100% available report data, exact custom **22–26 December** verified. Calendar prior-complete day is27 December independently of GSC26 December; this capture verifies only the selected five dates, not a fresh complete27 December daily dataset. Unfiltered property context3sessions/2engaged/31events/0all-key-events: Direct1session/1engaged/5events; Organic Search1/0/4; Organic Social1/1/22. These are property/product totals, not corporate-page or buyer evidence.
+
+Temporary exact hostname `www.duniaops.com` AND Page path and screen class regex `^/blog/software-project-rescue-assessment-cost-uk/?$`, then separately `^/services/software-project-rescue/?$`: both loaded reports show0sessions/0engaged/0events/0all-key-events. Final scoped results verified after loading completed; initial stale property totals and loading zeros were excluded. No account setting changed. Landing/session-source detail was not captured in this bounded read. Consent and event/report scope limit interpretation; no downstream attribution, qualified conversion rate or safe QA exclusion is established.
+
+### Private reconciliation and bounded public audit
+
+Fresh read-only Netlify retained-submission read and bounded private Sheet Lead Ledger A4:K50 / Overview A1:E15 succeeded on28 December. Ten retained submissions; latest8 December11:47:04.188Z, unchanged in count and latest date from24 December. The retained set continues to be eight known initiated tests, the owner-declined closed out-of-scope case and the8 December non-buyer solicitation. Zero new supported-service submissions and zero verified qualified organic in the checked scope. The Sheet's stale unresolved/insufficient_evidence label does not reopen the owner-closed case. Separate owner-reported cost interest retains unverified source/qualification. No private write, identifier or message copied to Git.
+
+At17:59:49 GMT public GET audit: service, cost article and launch article HTTP200/exact self-canonical/no meta noindex/in54-URL sitemap. Four GETs including sitemap; no robots fetch, production form, browser/manual/full-suite certification or deployment. The `.playwright-cli/` untracked directory appeared concurrently and is outside this task.
+
+### Decision and Week3 plan
+
+**HOLD** source/content candidate. The first eight post-index article impressions establish initial exposure, not demand volume or CTR/offer/form failure. No captured exact-path sessions support a downstream conversion conclusion. One active investigation remains relevant exposure and visits to the existing Rescue offer. No new distribution account read was made;18 December company-post metrics remain historical, personal posting and buyer attribution NOT VERIFIED. Prepared clean-link copy remains available; no duplicate copy or message sent.
+
+Monday28 December evidence/preparation DONE. Tuesday29 December Excel28 intended range ends; Wednesday30 December Launch7 ends, neither is complete early. Thursday31 December Codex reads original Launch7 **24–30 December**, retry4 January if delayed, and reviews the current bottleneck. Friday1 January no extra session. Excel28 **2–29 December** reads4 January/retry8 January; Rescue28 **8 December–4 January** and Launch14 **24 December–6 January** read8 January/retry11 January. Ibrahim remains programme owner; Codex executes routine checks. No new approvals needed for these reads. First30-day review14 January retains14 December–12 January and independent lag limits. Original programme and closed cohorts stay closed.
