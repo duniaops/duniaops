@@ -1,0 +1,7 @@
+# Konu 22 kapak üretimi
+
+Yöntem: yerleşik `image_gen`; yeni özgün görsel. Kullanım: bilim yazısı kapağı. Yerel etiketler HTML’de eklenir.
+
+## Prompt
+
+A premium tactile layered paper-cut illustration for a children's astronomy article explaining why a list of asteroid encounters can change. Wide landscape composition, aspect ratio 1200:630. Deep midnight navy and dark teal paper background with a few small golden stars. Exactly three evenly sized warm ivory rounded portrait cards side by side, generous outer margins and clear gaps. The cards fill roughly 14% to 88% of the height. LEFT card: two overlapping toy-like calendar sheets, teal top binding and simple gold circular day markers, no numerals and no writing. CENTER card: a teal and golden optical telescope on a tripod with three small golden observation dots overhead. RIGHT card: a small stack of cream and teal paper sheets, front sheet has a simple gold star and two short teal lines as abstract data marks, no lettering. Friendly chunky craft forms, crisp cut-paper edges, fine paper grain, shallow soft shadows, polished children's picture-book quality. Keep every symbol in the upper 65 percent of its card; leave the bottom 30 percent clean and blank for localized website sticker labels. These are symbolic editorial objects, never app screenshots, real sky charts or forecasts. No people, animals, brand marks, text, letters, numerals, watermarks, arrows toward Earth, collision imagery or danger symbols. Opaque background.

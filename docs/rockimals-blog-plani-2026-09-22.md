@@ -202,6 +202,16 @@ Konu 19 bugün sekiz dilde yayımlandı; [yayın kaydı](../content/rockimals-bl
 
 [Konu 21 brief’i](../content/rockimals-blog/_editorial/tracking-asteroids-for-kids-brief.md) yazımdan önce kaydedildi. Sekiz yazı taslak kalır. 25 Aralık Cuma hazırlık ve 28 Aralık Pazartesi koşullu yayın kontrolleri mevcut runbook’a bağlıdır.
 
+### 29 Aralık 2026 — 4 Ocak 2027 için devam kararı
+
+[Konu 21 yayın kaydı](../content/rockimals-blog/_editorial/tracking-asteroids-for-kids-publication-2026-12-29.md), 28 Aralık’ta durdurulan koşunun kullanıcı talimatıyla 29 Aralık’ta tamamlandığını kaydeder. Kullanıcının 4 Ocak hazırlık isteğiyle sıradaki konu **22 — Bugünün asteroit listesi neden yarın değişir?** seçildi. Gözlem ve takip rehberinden sonra tarih aralığı, yeni ölçümle güncellenen tahmin ve örnek veri ayrımını üç kâğıt kartla anlatır. Seçim editoryal devamdır; havuz ID’sinin otomatik sıralanması veya doğrulanmış başlığa özel arama talebi değildir.
+
+| Sonraki pencere | Konu | Hazırlık kapsamı | Gerekçe |
+| --- | --- | --- | --- |
+| 4 Ocak 2027 Pazartesi 10.00 Europe/London, koşullu | 22 — Bugünün asteroit listesi neden yarın değişir? | Brief, özgün kapak, sekiz taslak ve dil/telefon incelemesi | Değişen tarih penceresini güncellenen yörünge tahmininden ayıran bağımsız okuma etkinliği |
+
+[Konu 22 brief’i](../content/rockimals-blog/_editorial/why-asteroid-lists-change-brief.md) yazımdan önce kaydedildi. Sekiz yazı taslak kalır. 1 Ocak Cuma hazırlık ve 4 Ocak Pazartesi koşullu yayın kapıları mevcut runbook’a bağlıdır. Kullanıcı hazırlık sonrasında 29 Aralık’ta konu 22 ve kitaplık düzenlemelerinin commit/push teslimini onayladı. Ayrı commit’lerde `[skip netlify]` kullanılır; şimdi deploy yapılmaz ve konu 22’nin yayın alanları açılmaz.
+
 ## 6. Sekiz dilde yayın düzeni
 
 Ortak kaynak brief'i İngilizce hazırlanabilir; yayımlanan sekiz dil sürümü aynı konuyu yerel okurun kullandığı kelimelerle anlatmalı. Her dil için H1, açıklama, görsel alt metni, CTA ve ilgili yazılar yerelleştirilmeli. Özel karakter adları ve oyun isimleri uygulamanın o dildeki kaynaklarıyla eşleşmeli.

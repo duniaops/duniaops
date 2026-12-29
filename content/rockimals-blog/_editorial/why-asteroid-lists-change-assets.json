@@ -1,0 +1,193 @@
+{
+  "topicId": "22",
+  "translationKey": "why-asteroid-lists-change",
+  "reviewDate": "2026-12-29",
+  "target": "2027-01-04T10:00:00Z",
+  "status": "draft-preparation-only",
+  "brief": "content/rockimals-blog/_editorial/why-asteroid-lists-change-brief.md",
+  "sources": [
+    {
+      "url": "https://ssd-api.jpl.nasa.gov/doc/cad.html",
+      "claim": "Date and distance filters select encounters; CAD uses TDB, not a universal local clock."
+    },
+    {
+      "url": "https://cneos.jpl.nasa.gov/ca/neo_ca_info.html",
+      "claim": "Updated observations and orbit solutions can alter encounter estimates."
+    },
+    {
+      "url": "https://cneos.jpl.nasa.gov/orbits/intro.html",
+      "claim": "Orbit solutions use astrometric observation sets."
+    },
+    {
+      "url": "https://neo.ssa.esa.int/objects/help",
+      "claim": "Read the service-specific field and time definitions."
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=6792505608&country=gb",
+      "claim": "Public iOS 1.5.11, released 27 December; live asteroid data and parent-gated links checked 29 December."
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.duniaops.rockimals&hl=en_GB&gl=GB",
+      "claim": "Current description checked; installed Android version unverified."
+    }
+  ],
+  "output": {
+    "path": "assets/rockimals-blog/why-asteroid-lists-change/cover.jpg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 292912,
+    "sha256": "7e6b25d2ed1ee59c8e58ccb096a18fbd11e6b6d3c08095d5bdeb4d85f0f90c14"
+  },
+  "generation": {
+    "mode": "built-in image_gen",
+    "intent": "original illustration from a text prompt",
+    "originalResultPath": "/Users/uylas/.codex/generated_images/01a1e3f9-99de-7cf3-adbe-76a9960209b0/exec-80e2f592-2929-482f-9f94-772aa9f1e1d9.png",
+    "originalResultSha256": "5ff2ea4fe7a6bfce0f945c62da44a64568dd2e5727b608445a097ba1f2edee1e",
+    "promptRecord": "content/rockimals-blog/_editorial/why-asteroid-lists-change-cover-prompt.md",
+    "export": "sips JPEG quality 92, 1200×630"
+  },
+  "visualMeaning": "Calendar sheets, observation telescope and stored information sheets; symbolic editorial objects, not product UI or a real forecast.",
+  "articles": [
+    {
+      "locale": "en",
+      "path": "content/rockimals-blog/why-asteroid-lists-change/en.md",
+      "sha256": "bf1403ac8ce134ce2965f8b6297de377534fbd112ef9e11b0290d6585145f375",
+      "slug": "why-todays-asteroid-list-changes",
+      "draft": true,
+      "imageAlt": "Paper-cut calendar sheets, a teal telescope and stacked information sheets with a gold star",
+      "imageLabels": [
+        "Dates",
+        "Observe",
+        "Source"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/why-asteroid-lists-change/en.html"
+    },
+    {
+      "locale": "tr",
+      "path": "content/rockimals-blog/why-asteroid-lists-change/tr.md",
+      "sha256": "1518970cef6b0ada47427cb61dd7cb6cd36eafc2a79017acaea4be1d96015100",
+      "slug": "bugunun-asteroit-listesi-neden-degisir",
+      "draft": true,
+      "imageAlt": "Kâğıt katmanlarından takvim yaprakları, turkuaz teleskop ve altın yıldızlı üst üste bilgi sayfaları",
+      "imageLabels": [
+        "Tarih",
+        "Gözlem",
+        "Kaynak"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/why-asteroid-lists-change/tr.html"
+    },
+    {
+      "locale": "ja",
+      "path": "content/rockimals-blog/why-asteroid-lists-change/ja.md",
+      "sha256": "4169e2a04ef52975dde0a0ec092e0cd08831cac23bc474d39b6b24857dd25b74",
+      "slug": "kyou-no-shouwakusei-list-ga-kawaru-riyuu",
+      "draft": true,
+      "imageAlt": "切り絵のカレンダー、青緑色の望遠鏡、金色の星が付いた情報用紙の重なり",
+      "imageLabels": [
+        "日付",
+        "観測",
+        "出典"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/why-asteroid-lists-change/ja.html"
+    },
+    {
+      "locale": "ko",
+      "path": "content/rockimals-blog/why-asteroid-lists-change/ko.md",
+      "sha256": "ad88bb65e6dcc61bf8cb1af0c6d67aefe21279a9ab696519b60fd7950db23e77",
+      "slug": "oneurui-sohaengseong-mongnok-i-bakkwineun-iyu",
+      "draft": true,
+      "imageAlt": "종이 공예로 만든 달력, 청록색 망원경, 금빛 별이 붙은 정보 종이 묶음",
+      "imageLabels": [
+        "날짜",
+        "관측",
+        "출처"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/why-asteroid-lists-change/ko.html"
+    },
+    {
+      "locale": "zh-Hans",
+      "path": "content/rockimals-blog/why-asteroid-lists-change/zh-Hans.md",
+      "sha256": "2ed27e51c537c256521d95f93d3b46d61fc7ac9b8b677846d07e8d0d21ca539c",
+      "slug": "jin-tian-de-xiao-xing-xing-lie-biao-wei-he-bian-hua",
+      "draft": true,
+      "imageAlt": "剪纸风格的日历、蓝绿色望远镜，以及带金色星星的叠放资料页",
+      "imageLabels": [
+        "日期",
+        "观测",
+        "来源"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/why-asteroid-lists-change/zh-Hans.html"
+    },
+    {
+      "locale": "fr",
+      "path": "content/rockimals-blog/why-asteroid-lists-change/fr.md",
+      "sha256": "3e33739bed6c20c981efc26f205fe6cc6acc25439dabc964927010b5be34fdac",
+      "slug": "pourquoi-la-liste-des-asteroides-change",
+      "draft": true,
+      "imageAlt": "Calendriers en papier découpé, télescope turquoise et pile de fiches ornée d’une étoile dorée",
+      "imageLabels": [
+        "Dates",
+        "Observer",
+        "Source"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/why-asteroid-lists-change/fr.html"
+    },
+    {
+      "locale": "de",
+      "path": "content/rockimals-blog/why-asteroid-lists-change/de.md",
+      "sha256": "d73f1dd0d37c56000a0aa058a4351ef0455dd87f565c44cad2a116aec9aeee6a",
+      "slug": "warum-sich-die-asteroidenliste-aendert",
+      "draft": true,
+      "imageAlt": "Kalenderblätter, ein türkisfarbenes Teleskop und gestapelte Infoblätter mit goldenem Stern als Papierkunst",
+      "imageLabels": [
+        "Datum",
+        "Beobachten",
+        "Quelle"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/why-asteroid-lists-change/de.html"
+    },
+    {
+      "locale": "es",
+      "path": "content/rockimals-blog/why-asteroid-lists-change/es.md",
+      "sha256": "e0758cce6263d8dc220ccc829e02c7c8e305c887f22a4e9d545f9097a41a24f9",
+      "slug": "por-que-cambia-la-lista-de-asteroides",
+      "draft": true,
+      "imageAlt": "Calendarios de papel recortado, un telescopio turquesa y hojas de información apiladas con una estrella dorada",
+      "imageLabels": [
+        "Fechas",
+        "Observar",
+        "Fuente"
+      ],
+      "preview": "/.rockimals-blog-preview/drafts/why-asteroid-lists-change/es.html"
+    }
+  ],
+  "productReview": {
+    "ios": {
+      "version": "1.5.11",
+      "releasedAt": "2026-12-27T01:11:10Z",
+      "publicDescriptionChecks": [
+        "selected live asteroid data",
+        "parent gate"
+      ]
+    },
+    "android": {
+      "publicDescriptionChecked": true,
+      "installedVersion": null
+    },
+    "sampleDataEvidence": "Published offline guide and dated release evidence; local repository read as technical context only. Store text is not claimed to expose every internal data state.",
+    "currentRepositoryHead": "ddde46e6c28449945da9cecfd594086791e2b069",
+    "implementationFiles": [
+      "lib/data/neows_client.dart",
+      "lib/data/models/asteroid_feed.dart",
+      "lib/data/fallback_asteroids.dart",
+      "lib/features/radar/todays_visitors.dart"
+    ],
+    "runtimeUiVerified": false
+  },
+  "reviewStatus": {
+    "authorReview": "AI-assisted factual and localized-copy review",
+    "independentNativeEditor": false,
+    "physicalDeviceReview": false,
+    "criticalOpenIssues": []
+  }
+}
