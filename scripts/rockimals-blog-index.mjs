@@ -125,6 +125,17 @@ export const ROCKIMALS_INDEX_UI = Object.freeze({
 
 const CATEGORY_ORDER = ['discover-game', 'learn-space', 'family-guide', 'stories-activities'];
 
+const LIBRARY_UI = Object.freeze({
+  en: { library: 'The discovery library', title: 'Open a page. Explore the universe.', contents: 'Choose a shelf', featured: 'The newest page', open: 'Open the guide', back: 'Back to the shelves' },
+  tr: { library: 'Keşif kitaplığı', title: 'Bir sayfa aç. Uzayı keşfet.', contents: 'Bir raf seç', featured: 'Kitaplığın en yeni sayfası', open: 'Rehberi aç', back: 'Raflara dön' },
+  ja: { library: '発見の本棚', title: 'ページを開いて、宇宙を探検しよう。', contents: '本棚を選ぼう', featured: 'いちばん新しいページ', open: 'ガイドを開く', back: '本棚の一覧へ' },
+  ko: { library: '발견의 책장', title: '한 페이지를 열고 우주를 탐험해요.', contents: '책장을 골라 보세요', featured: '가장 새로운 페이지', open: '가이드 열기', back: '책장 목록으로' },
+  'zh-Hans': { library: '探索小书库', title: '翻开一页，探索宇宙。', contents: '选一个书架', featured: '书库里的新一页', open: '打开指南', back: '返回书架目录' },
+  fr: { library: 'La bibliothèque des découvertes', title: 'Ouvrez une page. Explorez l’Univers.', contents: 'Choisissez un rayon', featured: 'La page la plus récente', open: 'Ouvrir le guide', back: 'Retour aux rayons' },
+  de: { library: 'Die Entdecker-Bibliothek', title: 'Schlag eine Seite auf. Entdecke das All.', contents: 'Wähle ein Regal', featured: 'Die neueste Seite', open: 'Ratgeber aufschlagen', back: 'Zurück zu den Regalen' },
+  es: { library: 'La biblioteca de los descubrimientos', title: 'Abre una página. Explora el universo.', contents: 'Elige una estantería', featured: 'La página más reciente', open: 'Abrir la guía', back: 'Volver a las estanterías' }
+});
+
 function escapeHtml(value = '') {
   return String(value)
     .replaceAll('&', '&amp;')
@@ -143,9 +154,15 @@ function formatDate(value, locale) {
   }).format(new Date(value));
 }
 
+function renderCoverLabels(post) {
+  return post.imageLabels?.length === 3
+    ? `<span class="rkb-library-labels" aria-hidden="true">${post.imageLabels.map((label) => `<span>${escapeHtml(label)}</span>`).join('')}</span>`
+    : '';
+}
+
 function renderCard(post, ui) {
   return `<article class="rkb-index-card">
-  <a class="rkb-index-card-image" href="${escapeHtml(post.canonicalPath)}" tabindex="-1" aria-hidden="true"><img src="${escapeHtml(post.image)}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
+  <a class="rkb-index-card-image" href="${escapeHtml(post.canonicalPath)}" tabindex="-1" aria-hidden="true"><img src="${escapeHtml(post.image)}" alt="" width="1200" height="630" loading="lazy" decoding="async">${renderCoverLabels(post)}</a>
   <div class="rkb-index-card-body">
     <p class="rkb-kicker">${escapeHtml(post.categoryLabel)}</p>
     <h3><a href="${escapeHtml(post.canonicalPath)}">${escapeHtml(post.title)}</a></h3>
@@ -154,6 +171,14 @@ function renderCard(post, ui) {
     <a class="rkb-index-read" href="${escapeHtml(post.canonicalPath)}">${escapeHtml(ui.read)} <span aria-hidden="true">→</span></a>
   </div>
 </article>`;
+}
+
+function renderFeaturedBook(post, ui) {
+  if (!post) return '';
+  return `<section class="rkb-featured-book" aria-labelledby="featured-title">
+  <div class="rkb-book-picture"><span class="rkb-book-ribbon" aria-hidden="true">✦</span><div class="rkb-book-cover"><img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}" width="1200" height="630" fetchpriority="high" decoding="async">${renderCoverLabels(post)}</div><span class="rkb-book-category">${escapeHtml(post.categoryLabel)}</span></div>
+  <div class="rkb-book-page"><p class="rkb-kicker">${escapeHtml(ui.featured)}</p><h2 id="featured-title"><a href="${escapeHtml(post.canonicalPath)}">${escapeHtml(post.title)}</a></h2><p>${escapeHtml(post.description)}</p><a class="rkb-book-open" href="${escapeHtml(post.canonicalPath)}">${escapeHtml(ui.open)} <span aria-hidden="true">↗</span></a></div>
+</section>`;
 }
 
 function renderListings(posts, ui) {
@@ -172,8 +197,8 @@ function renderListings(posts, ui) {
   ));
 
   return `<div class="rkb-index-listings"><p class="rkb-kicker rkb-index-listings-label">${escapeHtml(ui.latest)}</p>
-<div class="rkb-index-sections">${sections.map((section) => `<section${section.posts.length === 1 ? ' class="rkb-index-section-single"' : ''} aria-labelledby="category-${section.category}">
-  <div class="rkb-index-section-heading"><h2 id="category-${section.category}">${escapeHtml(ROCKIMALS_BLOG_CATEGORIES[section.category][posts[0].locale])}</h2></div>
+<div class="rkb-index-sections">${sections.map((section) => `<section aria-labelledby="category-${section.category}">
+  <div class="rkb-index-section-heading"><span class="rkb-shelf-marker" aria-hidden="true">${new Intl.NumberFormat(posts[0].locale, { minimumIntegerDigits: 2 }).format(section.order + 1)}</span><h2 id="category-${section.category}">${escapeHtml(ROCKIMALS_BLOG_CATEGORIES[section.category][posts[0].locale])}</h2><a class="rkb-shelf-back" href="#library-contents">${escapeHtml(ui.back)} <span aria-hidden="true">↑</span></a></div>
   <div class="rkb-index-grid">${section.posts.map((post) => renderCard(post, ui)).join('\n')}</div>
 </section>`).join('\n')}</div></div>`;
 }
@@ -186,10 +211,11 @@ export function renderRockimalsBlogIndex({
 }) {
   if (!ROCKIMALS_BLOG_LOCALES.includes(locale)) throw new Error(`Unsupported Rockimals blog locale: ${locale}.`);
   if (!manifest || !Array.isArray(manifest.posts)) throw new TypeError('A Rockimals publication manifest is required.');
-  const ui = ROCKIMALS_INDEX_UI[locale];
+  const ui = { ...ROCKIMALS_INDEX_UI[locale], ...LIBRARY_UI[locale] };
   const posts = manifest.posts.filter((post) => post.locale === locale);
-  const categoryItems = CATEGORY_ORDER.map((category) => (
-    `<li>${escapeHtml(ROCKIMALS_BLOG_CATEGORIES[category][locale])}</li>`
+  const newest = [...posts].sort((a, b) => b.published.localeCompare(a.published) || a.translationKey.localeCompare(b.translationKey))[0];
+  const categoryItems = CATEGORY_ORDER.filter((category) => posts.some((post) => post.category === category)).map((category) => (
+    `<li><a href="#category-${category}"><span>${escapeHtml(ROCKIMALS_BLOG_CATEGORIES[category][locale])}</span><span class="rkb-shelf-count" aria-hidden="true">${new Intl.NumberFormat(locale).format(posts.filter((post) => post.category === category).length)}</span></a></li>`
   )).join('');
   const documentTitle = `${ui.eyebrow} · Rockimals`;
   const seo = preview ? '' : `${renderRockimalsSeo({
@@ -218,21 +244,23 @@ ${preview ? '<meta name="robots" content="noindex,nofollow">\n' : seo}<meta name
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+JP:wght@400;600;700&amp;family=Noto+Sans+KR:wght@400;600;700&amp;family=Noto+Sans+SC:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/rockimals-blog.css?v=20261026-card-heights">
+<link rel="stylesheet" href="/css/rockimals-blog.css?v=20261229-discovery-library">
 </head>
 <body class="rkb-page rkb-index-page">
 <a class="rkb-skip" href="#blog-content">${escapeHtml(ui.skip)}</a>
 <header class="rkb-header"><div class="rkb-wrap rkb-nav">
-  <a class="rkb-brand" href="${rockimalsProductPath(locale)}"><img src="/assets/products/rockimals-icon.png?v=20260919" alt="" width="42" height="42"><span>Rockimals</span></a>
+  <a class="rkb-brand" href="${rockimalsProductPath(locale)}" aria-label="Rockimals"><img src="/assets/products/rockimals-icon.png?v=20260919" alt="" width="42" height="42"><span>Rockimals</span></a>
   <div class="rkb-nav-actions"><a class="rkb-back" href="${rockimalsProductPath(locale)}">${escapeHtml(ui.product)}</a>${renderRockimalsLanguageMenu({ activeLocale: locale, paths: indexPaths, ariaLabel: ui.language })}</div>
 </div></header>
 <main id="blog-content">
   <section class="rkb-index-hero"><div class="rkb-stars" aria-hidden="true"></div><div class="rkb-wrap rkb-index-hero-inner">
-    <p class="rkb-kicker">${escapeHtml(ui.eyebrow)}</p>
+    <p class="rkb-kicker"><span aria-hidden="true">✦</span> ${escapeHtml(ui.library)}</p>
     <h1>${escapeHtml(ui.title)}</h1>
     <p>${escapeHtml(ui.intro)}</p>
-    <div class="rkb-category-guide"><h2>${escapeHtml(ui.categories)}</h2><ul>${categoryItems}</ul></div>
+    ${posts.length ? `<a class="rkb-library-jump" href="#library-contents">${escapeHtml(ui.contents)} <span aria-hidden="true">↓</span></a>` : ''}
+    ${renderFeaturedBook(newest, ui)}
   </div></section>
+  ${posts.length ? `<div class="rkb-library-nav-wrap"><nav class="rkb-library-contents" id="library-contents" aria-label="${escapeHtml(ui.contents)}"><h2>${escapeHtml(ui.contents)}</h2><ul>${categoryItems}</ul></nav></div>` : ''}
   <div class="rkb-wrap rkb-index-content">${renderListings(posts, ui)}</div>
 </main>
 <footer class="rkb-footer"><div class="rkb-wrap"><span>© 2026 Rockimals</span><span>${escapeHtml(ui.footer)}</span></div></footer>

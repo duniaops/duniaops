@@ -41,7 +41,7 @@ test('each index renders only the publishable posts supplied for its locale', ()
   }
 });
 
-test('the latest-posts label appears once above all category columns', () => {
+test('the latest-posts label appears once above all shelves', () => {
   const manifest = { posts: [
     manifestPost('tr'),
     manifestPost('tr', {
@@ -84,16 +84,20 @@ test('latest guides put the newest category and its newest card first', () => {
   assert.ok(listings.indexOf('New asteroid guide') < listings.indexOf('Old asteroid guide'));
 });
 
-test('only one-card categories use their natural height', () => {
+test('each shelf keeps its own guides together', () => {
   const manifest = { posts: [
-    manifestPost('tr', { category: 'learn-space' }),
-    manifestPost('tr', { translationKey: 'parent-one', category: 'family-guide' }),
-    manifestPost('tr', { translationKey: 'parent-two', category: 'family-guide' })
+    manifestPost('tr', { title: 'Science guide', category: 'learn-space' }),
+    manifestPost('tr', { title: 'First family guide', translationKey: 'parent-one', category: 'family-guide' }),
+    manifestPost('tr', { title: 'Second family guide', translationKey: 'parent-two', category: 'family-guide' })
   ] };
   const html = renderRockimalsBlogIndex({ manifest, locale: 'tr' });
-
-  assert.match(html, /<section class="rkb-index-section-single" aria-labelledby="category-learn-space">/);
-  assert.match(html, /<section aria-labelledby="category-family-guide">/);
+  const science = html.match(/<section aria-labelledby="category-learn-space">([\s\S]*?)<\/section>/)[1];
+  const family = html.match(/<section aria-labelledby="category-family-guide">([\s\S]*?)<\/section>/)[1];
+  assert.match(science, /Science guide/);
+  assert.doesNotMatch(science, /family guide/);
+  assert.match(family, /First family guide/);
+  assert.match(family, /Second family guide/);
+  assert.doesNotMatch(family, /Science guide/);
 });
 
 test('empty indexes show a useful state without cards, filters, or invented links', () => {
@@ -110,6 +114,24 @@ test('index language links target the corresponding locale indexes', () => {
   assert.match(html, /href="\/blog" lang="en" hreflang="en"/);
   assert.match(html, /href="\/ja\/blog" lang="ja" hreflang="ja"/);
   assert.match(html, /href="\/tr\/blog" lang="tr" hreflang="tr" aria-current="page"/);
+});
+
+test('readers can jump from the contents to every available shelf in their language', () => {
+  for (const locale of ROCKIMALS_BLOG_LOCALES) {
+    const html = renderRockimalsBlogIndex({ manifest: { posts: [
+      manifestPost(locale, { category: 'learn-space' }),
+      manifestPost(locale, { translationKey: 'family', category: 'family-guide' })
+    ] }, locale });
+    const contents = html.match(/<nav class="rkb-library-contents"[\s\S]*?<\/nav>/)?.[0];
+    assert.ok(contents, `${locale}: a contents navigation is available`);
+    for (const category of ['learn-space', 'family-guide']) {
+      assert.ok(contents.includes(`href="#category-${category}"`));
+      assert.ok(contents.includes(ROCKIMALS_BLOG_CATEGORIES[category][locale]));
+      assert.ok(html.includes(`id="category-${category}"`));
+    }
+    assert.ok(!contents.includes('href="#category-discover-game"'));
+    assert.ok(!contents.includes('href="#category-stories-activities"'));
+  }
 });
 
 test('article language links preserve the topic and omit unavailable translations', () => {
@@ -133,19 +155,10 @@ test('the product landing source provides a localized blog navigation label for 
   assert.match(generator, /href="\$\{blogPath\}"/);
 });
 
-test('index CSS includes responsive cards and keyboard-visible native language navigation', async () => {
+test('library CSS preserves keyboard focus and an explicit reduced-motion alternative', async () => {
   const css = await readFile(new URL('../css/rockimals-blog.css', import.meta.url), 'utf8');
-  assert.match(css, /\.rkb-index-sections \{[^}]+grid-template-columns: repeat\(3/);
-  assert.match(css, /\.rkb-index-sections \{[^}]+grid-auto-rows: auto/);
-  assert.match(css, /\.rkb-index-sections \{[^}]+align-items: stretch/);
-  assert.match(css, /\.rkb-index-sections > \.rkb-index-section-single \{ align-self: start; \}/);
-  assert.match(css, /\.rkb-index-section-heading h2 \{ min-height: 2\.16em; \}/);
-  assert.match(css, /\.rkb-index-grid \{[^}]+grid-auto-rows: 1fr/);
-  assert.match(css, /\.rkb-index-card \{[^}]+flex-direction: column/);
-  assert.match(css, /@media \(max-width: 900px\) \{[\s\S]+?\.rkb-index-sections \{ grid-template-columns: repeat\(2/);
   assert.match(css, /\.rkb-language summary:focus-visible/);
-  assert.match(css, /\.rkb-index-sections \{ grid-template-columns: 1fr; grid-auto-rows: auto; align-items: start; gap: 46px; \}/);
-  assert.match(css, /\.rkb-index-section-heading h2 \{ min-height: 0; \}/);
-  assert.doesNotMatch(css, /\.rkb-index-card:only-child/);
-  assert.match(css, /\.rkb-index-read \{[^}]+align-self: flex-end;[^}]+text-decoration: none;/);
+  assert.match(css, /a:focus-visible \{ outline: 3px solid/);
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]+\.rkb-featured-book \{ animation: none; \}/);
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]+transition: none;/);
 });
