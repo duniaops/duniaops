@@ -5,9 +5,9 @@ slug: "wie-asteroiden-entdeckt-und-verfolgt-werden"
 title: "Wie entdecken und verfolgen Forschende Asteroiden?"
 description: "Findet einen wandernden Lichtpunkt auf Bildern des Himmels und probiert mit drei Blättern aus, wie weitere Beobachtungen helfen."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-29T10:06:25.528Z"
+updated: "2026-12-29T10:06:25.528Z"
+draft: false
 image: "/assets/rockimals-blog/tracking-asteroids-for-kids/cover.jpg"
 imageAlt: "Teleskop aus Papier, zwei Bilder eines Sternfelds mit versetztem Goldpunkt und eine Lupe neben einer Reihe von Beobachtungspunkten"
 imageLabels: ["Teleskop", "Bilder", "Spur"]

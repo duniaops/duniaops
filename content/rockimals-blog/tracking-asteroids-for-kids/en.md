@@ -5,9 +5,9 @@ slug: "how-scientists-find-and-track-asteroids"
 title: "How Do Scientists Find and Track Asteroids?"
 description: "Follow a moving dot through telescope images, see how astronomers check it, and try a three-frame paper activity with your family."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-29T10:06:25.528Z"
+updated: "2026-12-29T10:06:25.528Z"
+draft: false
 image: "/assets/rockimals-blog/tracking-asteroids-for-kids/cover.jpg"
 imageAlt: "Paper-cut telescope, two star pictures with a shifting gold dot, and a magnifying glass beside dotted observation marks"
 imageLabels: ["Telescope", "Frames", "Track"]

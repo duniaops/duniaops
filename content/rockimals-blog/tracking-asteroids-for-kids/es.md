@@ -5,9 +5,9 @@ slug: "como-descubren-y-siguen-los-asteroides"
 title: "¿Cómo se descubren y rastrean los asteroides?"
 description: "Busca un punto que cambia de lugar en imágenes del cielo y prueba con tres hojas cómo una nueva observación permite comprobar una idea."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-29T10:06:25.528Z"
+updated: "2026-12-29T10:06:25.528Z"
+draft: false
 image: "/assets/rockimals-blog/tracking-asteroids-for-kids/cover.jpg"
 imageAlt: "Telescopio de papel, dos imágenes de estrellas con un punto dorado que cambia de lugar y una lupa junto a puntos de observación"
 imageLabels: ["Telescopio", "Fotos", "Rastro"]

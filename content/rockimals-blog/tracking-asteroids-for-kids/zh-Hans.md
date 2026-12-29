@@ -5,9 +5,9 @@ slug: "xiao-xing-xing-fa-xian-zhui-zong"
 title: "科学家怎样发现和追踪小行星？"
 description: "看看同一片天空的照片里哪个光点移动了。用三张纸体验图像对比，了解后续观测怎样帮助估算轨道。"
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-29T10:06:25.528Z"
+updated: "2026-12-29T10:06:25.528Z"
+draft: false
 image: "/assets/rockimals-blog/tracking-asteroids-for-kids/cover.jpg"
 imageAlt: "纸艺望远镜、金色光点位置不同的两张星空图，以及观测点连成的虚线和放大镜"
 imageLabels: ["望远镜", "图像", "追踪"]

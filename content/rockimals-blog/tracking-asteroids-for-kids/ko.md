@@ -5,9 +5,9 @@ slug: "sohaengseong-balgyeon-chujeok"
 title: "과학자들은 소행성을 어떻게 발견하고 추적할까요?"
 description: "망원경 사진 속에서 움직인 점을 찾아보세요. 종이 세 장으로 소행성 발견과 후속 관측을 함께 익혀요."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-29T10:06:25.528Z"
+updated: "2026-12-29T10:06:25.528Z"
+draft: false
 image: "/assets/rockimals-blog/tracking-asteroids-for-kids/cover.jpg"
 imageAlt: "종이 공예로 만든 망원경, 금빛 점이 움직인 별 사진 두 장, 관측점을 잇는 점선과 돋보기"
 imageLabels: ["망원경", "사진", "추적"]

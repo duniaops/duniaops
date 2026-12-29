@@ -5,9 +5,9 @@ slug: "comment-reperer-et-suivre-les-asteroides"
 title: "Comment les scientifiques repèrent-ils et suivent-ils les astéroïdes ?"
 description: "Suivez un point qui bouge sur des images du ciel et découvrez le rôle des nouvelles observations avec une activité sur trois feuilles."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-29T10:06:25.528Z"
+updated: "2026-12-29T10:06:25.528Z"
+draft: false
 image: "/assets/rockimals-blog/tracking-asteroids-for-kids/cover.jpg"
 imageAlt: "Télescope en papier découpé, deux images d’étoiles avec un point doré qui se déplace, et loupe près de points d’observation"
 imageLabels: ["Télescope", "Images", "Suivi"]

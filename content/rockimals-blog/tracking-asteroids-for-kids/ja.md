@@ -5,9 +5,9 @@ slug: "shouwakusei-hakken-tsuiseki"
 title: "小惑星はどうやって見つけて追いかけるの？"
 description: "同じ空を撮った画像から、動いた点を探します。三枚の紙で観測をまねしながら、小惑星を見つけて追跡する方法を学びましょう。"
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-29T10:06:25.528Z"
+updated: "2026-12-29T10:06:25.528Z"
+draft: false
 image: "/assets/rockimals-blog/tracking-asteroids-for-kids/cover.jpg"
 imageAlt: "切り絵の望遠鏡、金色の点が移動した二枚の星空画像、観測点の並びと虫眼鏡"
 imageLabels: ["望遠鏡", "画像", "追跡"]

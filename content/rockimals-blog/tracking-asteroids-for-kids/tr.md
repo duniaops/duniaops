@@ -5,9 +5,9 @@ slug: "bilim-insanlari-asteroitleri-nasil-takip-eder"
 title: "Bilim İnsanları Asteroitleri Nasıl Bulur ve Takip Eder?"
 description: "Teleskop görüntüsünde yer değiştiren bir noktayı bulun. Takip gözlemlerini öğrenin ve üç kâğıt kareyle evde kendi örneğinizi deneyin."
 category: "learn-space"
-published: "2099-01-01T00:00:00Z"
-updated: "2099-01-01T00:00:00Z"
-draft: true
+published: "2026-12-29T10:06:25.528Z"
+updated: "2026-12-29T10:06:25.528Z"
+draft: false
 image: "/assets/rockimals-blog/tracking-asteroids-for-kids/cover.jpg"
 imageAlt: "Kâğıt katmanlarından teleskop, altın noktanın yer değiştirdiği iki yıldız görüntüsü ve noktalı gözlem izinin yanında bir büyüteç"
 imageLabels: ["Teleskop", "Kareler", "Takip"]
