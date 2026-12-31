@@ -1,6 +1,6 @@
 # Organic Growth Measurement Ledger
 
-**Status:** 28 December. Week3 evidence captured: cost article22–26 December8 impressions/0clicks; service60/0. Both exact-host page-path GA4 reports show0sessions in that five-date diagnostic. No new supported-service submission; HOLD source changes. Next Launch7 read31 December.
+**Status:** 31 December. Launch7 intended24–30 December: GSC PARTIAL6/7 through29 December; GA4 DONE7/7 with0captured exact-host landing/page-path sessions. No new supported-service submission. Codex retries GSC4 January alongside Excel28; HOLD source changes.
 **Programme owner:** ibrahim uylas
 **Measurement owner:** ibrahim uylas
 **Depends on:** original `003-organic-client-acquisition-90-day-program.md`; approved current `020-rescue-acquisition-follow-up-proposal.md`.
@@ -1916,3 +1916,27 @@ At17:59:49 GMT public GET audit: service, cost article and launch article HTTP20
 **HOLD** source/content candidate. The first eight post-index article impressions establish initial exposure, not demand volume or CTR/offer/form failure. No captured exact-path sessions support a downstream conversion conclusion. One active investigation remains relevant exposure and visits to the existing Rescue offer. No new distribution account read was made;18 December company-post metrics remain historical, personal posting and buyer attribution NOT VERIFIED. Prepared clean-link copy remains available; no duplicate copy or message sent.
 
 Monday28 December evidence/preparation DONE. Tuesday29 December Excel28 intended range ends; Wednesday30 December Launch7 ends, neither is complete early. Thursday31 December Codex reads original Launch7 **24–30 December**, retry4 January if delayed, and reviews the current bottleneck. Friday1 January no extra session. Excel28 **2–29 December** reads4 January/retry8 January; Rescue28 **8 December–4 January** and Launch14 **24 December–6 January** read8 January/retry11 January. Ibrahim remains programme owner; Codex executes routine checks. No new approvals needed for these reads. First30-day review14 January retains14 December–12 January and independent lag limits. Original programme and closed cohorts stay closed.
+
+## 31 December 2026 — Week3 review / Launch7 first read
+
+Capture09:00–09:02 GMT, Europe/London,31 December. Intended original first-seven full dates **24–30 December**, excluding partial first-live23 December10:20:41.938 GMT. Exact canonical `https://www.duniaops.com/blog/your-software-is-90-percent-done-is-it-ready-to-launch`, source `content/blog/your-software-is-90-percent-done-is-it-ready-to-launch.md`. Publication and media release remain unchanged.
+
+### Search Console — PARTIAL6/7
+
+Fresh domain property `sc-domain:duniaops.com`, standard Web(text), Daily. Initial three-month chart30 September–**29 December** establishes source-complete29 December, report freshness3h. Requested exact-page range24–30 December renders seven rows, but30 December is outside the complete boundary and its zero is a placeholder, not completed coverage. Verified actual **24–29 December,6/7**:0impressions/0clicks/0%/no meaningful rank. Separate country United Kingdom view with the same exact page/intended range also0/0/no meaningful rank for those six covered dates. All devices, no query filter. Actual30 December remains NOT VERIFIED. Keep intended24–30 December unchanged; Codex retries GSC on4 January in the existing session, not a shortened cohort.
+
+### Independent GA4 — DONE7/7
+
+Property387604047 `DuniaOps - GA4`, initial default range3–**30 December** independently confirms prior-complete30 December. Exact custom24–30 December, All Users, Daily,100% available report data, primary session channel group plus Session source/medium, selected raw key event `generate_lead`. Property context2direct sessions/2engaged/11events/0rawleads; not corporate-page success.
+
+Temporary hostname exactly `www.duniaops.com` plus separate Landing page + query string regex `^/blog/your-software-is-90-percent-done-is-it-ready-to-launch/?(\?.*)?$` and Page path and screen class regex `^/blog/your-software-is-90-percent-done-is-it-ready-to-launch/?$`. Each loaded report shows0sessions/0engaged/0events/0rawgenerate_lead. Final landing result09:01:51 GMT, page-path09:02:16 GMT. Applied chips, exact range and100% report coverage verified after loading completed; stale totals/loading zeros excluded. No account setting changed. GA4 first7 coverage DONE; no buyer, downstream conversion or QA-exclusion inference. Consent and event/report scope remain limitations. Do not reread this closed GA4 range on4 January merely to close delayed GSC.
+
+### Read-only reconciliation, eligibility and review disposition
+
+Fresh31 December retained Netlify submissions and bounded private Lead Ledger A4:K50 / Overview A1:E15 reads succeeded after the source captures above, before09:34 GMT. Ten retained records, latest8 December11:47:04.188Z, unchanged in count/latest date from28 December. No new supported-service submission,0verifiedqualifiedorganic in the checked scope. Eight known initiated tests, owner-closed out-of-scope case and non-buyer solicitation retain their classifications; stale Sheet unresolved label does not reopen the declined case. Separate owner-reported cost interest retains unverified acquisition/qualification. No private write or contact.
+
+At **09:34:05 GMT**, bounded two-GET public audit: launch article200/exact canonical/no meta noindex/in54-URL XML sitemap. This is not a fresh full npm/mobile/manual/form test or stored-index inspection. No source defect is diagnosed. Original publication tests retain23 December as their date. Source capture group09:00–09:02 is distinct from this later audit, rather than assigning the scheduler timestamp to every check.
+
+**HOLD source/content changes.** Launch7 GSC remains PARTIAL6/7; GA4 coverage DONE7/7, no captured exact-page visits. No ranking, qualified-lead or article-success inference from the small/zero sample. One investigation continues: relevant exposure and buyer visits for the existing Rescue offer. No new social/account distribution read;18 December company-post evidence stays dated, new personal posting and buyer attribution NOT VERIFIED. Existing prepared copy is not newly published evidence.
+
+Next Codex session **4 January**: retry unchanged Launch7 GSC24–30 December only and read original Excel28 **2–29 December** independently in GSC/GA4, retry8 January if delayed. Rescue28 **8 December–4 January** and Launch14 **24 December–6 January** read8 January/retry11 January. Launch28 **24 December–20 January** reads21 January/retry25 January. First30 review14 January keeps14 December–12 January. Closed Lumo/Rescue7/14/index follow-through were not replayed. No new article, candidate, deployment, form or Google request.

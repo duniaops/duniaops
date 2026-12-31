@@ -1,6 +1,6 @@
 # Rescue Acquisition Follow-up — Approved Operating Plan
 
-**Status:** IN PROGRESS. Week3 Monday28 December evidence DONE. First bounded post-index article exposure8impressions/0clicks; no new supported-service submission. HOLD source candidate; one active exposure/visits investigation. Next review31 December, Launch7.
+**Status:** IN PROGRESS.31 December Week3 review executed. Launch7 GSC PARTIAL6/7; GA4 DONE7/7. No new supported-service submission; HOLD source candidate.4 January GSC retry and Excel28 read next.
 **Owner:** Ibrahim Uylas. **Executor:** Codex for routine evidence, preparation and record maintenance; Ibrahim for commercial facts and separately authorised external activity.
 **Period:**14 December2026–13 March2027,90 calendar days. First30-day cycle14 December–12 January; review14 January after reporting lag.
 **Approval provenance:** Ibrahim replied “onayliyorum” to the11 December request to start this linked plan on14 December. This approves the first spec, dates, capacity and routine continuation. It does not change the recorded scope of external-action permissions.
@@ -224,3 +224,21 @@ Codex executed the Monday session. New fixed exploratory22–26 December range f
 Week3 operational plan: Mon28 evidence DONE; Tue29 Excel28 window ends, no early closure; Wed30 Launch7 window ends; Thu31 source-specific Launch7 and review; Fri1 January no extra run. Codex executes routine work, Ibrahim remains programme owner. No new approval dependency for scheduled reads. Regular calendar/end preserved; conditional28 December missing-day retries remain retired. Historical24 December Rescue/Lumo closures were not replayed. New launch publication remains complete. No source, deployment, form, indexing request, private write or social message.
 
 **28 December validation:** three programme Markdown paths reconciled; three added local link targets, inclusive five-date diagnostic and source/closed-cohort/next-date consistency checked. Added-line email/private-Sheet/secret scan passed;31 known private-token checks found0matches. Existing automation updated/read back ACTIVE with exact schedule/end/target/name/kind retained. `git diff --check` passed. Documentation-only; no fresh npm/mobile/manual certificate. Fetched expected origin/main,0/0 divergence before delivery. Concurrent `.playwright-cli/` appeared then disappeared during the run; it was not changed or staged by this task. Atomic [skip netlify] commit and normal push follow, actual hash/status in Git and run result.
+
+### 31 December — Week3 / Day18 review
+
+Codex executed the source-specific Launch7 first read and fresh read-only reconciliation. [018 captures and filters](018-organic-growth-measurement-ledger.md), [019 original publication/asset clocks](019-organic-growth-asset-register.md). London31 December, Thursday, Day18 of approved successor; original003/017 closure unchanged.
+
+| Active deliverable / criterion | Status | Actual evidence / next owner-date |
+|---|---|---|
+| Launch7 GSC original24–30 December | **PARTIAL6/7; NOT DONE for complete cohort** | Complete boundary29 December/freshness3h. Actual24–29 December global/UK exact-page each0/0/no meaningful rank.30 December rendered placeholder excluded. Codex retries intended24–30 December on4 January. |
+| Launch7 GA4 original24–30 December | **DONE7/7** | Independent prior-complete30 December. Exact www-host landing and page-path each0sessions/events/rawgenerate_lead,100% available data and session source/medium. No downstream qualified attribution inferred. This source stays closed on GSC retry. |
+| Fresh private reconciliation | **DONE for checked sources** | Ten retained/latest8 December unchanged; no new supported-service submission,0verifiedqualifiedorganic. Closed declined case stays closed. No private write or reply. |
+| Bounded live eligibility | **DONE** | Launch article200/exactcanonical/no meta noindex/in54-URL sitemap,09:34:05 GMT two GETs. No fresh full-suite/manual/form certificate. |
+| Current bottleneck / local candidate | **DONE: HOLD** | One exposure/visits investigation; small partial search sample and0recorded visits do not diagnose source/offer/form defect. No new local candidate or quota article. |
+| New distribution / buyer attribution / safe downstream QA linkage | **NOT VERIFIED** | No fresh distribution read or new posting proof. Prior company evidence remains dated18 December; prepared copy unsent by this task. Codex4 January review; factual/external activity separately authorised. |
+| Excel28, Rescue28, Launch14/28 and first30 result | **NOT DONE, scheduled** | Codex Excel28 read4 January/retry8 January; Rescue28/Launch14 read8 January/retry11 January; Launch28 read21 January/retry25 January; business review14 January. |
+
+Week3 review complete within source limits. No blanket programme PASS or zero-demand conclusion. GSC delay retains the existing4 January retry; no duplicate reminder. Calendar/replacement dates/end remain intact. No new content, deployment, form, indexing/validation request, account change, private write or contact. Existing releases and completed manual/delivery/index observations remain closed.
+
+**31 December validation:** three programme Markdown paths reconciled; three added local Markdown targets, three inclusive date counts, independent source boundaries/placeholder exclusion and next-read consistency passed. Added-line privacy-pattern scan and31 known private-token checks found0matches; `git diff --check` passed. Existing single automation updated/read back ACTIVE with exact schedule/end/target/name/kind retained and GSC-only4 January retry. Documentation-only; no fresh npm/mobile/manual certificate. Expected origin/main fetched,0/0 divergence before delivery, unrelated Rockimals commits preserved. Atomic [skip netlify] commit and normal push follow; actual hash/status in Git and run outcome.
